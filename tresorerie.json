@@ -1,6 +1,6 @@
 {
  "version": 1,
- "mis_a_jour": "2026-09-25",
+ "mis_a_jour": "2026-11-30",
  "note": "Taux tels que publiés par chaque maison, relevés à la date indiquée. Aucune recommandation. Ce fichier est la source de la page /tresorerie : la modifier suffit. Chaque matin, l'Action GitHub tresorerie-taux.yml (script _build/tresorerie_maj.py) relit la BCE, l'€STR et l'API publique Spiko ; le 1er du mois elle ouvre une issue listant les taux à vérifier à la main. La route /api/tresorerie de l'app sert les mêmes données avec le taux Spiko du moment.",
  "reperes": [
   {
@@ -37,7 +37,7 @@
    "protection_code": "risque",
    "personne_morale": "oui",
    "source": "https://www.byzantine.fi/",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Cashbee Pro",
@@ -46,10 +46,10 @@
    "produit": "Compte à terme Wormser Frères",
    "nature": "Compte à terme",
    "nature_detail": "Dépôt bancaire à taux fixe, souscrit via Cashbee Pro",
-   "taux": "Jusqu'à 3,25 %",
-   "taux_num": 3.25,
-   "taux_type": "nominal brut, selon durée (6 mois : 2,75 %)",
-   "taux_date": "2026-11-16",
+   "taux": "Jusqu'à 3,45 %",
+   "taux_num": 3.45,
+   "taux_type": "nominal brut, selon durée (6 mois : 3,10 %)",
+   "taux_date": "2026-11-30",
    "dispo": "Bloqué 6 mois à 5 ans, clôture anticipée possible",
    "dispo_code": "bloque",
    "ticket": "35 000 € minimum",
@@ -59,7 +59,7 @@
    "protection_code": "garanti",
    "personne_morale": "oui",
    "source": "https://www.cashbee.fr/pro",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Cashbee Pro",
@@ -81,7 +81,7 @@
    "protection_code": "garanti",
    "personne_morale": "oui",
    "source": "https://www.cashbee.fr/pro",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Cashbee Pro",
@@ -92,8 +92,8 @@
    "nature_detail": "Dépôt bancaire à taux fixe (CFCAL, groupe Crédit Mutuel Arkéa), souscrit via Cashbee Pro",
    "taux": "Jusqu’à 4,16 %",
    "taux_num": 4.16,
-   "taux_type": "nominal brut, selon durée : 1 an 2,75 %, 2 ans 3,46 %, 5 ans 4,16 %",
-   "taux_date": "2026-11-16",
+   "taux_type": "nominal brut, selon durée : 1 an 2,85 %, 2 ans 3,46 %, 5 ans 4,16 %",
+   "taux_date": "2026-11-30",
    "dispo": "Bloqué 1 à 5 ans, clôture anticipée possible",
    "dispo_code": "bloque",
    "ticket": "75 000 € minimum",
@@ -103,7 +103,7 @@
    "protection_code": "garanti",
    "personne_morale": "oui",
    "source": "https://www.cashbee.fr/pro",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Memo Bank",
@@ -125,7 +125,7 @@
    "protection_code": "garanti",
    "personne_morale": "oui",
    "source": "https://memo.bank/produit/compte-booster/",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Memo Bank",
@@ -147,7 +147,7 @@
    "protection_code": "fonds",
    "personne_morale": "oui",
    "source": "https://memo.bank/cas-dusage/valorisez-votre-tresorerie-a-court-moyen-ou-long-terme/",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "N26",
@@ -169,7 +169,7 @@
    "protection_code": "garanti",
    "personne_morale": "non",
    "source": "https://n26.com/fr-fr/compte-remunere",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "N26",
@@ -178,10 +178,10 @@
    "produit": "Fonds monétaire flexible",
    "nature": "Fonds monétaire",
    "nature_detail": "Fonds monétaire géré par Fidelity, distribué dans l'app N26",
-   "taux": "Jusqu'à 2,61 %",
-   "taux_num": 2.61,
+   "taux": "Jusqu'à 2,63 %",
+   "taux_num": 2.63,
    "taux_type": "net de commissions, variable",
-   "taux_date": "2026-10-22",
+   "taux_date": "2026-11-30",
    "dispo": "Retrait jusqu'à 2 jours ouvrés",
    "dispo_code": "libre",
    "ticket": "Dès 1 €",
@@ -191,7 +191,7 @@
    "protection_code": "fonds",
    "personne_morale": "non",
    "source": "https://n26.com/fr-fr/compte-remunere",
-   "verifie": "2026-11-16"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Qonto",
@@ -244,10 +244,10 @@
    "produit": "Épargne Business",
    "nature": "Compte rémunéré",
    "nature_detail": "Compte d'épargne à accès instantané, taux selon l'abonnement (Basic, Grow, Scale, Enterprise)",
-   "taux": "1,25 % à 2,25 %",
-   "taux_num": 2.25,
-   "taux_type": "brut annuel, variable, 2,25 % avec l'abonnement Enterprise",
-   "taux_date": "2026-09-25",
+   "taux": "1,25 % à 2,5 %",
+   "taux_num": 2.5,
+   "taux_type": "brut annuel, variable, 2,5 % avec l'abonnement Enterprise",
+   "taux_date": "2026-11-30",
    "dispo": "Accessible 24 h/24, intérêts versés chaque jour",
    "dispo_code": "libre",
    "ticket": "Sans minimum",
@@ -257,7 +257,7 @@
    "protection_code": "garanti",
    "personne_morale": "oui",
    "source": "https://www.revolut.com/fr-FR/business/savings/",
-   "verifie": "2026-09-25"
+   "verifie": "2026-11-30"
   },
   {
    "maison": "Spiko",
@@ -312,10 +312,10 @@
    "produit": "Compte espèces",
    "nature": "Compte rémunéré",
    "nature_detail": "Liquidités non investies, placées auprès de banques partenaires et de fonds de liquidité",
-   "taux": "3 %",
-   "taux_num": 3.0,
-   "taux_type": "brut, offre réservée aux nouveaux clients jusqu'à 50 000 € ; au-delà, indexé au taux de dépôt de la BCE",
-   "taux_date": "2026-09-25",
+   "taux": "2,5 %",
+   "taux_num": 2.5,
+   "taux_type": "sur toutes les liquidités",
+   "taux_date": "2026-11-30",
    "dispo": "Disponible, intérêts calculés chaque jour et versés chaque mois",
    "dispo_code": "libre",
    "ticket": "Sans minimum",
@@ -325,7 +325,7 @@
    "protection_code": "garanti",
    "personne_morale": "non",
    "source": "https://traderepublic.com/fr-fr",
-   "verifie": "2026-09-25"
+   "verifie": "2026-11-30"
   }
  ],
  "auto_le": "2026-11-29T15:28:15Z"
