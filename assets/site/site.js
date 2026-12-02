@@ -145,3 +145,56 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
+
+/* Ce que disent les membres : sur chaque fiche, et seulement pour un membre connecté
+   à app.exit.club (même site exit.club, cookie de session envoyé). Un visiteur non
+   membre ne voit rien. Jamais un nom de membre : avis réécrits sans nom, moyenne des
+   étoiles à partir de 3 notes. */
+(function () {
+  var m = location.pathname.match(/^\/f\/([a-z0-9-]+?)(?:\.html)?\/?$/);
+  if (!m || !window.fetch) return;
+  var slug = m[1];
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function go() {
+    var h1 = document.querySelector('.pv-identity h1, h1');
+    var nom = h1 ? h1.textContent.trim() : '';
+    fetch('https://app.exit.club/api/fiche-avis?slug=' + encodeURIComponent(slug) + '&nom=' + encodeURIComponent(nom), { credentials: 'include' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.membre || document.getElementById('avis-membres')) return;
+        var TON = { positif: 'Les membres recommandent', mitige: 'Avis partagés des membres', negatif: 'Les membres mettent en garde', neutre: 'Cité par des membres' };
+        var COUL = { positif: '#5fa30f', mitige: '#e3a43d', negatif: '#e0472b', neutre: '#9aa0ab' };
+        var css = document.createElement('style');
+        css.textContent = '#avis-membres{margin:28px 0;border-radius:18px;border:1px solid rgba(23,56,47,.16);background:#fff;padding:22px 24px}'
+          + '#avis-membres .am-k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#55615b;font-weight:600;margin:0 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}'
+          + '#avis-membres .am-k b{background:#17382f;color:#f7f3e4;border-radius:999px;padding:3px 9px;font-size:10.5px;letter-spacing:.12em;white-space:nowrap}'
+          + '#avis-membres h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;margin:0 0 14px;color:#17382f}'
+          + '#avis-membres .am-a{border-top:1px solid rgba(23,56,47,.1);padding:12px 0 2px}'
+          + '#avis-membres .am-t{font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:7px;margin:0 0 4px;color:#17382f}'
+          + '#avis-membres .am-p{width:8px;height:8px;border-radius:9px;flex:none}'
+          + '#avis-membres .am-x{font-size:15px;line-height:1.55;margin:0;color:#24302b}'
+          + '#avis-membres .am-n{font-size:14px;color:#55615b;margin:14px 0 0}'
+          + '#avis-membres .am-n strong{color:#17382f;font-size:17px}'
+          + '#avis-membres a.am-c{display:inline-block;margin-top:14px;border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:600;text-decoration:none;background:#17382f;color:#f7f3e4}';
+        document.head.appendChild(css);
+        var avis = (d.avis || []).map(function (a) {
+          return '<div class="am-a"><p class="am-t"><span class="am-p" style="background:' + (COUL[a.ton] || COUL.neutre) + '"></span>' + esc(TON[a.ton] || TON.neutre) + '</p><p class="am-x">' + esc(a.texte) + '</p></div>';
+        }).join('');
+        var n = d.notes || { n: 0, moyenne: null };
+        var notes = n.moyenne !== null && n.moyenne !== undefined
+          ? '<p class="am-n"><strong>' + String(n.moyenne).replace('.', ',') + ' ★</strong> · moyenne de ' + n.n + ' membres</p>'
+          : '<p class="am-n">' + (n.n || 0) + ' note' + (n.n > 1 ? 's' : '') + ' de membres sur ' + (d.seuil || 3) + ' : la moyenne s’affiche à ' + (d.seuil || 3) + '.</p>';
+        var box = document.createElement('section');
+        box.id = 'avis-membres';
+        box.setAttribute('aria-labelledby', 'avis-membres-titre');
+        box.innerHTML = '<p class="am-k"><b>Membres</b> Visible seulement par les membres de l’Exit Club</p>'
+          + '<h2 id="avis-membres-titre">' + (avis ? 'Ce qu’en disent les membres' : 'Pas encore d’avis de membres') + '</h2>'
+          + avis + notes
+          + '<a class="am-c" href="' + esc(d.noter || 'https://app.exit.club/patrimoine') + '">Je suis client : je note</a>';
+        var hero = document.getElementById('notes-exiters') || document.getElementById('pv-offre') || document.querySelector('main section');
+        if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling);
+      })
+      .catch(function () {});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
