@@ -138,7 +138,7 @@
     var app = 'https://app.exit.club';
     box.innerHTML = '<div><p class="ne-k">Notes des exiters</p><h2 id="notes-exiters-titre">Ce que les membres ont vraiment payé chez ' + nom.replace(/</g, '&lt;') + '.</h2>'
       + '<p>Prix par action, frais réels, couches de SPV, délais, sorties. Notes anonymes des membres de l’Exit Club, réservées au club. Aucun acteur ne peut payer pour les modifier.</p>'
-      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/notes/noter?acteur=' + slug + '">J’ai investi avec eux : noter</a><a class="ne-2" href="' + app + '/notes">Lire les notes</a></div></div>'
+      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/notes/noter?acteur=' + slug + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes">Lire les notes</a></div></div>'
       + '<div class="ne-flou" aria-hidden="true"><div class="ne-in"><div class="ne-big">4,1 <small>/ 5</small></div>' + rows + '</div><div class="ne-lock"><span>Réservé aux membres</span></div></div>';
     var hero = document.getElementById('pv-offre') || document.querySelector('main section');
     if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling);
@@ -190,7 +190,7 @@
         box.innerHTML = '<p class="am-k"><b>Membres</b> Visible seulement par les membres de l’Exit Club</p>'
           + '<h2 id="avis-membres-titre">' + (avis ? 'Ce qu’en disent les membres' : 'Pas encore d’avis de membres') + '</h2>'
           + avis + notes
-          + '<a class="am-c" href="' + esc(d.noter || 'https://app.exit.club/patrimoine') + '">Je suis client : je note</a>';
+          + '<a class="am-c" href="' + esc(d.noter || 'https://app.exit.club/patrimoine') + '">Je suis client : noter anonymement</a>';
         var hero = document.getElementById('notes-exiters') || document.getElementById('pv-offre') || document.querySelector('main section');
         if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling);
       })
