@@ -37,6 +37,10 @@ export default {
       url.hostname = "www.exit.club";
       return Response.redirect(url.toString(), 301);
     }
+    // Adresse simple à donner aux candidats : www.exit.club/adherer mène au paiement de l'adhésion.
+    if (url.pathname === "/adherer" || url.pathname === "/adherer/") {
+      return Response.redirect("https://app.exit.club/adhesion" + url.search, 302);
+    }
     const route = ROUTES[url.pathname];
     if (route) return route(request);
     if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/_build/") || url.pathname === "/sheet" || url.pathname === "/sheet.html") {
