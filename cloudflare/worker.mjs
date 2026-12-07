@@ -32,6 +32,11 @@ const ROUTES = { "/api/marches": adapter(marches), "/api/predictions": adapter(p
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // exit.club (sans www) renvoie vers www.exit.club, comme avant.
+    if (url.hostname === "exit.club") {
+      url.hostname = "www.exit.club";
+      return Response.redirect(url.toString(), 301);
+    }
     const route = ROUTES[url.pathname];
     if (route) return route(request);
     if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/_build/") || url.pathname === "/sheet" || url.pathname === "/sheet.html") {
