@@ -65,6 +65,8 @@ CATS = {
     "fonds-vc": {"label": "Fonds de Venture Capital", "metier": _FONDS, "questions": _FONDS_Q},
     "fonds-dette": {"label": "Fonds de dette", "metier": _FONDS, "questions": _FONDS_Q},
 }
+# Fiches personnes retirées à la demande des intéressés (droit d'opposition, RGPD art. 21) : jamais recréées.
+RETRAITS = {x["slug"] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "auto", "retraits.json"), encoding="utf-8"))}
 ORIAS_LIB = {"CIF": "Conseiller en investissements financiers", "COA": "Courtier d'assurance ou de réassurance", "COBSP": "Courtier en opérations de banque et en services de paiement", "MIOBSP": "Mandataire d'intermédiaire en opérations de banque et en services de paiement", "MOBSP": "Mandataire non exclusif en opérations de banque et en services de paiement", "MOBSPL": "Mandataire exclusif en opérations de banque et en services de paiement", "AGA": "Agent général d'assurance", "MA": "Mandataire d'assurance", "MIA": "Mandataire d'intermédiaire d'assurance", "ALPSI": "Agent lié de prestataire de services d'investissement", "CIP": "Conseiller en investissements participatifs", "IFP": "Intermédiaire en financement participatif"}
 ACTIVITE_LIB = {"banque privée": "Banque privée", "financement d'acquisition": "Financement d’acquisition", "banque d'affaires": "Banque d’affaires"}
 LIEN_LIB = {"a": "Registre ORIAS", "b": "Activité affichée", "c": "Opération publique", "d": "Classement public", "complement": "Classement public"}
@@ -523,6 +525,8 @@ def main():
                 nom = usuels.get(norm(brut), brut)
             incertain = (bool(m) and len(ok) != 1) or coupe
             x = {"cle": cle, "siren": r["siren"], "nom": nom, "fonction": fonction, "slug": slugify(nom) if fonction_retenue(p["qualite"]) and not incertain and not sans_pers else None}
+            if x["slug"] in RETRAITS:  # fiche retirée à la demande de la personne : jamais recréée
+                x["slug"] = None
             if sans_pers:
                 pass
             elif coupe and fonction_retenue(p["qualite"]):
