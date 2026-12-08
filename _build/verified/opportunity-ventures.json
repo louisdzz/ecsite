@@ -1,0 +1,32 @@
+{
+  "nom": "Opportunity Ventures",
+  "initiales": "OV",
+  "categorie_label": "Secondaire tech & pré-IPO",
+  "categorie_id": "secondaire",
+  "annee": 2026,
+  "description": "Opportunity Ventures donne accès aux leaders de la tech avant leur entrée en Bourse. La maison genevoise achète des titres auprès d'actionnaires existants (secondaire) et participe à certains tours de financement (primaire), opération par opération, chacune logée dans un véhicule dédié à une seule société. Fondée et dirigée par Olivier Moccafico, qui travaille depuis une dizaine d'années sur le secondaire de sociétés technologiques en phase avancée, elle s'adresse aux family offices, aux institutionnels et aux investisseurs privés qualifiés. Avec Alexandre Berriche, fondateur de Fleet, Olivier anime aussi Blue Chips, une communauté d'investisseurs centrée sur l'intelligence artificielle, le spatial et la défense.",
+  "chiffres": [
+    {"valeur": "~10 ans", "label": "de secondaire tech late-stage"},
+    {"valeur": "1 deal = 1 SPV", "label": "un véhicule par société"},
+    {"valeur": "~3 ans", "label": "horizon de liquidité visé"}
+  ],
+  "expertises": ["Secondaire direct late-stage", "Tours primaires pré-IPO", "Véhicules mono-actif (SPV)", "IA, spatial et défense", "Family offices et institutionnels", "Véhicules de droit français ou luxembourgeois"],
+  "opportunite": {
+    "titre": "Les leaders de la tech, avant la Bourse",
+    "texte": "Opportunity Ventures sélectionne des sociétés technologiques en phase avancée et y investit deal par deal. Parmi les noms cités publiquement : OpenAI, Anthropic, SpaceX, Stripe, Databricks, xAI et Anduril. La communauté Blue Chips a participé aux deux derniers tours primaires d'OpenAI et au tour de Databricks. L'horizon de liquidité visé est d'environ trois ans : c'est un objectif, pas une garantie."
+  },
+  "parcours": [
+    {"titre": "Sélection", "texte": "Une société tech leader de son marché, en phase avancée, avec une perspective de liquidité (introduction en Bourse ou rachat) à quelques années."},
+    {"titre": "Structuration", "texte": "L'opération est logée dans un véhicule dédié à une seule société, de droit français ou luxembourgeois selon les investisseurs."},
+    {"titre": "Suivi et sortie", "texte": "Information des investisseurs jusqu'à l'événement de liquidité, visé en général dans les trois ans. Frais, ticket et conditions de sortie précisés pour chaque opération."}
+  ],
+  "equipe": [
+    {"nom": "Olivier Moccafico", "role": "Fondateur, associé gérant · ex-Invest Securities (plateforme Pre-IPO)", "linkedin": "https://www.linkedin.com/in/olivier-moccafico/"},
+    {"nom": "Alexandre Berriche", "role": "Cofondateur de Blue Chips · fondateur de Fleet"}
+  ],
+  "site": "https://www.opportunity-ventures.com/",
+  "actus": [
+    {"date": "2025-10", "texte": "Entretien Roundtable : Olivier Moccafico et Alexandre Berriche présentent Blue Chips, investissements primaires et secondaires dans l'IA, le spatial et la défense."}
+  ],
+  "maj": "2026-12"
+}
