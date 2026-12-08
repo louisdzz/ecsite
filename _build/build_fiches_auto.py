@@ -75,7 +75,7 @@ _pm = os.path.join(AUTO, "mentions_externes.json")
 MENTIONS = json.load(open(_pm, encoding="utf-8"))["fiches"] if os.path.exists(_pm) else {}
 PARTICULES = {"de", "du", "des", "le", "la", "d", "van", "von", "den", "der"}
 # Fiches existantes jamais remplacées : offre ou échange Annuaire au CRM (contrôle du 11 novembre 2026).
-PROTEGES = {"myway-family-office", "norman-k"}
+PROTEGES = {"myway-family-office", "norman-k", "ramify"}  # ramify : entretien publié le 8/12/2026
 FONCTION_OK = re.compile(r"^(pr[ée]sident(?! du conseil de surveillance)|g[ée]rant|co-?g[ée]rant|directeur g[ée]n[ée]ral)", re.I)
 
 
