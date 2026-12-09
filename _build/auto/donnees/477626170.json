@@ -1,0 +1,76 @@
+{
+ "nom_usuel": "Riviera Family Office",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "477626170",
+ "denomination": "RIVIERA FAMILY OFFICE",
+ "nom_complet": "RIVIERA FAMILY OFFICE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2004-07-01",
+ "ville": "VALBONNE",
+ "actif": true,
+ "naf": "70.22Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/477626170",
+ "maj_rne": "2026-09-23T18:06:37",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JEAN",
+   "nom": "LALIS",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/477626170",
+  "numero": "07005334",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COBSP",
+    "libelle": "Courtier en opérations de banque et en services de paiement",
+    "etat": "Supprimé",
+    "date": "04/03/2022"
+   },
+   {
+    "code": "MIOBSP",
+    "libelle": "Mandataire d'intermédiaires en opérations de banque et en services de paiement",
+    "etat": "Supprimé",
+    "date": "13/05/2016"
+   },
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Supprimé",
+    "date": "22/11/2024"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Supprimé",
+    "date": "31/01/2020"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/477626170",
+  "date": "2026-12-09"
+ }
+}

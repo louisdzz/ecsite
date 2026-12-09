@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "Valdo Family Office",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "130294358",
+ "denomination": "VALDO FAMILY OFFICE",
+ "nom_complet": "VALDO FAMILY OFFICE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2026-09-17",
+ "ville": "CANNES",
+ "actif": true,
+ "naf": "70.22Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130294358",
+ "maj_rne": "2026-09-22T17:06:57",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JEAN ERMO BAPTISTE",
+   "nom": "PASTORELLI",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/130294358",
+  "numero": "26012813",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COBSP",
+    "libelle": "Courtier en opérations de banque et en services de paiement",
+    "etat": "Inscrit",
+    "date": "06/11/2026"
+   },
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Inscrit",
+    "date": "06/11/2026"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130294358",
+  "date": "2026-12-09"
+ }
+}

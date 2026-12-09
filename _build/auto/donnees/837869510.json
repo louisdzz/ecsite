@@ -1,0 +1,90 @@
+{
+ "nom_usuel": "Industria Family Office",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "837869510",
+ "denomination": "INDUSTRIA FAMILY OFFICE",
+ "nom_complet": "INDUSTRIA FAMILY OFFICE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "6220",
+ "creation": "2018-04-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/837869510",
+ "maj_rne": "2026-09-25T19:07:36",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ERIC",
+   "nom": "DE ROTHSCHILD",
+   "qualite": "Contrôleur de gestion"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FABRICE",
+   "nom": "GUILLARD",
+   "qualite": "Contrôleur des comptes"
+  },
+  {
+   "type": "pm",
+   "denomination": "FINANCIERE DE TOURNON",
+   "siren": "304427446",
+   "qualite": "Membre"
+  },
+  {
+   "type": "pm",
+   "denomination": "BERO",
+   "siren": "320771587",
+   "qualite": "Membre"
+  },
+  {
+   "type": "pm",
+   "denomination": "PONTHIEU-RABELAIS",
+   "siren": "333204345",
+   "qualite": "Membre"
+  },
+  {
+   "type": "pm",
+   "denomination": "HOLDING FINANCIER JEAN GOUJON",
+   "siren": "342889326",
+   "qualite": "Membre"
+  },
+  {
+   "type": "pm",
+   "denomination": "FINANCIERE DE REUX",
+   "siren": "380883090",
+   "qualite": "Membre"
+  },
+  {
+   "type": "pm",
+   "denomination": "FINANCIERE DU BAC",
+   "siren": "480061720",
+   "qualite": "Membre"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/837869510",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/837869510",
+  "date": "2026-12-09"
+ }
+}

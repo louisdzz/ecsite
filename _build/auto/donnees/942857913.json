@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "Planifique Family Office",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "942857913",
+ "denomination": "PLANIFIQUE FAMILY OFFICE",
+ "nom_complet": "PLANIFIQUE FAMILY OFFICE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2025-03-31",
+ "ville": "ARCHAMPS",
+ "actif": true,
+ "naf": "64.20Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/942857913",
+ "maj_rne": "2026-09-28T01:20:22",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "FLORIAN SHAHED",
+   "nom": "DUBOIS",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/942857913",
+  "numero": "25004318",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Inscrit",
+    "date": "06/06/2025"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Inscrit",
+    "date": "06/06/2025"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/942857913",
+  "date": "2026-12-09"
+ }
+}

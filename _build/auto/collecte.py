@@ -25,7 +25,18 @@ def norm(s):
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
+_CACHE = {}
+for _f in (os.environ.get("ANNUAIRE_API_CACHE") or "").split(":"):
+    if _f and os.path.exists(_f):
+        _CACHE.update(json.load(open(_f, encoding="utf-8")))
+
 def api(siren):
+    # Cache optionnel (ANNUAIRE_API_CACHE=fichier.json[:autre.json]) : réponses de l'API Recherche d'entreprises
+    # relevées depuis un poste qui y a accès, quand le réseau du conteneur ne l'atteint pas.
+    if siren in _CACHE:
+        return _CACHE[siren]
+    if _CACHE and os.environ.get("ANNUAIRE_API_CACHE_SEUL"):
+        return None
     for _ in range(3):
         u, t = get("https://recherche-entreprises.api.gouv.fr/search?q=%s&per_page=1" % siren)
         if u:

@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "L&D Family Office",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "834980864",
+ "denomination": "L&D FAMILY OFFICE",
+ "nom_complet": "L&D FAMILY OFFICE (L&D FAMILY OFFICE)",
+ "sigle": null,
+ "enseigne": "L&D FAMILY OFFICE",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2018-01-11",
+ "ville": "AIX-EN-PROVENCE",
+ "actif": true,
+ "naf": "70.22Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/834980864",
+ "maj_rne": "2026-09-25T18:32:41",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "LAMBERT LOUIS HERMANN",
+   "nom": "DEBUS",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/834980864",
+  "numero": "18001674",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Supprimé",
+    "date": "13/01/2023"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Supprimé",
+    "date": "13/01/2023"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/834980864",
+  "date": "2026-12-09"
+ }
+}

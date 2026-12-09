@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Family Office du Château",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "930561832",
+ "denomination": "FAMILY OFFICE DU CHATEAU",
+ "nom_complet": "FAMILY OFFICE DU CHATEAU",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Société civile",
+ "forme_code": "6599",
+ "creation": "2024-05-06",
+ "ville": "SERRES",
+ "actif": true,
+ "naf": "66.30Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/930561832",
+ "maj_rne": "2026-09-27T19:37:30",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CHRISTINE BERNADETTE",
+   "nom": "PEUZIN (FOUCHTER)",
+   "qualite": "Associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALEXIS MARTIAL MICHEL",
+   "nom": "PEUZIN (PEUZIN)",
+   "qualite": "Associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANDRÉA ADÉLINE",
+   "nom": "PEUZIN (PEUZIN)",
+   "qualite": "Associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-LUC",
+   "nom": "PEUZIN",
+   "qualite": "Gérant et associé indéfiniment responsable"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/930561832",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "La dénomination, le nom commercial ou l’enseigne déclarés au registre comportent « family office ».",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/930561832",
+  "date": "2026-12-09"
+ }
+}

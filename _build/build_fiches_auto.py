@@ -208,7 +208,7 @@ def head(titre, desc, canon, noindex, base_style, jsonld):
 <link href="/assets/annuaire-navigation.css?v=20260915" rel="stylesheet"/>
 <meta content="origin" name="referrer"/>
 <script defer="" src="/assets/annuaire-mesure.js?v=20261013"></script>
-<link href="/assets/maison/profil-commun.css?v=20261006-common" rel="stylesheet"/><link href="/assets/site/site.css?v=20261013-2" rel="stylesheet"/><script defer="" src="/assets/site/site.js?v=20261013-2"></script><link href="/favicon.ico" rel="icon"/><link href="/favicon.svg" rel="icon" type="image/svg+xml"/><meta content="https://www.exit.club/og-image.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><link as="font" crossorigin="" href="/assets/mercury/font-6.woff2" rel="preload" type="font/woff2"/><link href="/assets/maison/fiche-visuelle.css?v=20261020-comparison" rel="stylesheet"/><link href="/assets/maison/fiche-auto.css?v=20261111" rel="stylesheet"/></head>
+<link href="/assets/maison/profil-commun.css?v=20261006-common" rel="stylesheet"/><link href="/assets/site/site.css?v=20261013-2" rel="stylesheet"/><script defer="" src="/assets/site/site.js?v=20261013-2"></script><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/favicon.ico" rel="icon"/><link href="/favicon.svg" rel="icon" type="image/svg+xml"/><meta content="https://www.exit.club/og-image.png" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><link as="font" crossorigin="" href="/assets/mercury/font-6.woff2" rel="preload" type="font/woff2"/><link href="/assets/maison/fiche-visuelle.css?v=20261020-comparison" rel="stylesheet"/><link href="/assets/maison/fiche-auto.css?v=20261111" rel="stylesheet"/></head>
 <body class="profile-page profile-visual-v2 fiche-auto" data-profile-design="auto-20261111">
 <div class="wrap">
 <div class="top">
@@ -553,6 +553,12 @@ def main():
             manifeste["refus"].append({"personne": lst[0]["nom"], "motif": refus})
 
     os.makedirs(os.path.join(ROOT, "p"), exist_ok=True)
+    # Mode lot (ANNUAIRE_SIRENS=fichier d'entrées JSON ou liste de SIREN séparés par des virgules) : seules les maisons
+    # de ce lot et leurs personnes sont écrites ; les autres fiches publiées et le reste du manifeste ne bougent pas.
+    lot = os.environ.get("ANNUAIRE_SIRENS")
+    if lot:
+        lot = {e["siren"] for e in json.load(open(lot, encoding="utf-8"))} if os.path.exists(lot) else set(lot.split(","))
+        retenus = [r for r in retenus if r["siren"] in lot]
     for r in retenus:
         slug = r["_slug"]
         dest = os.path.join(ROOT, "f", slug + ".html")
@@ -563,6 +569,15 @@ def main():
                 open(os.path.join(ROOT, "p", p["slug"] + ".html"), "w", encoding="utf-8").write(fiche_personne(p, r, slug, base_style))
                 manifeste["personnes"].append({"slug": p["slug"], "nom": p["nom"], "fonction": p["fonction"], "maison": slug, "siren": r["siren"], "chemin": "p/%s.html" % p["slug"]})
 
+    if lot:
+        manifeste["maisons"] = [x for x in ancien["maisons"] if x["siren"] not in lot] + manifeste["maisons"]
+        manifeste["personnes"] = [x for x in ancien["personnes"] if x["siren"] not in lot] + manifeste["personnes"]
+        manifeste["refus"] = ancien.get("refus", []) + [x for x in manifeste["refus"] if x.get("siren") in lot]
+        manifeste["retraits"] = ancien.get("retraits", [])
+        json.dump(manifeste, open(os.path.join(AUTO, "manifeste.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("mode lot :", len(retenus), "maisons écrites")
+        pv.main()
+        return
     # Fiches personnes qui ne sont plus produites (autres mandataires, retraits) : supprimées. Aperçus : supprimés.
     garde = {p["slug"] for p in manifeste["personnes"]}
     for f in glob.glob(os.path.join(ROOT, "p", "*.html")):
