@@ -38,6 +38,8 @@ for x in m["maisons"]:
         continue
     h = re.sub(r'<li><a href="/f/%s">.*?</a></li>' % re.escape(x["slug"]), "", h)
     sec = re.search(r'(<section id="%s">.*?<ul>)(.*?)(</ul>)' % re.escape(GROUPE.get(x["categorie"], x["categorie"])), h, re.S)
+    if not sec:
+        continue  # rubrique sans section dans la liste statique (ex. immobilier-patrimonial) : la fiche reste dans data.json et le sitemap
     items = re.findall(r'<li><a href="/f/[^"]+">.*?</a></li>', sec.group(2))
     items.append('<li><a href="/f/%s">%s</a></li>' % (x["slug"], html.escape(x["nom"], quote=False)))
     items.sort(key=lambda li: key(html.unescape(re.sub(r"<[^>]+>", "", li))))
