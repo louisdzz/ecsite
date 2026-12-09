@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "H2C Finances",
+ "categorie": "cgp",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/498905330"
+ },
+ "siren": "498905330",
+ "denomination": "SARL H2C FINANCES",
+ "nom_complet": "SARL H2C FINANCES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2007-06-14",
+ "ville": "SAINT-DENIS",
+ "actif": true,
+ "naf": "66.19B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/498905330",
+ "maj_rne": "2026-09-24T02:00:00",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ALAIN",
+   "nom": "HOAREAU",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/498905330",
+  "numero": "09047378",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Inscrit",
+    "date": "06/03/2009"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Inscrit",
+    "date": "02/01/2009"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Inscrit au registre ORIAS comme conseiller en investissements financiers (CIF), n° 09047378.",
+  "label": "registre ORIAS",
+  "url": "https://www.orias.fr/",
+  "date": "2026-12-09"
+ }
+}

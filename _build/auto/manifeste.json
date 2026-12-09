@@ -88785,6 +88785,34 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "h2c-finances",
+   "nom": "H2C Finances",
+   "categorie": "cgp",
+   "siren": "498905330",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/h2c-finances.html",
+   "crm": null,
+   "orias": "09047378",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "a-c-gestion-privee",
+   "nom": "A.C Gestion Privée",
+   "categorie": "cgp",
+   "siren": "830945374",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/a-c-gestion-privee.html",
+   "crm": null,
+   "orias": "18006200",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
   }
  ],
  "personnes": [
@@ -132395,6 +132423,22 @@
    "maison": "velours-finance",
    "siren": "942349978",
    "chemin": "p/erwan-nicolas.html"
+  },
+  {
+   "slug": "alain-hoareau",
+   "nom": "Alain Hoareau",
+   "fonction": "Gérant",
+   "maison": "h2c-finances",
+   "siren": "498905330",
+   "chemin": "p/alain-hoareau.html"
+  },
+  {
+   "slug": "alexandre-cubertafont",
+   "nom": "Alexandre Cubertafont",
+   "fonction": "Gérant",
+   "maison": "a-c-gestion-privee",
+   "siren": "830945374",
+   "chemin": "p/alexandre-cubertafont.html"
   }
  ],
  "refus": [
