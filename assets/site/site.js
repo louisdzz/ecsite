@@ -227,7 +227,7 @@
         box.id = 'avis-membres';
         box.setAttribute('aria-labelledby', 'avis-membres-titre');
         box.innerHTML = '<p class="am-k"><b>Membres</b> Visible seulement par les membres de l’Exit Club</p>'
-          + '<h2 id="avis-membres-titre">' + (avis ? 'Ce qu’en disent les membres' : 'Pas encore d’avis de membres') + '</h2>'
+          + '<h2 id="avis-membres-titre">' + (avis || (n.n > 0) ? 'Ce qu’en disent les membres' : 'Pas encore d’avis de membres') + '</h2>'
           + avis + notes
           + '<a class="am-c" href="' + esc(d.noter || 'https://app.exit.club/patrimoine') + '">Je suis client : noter anonymement</a>';
         var hero = document.getElementById('notes-exiters') || document.getElementById('pv-offre') || document.querySelector('main section');
