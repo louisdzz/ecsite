@@ -22,8 +22,6 @@ ea = lambda s: html.escape(s, quote=True)
 pub, cons = lot["publie_le"], lot["consulte_le"]
 pa = os.path.join(ROOT, "actualites.html")
 idx = open(pa, encoding="utf-8").read()
-ps = os.path.join(ROOT, "sitemap.xml")
-sm = open(ps, encoding="utf-8").read()
 cards = re.findall(r'<article class="news-card".*?</article>', idx, re.S)
 debut = idx.index(cards[0]); fin = idx.index(cards[-1]) + len(cards[-1])
 assert idx[debut:fin] == "".join(cards), "cartes non contiguës"
@@ -74,13 +72,11 @@ for b in lot["breves"]:
         idx = idx[:k] + idx_opt + idx[k:]
         debut = idx.index('<article class="news-card"')
         fin += len(idx_opt)
-    loc = "<ns0:url><ns0:loc>%s</ns0:loc></ns0:url>" % url
-    if url + "<" not in sm:
-        k = sm.index("<ns0:url><ns0:loc>https://www.exit.club/actualites/")
-        sm = sm[:k] + loc + sm[k:]
     n += 1
 idx = idx[:debut] + "".join(cards) + idx[fin:]
 idx = re.sub(r'(<p id="news-count"[^>]*>)\d+ actualités', lambda m: "%s%d actualités" % (m.group(1), len(cards)), idx)
 open(pa, "w", encoding="utf-8").write(idx)
-open(ps, "w", encoding="utf-8").write(sm)
+# Plan du site : reconstruit à partir des pages présentes (voir _build/sitemap.py)
+import subprocess
+subprocess.run([sys.executable, os.path.join(ROOT, "_build", "sitemap.py")], check=True)
 print("brèves ajoutées", n, "· cartes", len(cards))

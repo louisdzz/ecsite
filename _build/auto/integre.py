@@ -50,20 +50,8 @@ if len(sys.argv) > 1:
     open(pj, "w", encoding="utf-8").write(re.sub(r"(/assets/ecosysteme/maison/data\.json\?v=)[^']+", r"\g<1>" + sys.argv[1], js))
 open(pa, "w", encoding="utf-8").write(h)
 
-# 3. Sitemap : fiches maisons et personnes publiques ; retrait des pages supprimées
-ps = os.path.join(ROOT, "sitemap.xml")
-s = open(ps, encoding="utf-8").read()
-want = ["https://www.exit.club/f/" + x["slug"] for x in m["maisons"]] + ["https://www.exit.club/p/" + x["slug"] for x in m["personnes"]]
-n_map = 0
-for u in want:
-    if "<ns0:loc>%s</ns0:loc>" % u not in s:
-        s = s.replace("</ns0:urlset>", "<ns0:url><ns0:loc>%s</ns0:loc></ns0:url></ns0:urlset>" % u)
-        n_map += 1
-n_out = 0
-for u in re.findall(r"<ns0:loc>(https://www\.exit\.club/(?:f|p)/[^<]+)</ns0:loc>", s):
-    kind, sl = u.rsplit("/", 2)[-2:]
-    if not os.path.exists(os.path.join(ROOT, kind, sl + ".html")):
-        s = s.replace("<ns0:url><ns0:loc>%s</ns0:loc></ns0:url>" % u, "")
-        n_out += 1
-open(ps, "w", encoding="utf-8").write(s)
-print("renommées %d ·" % ren, "répertoire +%d · liste statique +%d · sitemap +%d -%d" % (len(add), n_static, n_map, n_out))
+# 3. Sitemap : reconstruit à partir des pages présentes (fiches publiques, retraits exclus) ; voir _build/sitemap.py
+import subprocess
+r = subprocess.run([sys.executable, os.path.join(ROOT, "_build", "sitemap.py")], check=True, capture_output=True, text=True)
+n_map = r.stdout.strip()
+print("renommées %d ·" % ren, "répertoire +%d · liste statique +%d · %s" % (len(add), n_static, n_map))

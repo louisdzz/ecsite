@@ -358,7 +358,7 @@ for nom, prep, deps in REGIONS:
     rest = CGP['places'] - CGP['prises']
 
     b = ['<div class="crumb"><a href="/ecosysteme">L’Annuaire de l’Exit</a> · '
-         '<a href="/regions">Régions</a> · <a href="/ecosysteme#cgp">Gestion privée</a></div>']
+         '<a href="/regions/">Régions</a> · <a href="/ecosysteme#cgp">Gestion privée</a></div>']
     b.append('<section class="hero"><p class="over">Gestion privée · %s</p>'
              '<h1 class="disp">L’Annuaire de l’Exit <span class="it">%s.</span></h1>'
              '<p class="lede">%d cabinets de conseil en gestion de patrimoine recensés %s, '
@@ -497,7 +497,7 @@ open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(
     page('Gestion privée région par région | L’Annuaire de l’Exit',
          'Les cabinets de gestion de patrimoine du marché français de la cession, '
          'région par région : villes, encours publiés, fiches vérifiées.',
-         'https://www.exit.club/regions', ''.join(b)))
+         'https://www.exit.club/regions/', ''.join(b)))
 
 json.dump({slugify(n): {'nom': n, 'prep': p, 'n': counts[n]}
            for n, p, d in REGIONS if counts[n]},
