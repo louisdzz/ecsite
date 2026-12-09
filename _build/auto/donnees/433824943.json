@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Belles Demeures de France",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/433824943"
+ },
+ "siren": "433824943",
+ "denomination": "BELLES DEMEURES DE FRANCE",
+ "nom_complet": "BELLES DEMEURES DE FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2000-11-29",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/433824943",
+ "maj_rne": "2026-09-23T09:26:13",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "DANIEL FEAU CONSEIL IMMOBILIER",
+   "siren": "852339589",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/433824943",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 68.31Z, agences immobilières.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/433824943",
+  "date": "2026-12-09"
+ }
+}

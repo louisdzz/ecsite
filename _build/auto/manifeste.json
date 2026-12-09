@@ -88491,6 +88491,104 @@
    "amf": null,
    "opposition_prospection": true,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "michael-zingraf-real-estate",
+   "nom": "Michaël Zingraf Real Estate",
+   "categorie": "immobilier-patrimonial",
+   "siren": "328695432",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/michael-zingraf-real-estate.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "belles-demeures-de-france",
+   "nom": "Belles Demeures de France",
+   "categorie": "immobilier-patrimonial",
+   "siren": "433824943",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/belles-demeures-de-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "proprietes-parisiennes",
+   "nom": "Propriétés Parisiennes",
+   "categorie": "immobilier-patrimonial",
+   "siren": "481164275",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/proprietes-parisiennes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "maxwell-baynes",
+   "nom": "Maxwell-Baynes",
+   "categorie": "immobilier-patrimonial",
+   "siren": "509651667",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/maxwell-baynes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "paris-ouest-sotheby-s-international-realty",
+   "nom": "Paris Ouest Sotheby's International Realty",
+   "categorie": "immobilier-patrimonial",
+   "siren": "529943367",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/paris-ouest-sotheby-s-international-realty.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "john-taylor",
+   "nom": "John Taylor",
+   "categorie": "immobilier-patrimonial",
+   "siren": "775550510",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/john-taylor.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "daniel-feau",
+   "nom": "Daniel Féau",
+   "categorie": "immobilier-patrimonial",
+   "siren": "852339589",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/daniel-feau.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
   }
  ],
  "personnes": [
@@ -131909,6 +132007,54 @@
    "maison": "relai",
    "siren": "934814062",
    "chemin": "p/imrich-babics.html"
+  },
+  {
+   "slug": "heathcliff-zingraf",
+   "nom": "Heathcliff Zingraf",
+   "fonction": "Président de SAS",
+   "maison": "michael-zingraf-real-estate",
+   "siren": "328695432",
+   "chemin": "p/heathcliff-zingraf.html"
+  },
+  {
+   "slug": "michael-baynes",
+   "nom": "Michael Baynes",
+   "fonction": "Gérant",
+   "maison": "maxwell-baynes",
+   "siren": "509651667",
+   "chemin": "p/michael-baynes.html"
+  },
+  {
+   "slug": "arthur-maxwell",
+   "nom": "Arthur Maxwell",
+   "fonction": "Gérant",
+   "maison": "maxwell-baynes",
+   "siren": "509651667",
+   "chemin": "p/arthur-maxwell.html"
+  },
+  {
+   "slug": "joanna-jourdes",
+   "nom": "Joanna Jourdes",
+   "fonction": "Gérant",
+   "maison": "paris-ouest-sotheby-s-international-realty",
+   "siren": "529943367",
+   "chemin": "p/joanna-jourdes.html"
+  },
+  {
+   "slug": "franck-sylvaire",
+   "nom": "Franck Sylvaire",
+   "fonction": "Gérant",
+   "maison": "paris-ouest-sotheby-s-international-realty",
+   "siren": "529943367",
+   "chemin": "p/franck-sylvaire.html"
+  },
+  {
+   "slug": "charles-marie-jottras",
+   "nom": "Charles-Marie Jottras",
+   "fonction": "Président de SAS",
+   "maison": "daniel-feau",
+   "siren": "852339589",
+   "chemin": "p/charles-marie-jottras.html"
   }
  ],
  "refus": [

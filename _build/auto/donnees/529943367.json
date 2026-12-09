@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Paris Ouest Sotheby's International Realty",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/529943367"
+ },
+ "siren": "529943367",
+ "denomination": "PARIS XVI",
+ "nom_complet": "PARIS XVI (PARIS OUEST SOTHEBY'S INTERNATIONAL REALTY)",
+ "sigle": null,
+ "enseigne": "PARIS OUEST SOTHEBY'S INTERNATIONAL REALTY",
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2010-12-21",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/529943367",
+ "maj_rne": "2026-09-24T11:54:04",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JOANNA",
+   "nom": "JOURDES",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FRANCK",
+   "nom": "SYLVAIRE",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/529943367",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 68.31Z, agences immobilières.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/529943367",
+  "date": "2026-12-09"
+ }
+}
