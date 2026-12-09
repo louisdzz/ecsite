@@ -88715,6 +88715,76 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "yj-conseil",
+   "nom": "YJ Conseil",
+   "categorie": "cgp",
+   "siren": "508204211",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/yj-conseil.html",
+   "crm": null,
+   "orias": "13000622",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "conseils-by-aurelie",
+   "nom": "Conseils By Aurelie",
+   "categorie": "cgp",
+   "siren": "824901714",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/conseils-by-aurelie.html",
+   "crm": null,
+   "orias": "17001216",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "legoupil-patrimoine",
+   "nom": "Legoupil Patrimoine",
+   "categorie": "cgp",
+   "siren": "879283679",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/legoupil-patrimoine.html",
+   "crm": null,
+   "orias": "20001303",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "zephyr-patrimoine",
+   "nom": "Zephyr Patrimoine",
+   "categorie": "cgp",
+   "siren": "889861837",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/zephyr-patrimoine.html",
+   "crm": null,
+   "orias": "20008354",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "velours-finance",
+   "nom": "Velours Finance",
+   "categorie": "cgp",
+   "siren": "942349978",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/velours-finance.html",
+   "crm": null,
+   "orias": "25004249",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
   }
  ],
  "personnes": [
@@ -132285,6 +132355,46 @@
    "maison": "stc-partners",
    "siren": "521992537",
    "chemin": "p/bruno-thomas.html"
+  },
+  {
+   "slug": "yann-jourdren",
+   "nom": "Yann Jourdren",
+   "fonction": "Gérant",
+   "maison": "yj-conseil",
+   "siren": "508204211",
+   "chemin": "p/yann-jourdren.html"
+  },
+  {
+   "slug": "aurelie-taeymans",
+   "nom": "Aurelie Taeymans",
+   "fonction": "Gérant",
+   "maison": "conseils-by-aurelie",
+   "siren": "824901714",
+   "chemin": "p/aurelie-taeymans.html"
+  },
+  {
+   "slug": "amelie-legoupil",
+   "nom": "Amelie Legoupil",
+   "fonction": "Gérant",
+   "maison": "legoupil-patrimoine",
+   "siren": "879283679",
+   "chemin": "p/amelie-legoupil.html"
+  },
+  {
+   "slug": "cedric-rouviere",
+   "nom": "Cedric Rouviere",
+   "fonction": "Gérant",
+   "maison": "zephyr-patrimoine",
+   "siren": "889861837",
+   "chemin": "p/cedric-rouviere.html"
+  },
+  {
+   "slug": "erwan-nicolas",
+   "nom": "Erwan Nicolas",
+   "fonction": "Président de SAS",
+   "maison": "velours-finance",
+   "siren": "942349978",
+   "chemin": "p/erwan-nicolas.html"
   }
  ],
  "refus": [
@@ -136035,6 +136145,21 @@
   {
    "personne": "Eric Sakoun",
    "motif": "homonymie ou mandats multiples non résolus"
+  },
+  {
+   "maison": "Hets Capital",
+   "siren": "479950339",
+   "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
+  },
+  {
+   "maison": "Point Nine France",
+   "siren": "917892317",
+   "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
+  },
+  {
+   "maison": "Leto Partners",
+   "siren": "948965702",
+   "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
   }
  ],
  "retraits": []

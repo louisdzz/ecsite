@@ -1,0 +1,58 @@
+{
+ "nom_usuel": "Velours Finance",
+ "categorie": "cgp",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "942349978",
+ "denomination": "VELOURS FINANCE",
+ "nom_complet": "VELOURS FINANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2025-03-12",
+ "ville": "QUIMPER",
+ "actif": true,
+ "naf": "00.00Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/942349978",
+ "maj_rne": "2026-09-28T01:04:53",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ERWAN",
+   "nom": "NICOLAS",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/942349978",
+  "numero": "25004249",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Inscrit",
+    "date": "06/06/2025"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Inscrit au registre ORIAS comme conseiller en investissements financiers (CIF), n° 25004249.",
+  "label": "registre ORIAS",
+  "url": "https://www.orias.fr/",
+  "date": "2026-12-09"
+ }
+}

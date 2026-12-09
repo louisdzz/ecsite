@@ -1,0 +1,70 @@
+{
+ "nom_usuel": "Leto Partners",
+ "categorie": "cgp",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "948965702",
+ "denomination": "LETO PARTNERS SAS",
+ "nom_complet": "LETO PARTNERS SAS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2023-02-20",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.19B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/948965702",
+ "maj_rne": "2026-09-27T09:53:42",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "GRÉGOIRE",
+   "nom": "ALADJIDI",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MÉLODIE",
+   "nom": "DE LA VALLÉE DE RARECOURT DE PIMODAN",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "TIELEMAN",
+   "nom": "FRANS",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/948965702",
+  "numero": "23007405",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Inscrit",
+    "date": "27/10/2023"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Inscrit au registre ORIAS comme conseiller en investissements financiers (CIF), n° 23007405.",
+  "label": "registre ORIAS",
+  "url": "https://www.orias.fr/",
+  "date": "2026-12-09"
+ }
+}

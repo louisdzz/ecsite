@@ -1,0 +1,70 @@
+{
+ "nom_usuel": "Conseils By Aurelie",
+ "categorie": "cgp",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "824901714",
+ "denomination": "CONSEILS BY AURELIE",
+ "nom_complet": "CONSEILS BY AURELIE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2017-01-04",
+ "ville": "MERVILLE",
+ "actif": true,
+ "naf": "66.19B",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/824901714",
+ "maj_rne": "2026-10-09T16:15:08",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "AURELIE",
+   "nom": "TAEYMANS",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/824901714",
+  "numero": "17001216",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COBSP",
+    "libelle": "Courtier en opérations de banque et en services de paiement",
+    "etat": "Supprimé",
+    "date": "10/01/2025"
+   },
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Supprimé",
+    "date": "10/01/2025"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Inscrit",
+    "date": "03/03/2017"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Inscrit au registre ORIAS comme conseiller en investissements financiers (CIF), n° 17001216.",
+  "label": "registre ORIAS",
+  "url": "https://www.orias.fr/",
+  "date": "2026-12-09"
+ }
+}
