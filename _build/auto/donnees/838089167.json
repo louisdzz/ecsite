@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Woorton",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "838089167",
+ "denomination": "WOORTON",
+ "nom_complet": "WOORTON",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2018-02-21",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "62.01Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/838089167",
+ "maj_rne": "2026-09-25T19:01:11",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CHARLIE",
+   "nom": "MERAUD",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "DEAN CONSTANTINE",
+   "nom": "SOVOLOS",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ZAHREDDINE",
+   "nom": "TOUAG",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/838089167",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.woorton.com/",
+ "site_pages": [
+  "https://www.woorton.com/",
+  "https://www.woorton.com/legal-information"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/woorton",
+  "source": "https://www.woorton.com/"
+ },
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 23 juillet 2026 (n° A2026-027), pour : échange de crypto-actifs contre des fonds; échange de crypto-actifs contre d’autres crypto-actifs; exécution d’ordres sur crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

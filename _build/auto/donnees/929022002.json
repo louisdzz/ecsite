@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "SwissBorg (Blocknodes)",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "929022002",
+ "denomination": "BLOCKNODES",
+ "nom_complet": "BLOCKNODES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2024-05-21",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "62.01Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/929022002",
+ "maj_rne": "2026-10-28T12:40:15",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "AURÉLIEN",
+   "nom": "GIRAUDON",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SVEN",
+   "nom": "RADULOVIC",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/929022002",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://swissborg.com/",
+ "site_pages": [
+  "https://swissborg.com/",
+  "https://swissborg.com/legal/list-of-risks-uk-only",
+  "https://swissborg.com/legal/pricing-policy",
+  "https://swissborg.com/legal/list-of-risks",
+  "https://swissborg.com/legal/swissborg-app-privacy-policy",
+  "https://swissborg.com/legal/swissborg-app-terms-of-use"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/11040884",
+  "source": "https://swissborg.com/"
+ },
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 5 mars 2026 (n° A2026-011), pour : conservation et administration de crypto-actifs pour le compte de clients; exécution d’ordres sur crypto-actifs pour le compte de clients; placement de crypto-actifs; fourniture de conseils en crypto-actifs; fourniture de services de gestion de portefeuille de crypto-actifs; fourniture de services de transfert de crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

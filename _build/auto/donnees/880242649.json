@@ -1,0 +1,58 @@
+{
+ "nom_usuel": "StackinSat",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "880242649",
+ "denomination": "STACKINSAT",
+ "nom_complet": "STACKINSAT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2020-01-03",
+ "ville": "BIDART",
+ "actif": true,
+ "naf": "58.29A",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/880242649",
+ "maj_rne": "2026-07-16T18:24:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JONATHAN",
+   "nom": "HERSCOVICI",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JOSSELIN",
+   "nom": "TONNELLIER",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/880242649",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://stackinsat.com",
+ "site_pages": [
+  "https://stackinsat.com",
+  "https://stackinsat.com/mentions-legales",
+  "https://stackinsat.com/mentions-legales/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 3 décembre 2026 (n° A2026-031), pour : réception et transmission d’ordres sur crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

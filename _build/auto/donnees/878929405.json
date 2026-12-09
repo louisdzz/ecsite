@@ -1,0 +1,73 @@
+{
+ "nom_usuel": "Aplo",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "878929405",
+ "denomination": "APLO",
+ "nom_complet": "APLO",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2019-10-16",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "63.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/878929405",
+ "maj_rne": "2026-09-29T13:48:12",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ARNAUD LAURENT",
+   "nom": "CARRERE",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SIMON CHARLES MICHEL",
+   "nom": "DOUYER",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JACQUES",
+   "nom": "LOLIEUX",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "OLIVER JULES",
+   "nom": "YATES",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/878929405",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.aplo.io/",
+ "site_pages": [
+  "https://www.aplo.io/",
+  "https://www.aplo.io/",
+  "https://www.aplo.io/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/aplocrypto",
+  "source": "https://www.aplo.io/"
+ },
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 30 juin 2026 (n° A2026-023), pour : conservation et administration de crypto-actifs pour le compte de clients; échange de crypto-actifs contre des fonds; échange de crypto-actifs contre d’autres crypto-actifs; exécution d’ordres sur crypto-actifs pour le compte de clients; fourniture de services de transfert de crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

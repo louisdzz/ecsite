@@ -1,0 +1,78 @@
+{
+ "nom_usuel": "Alphacap Digital Assets",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "908913114",
+ "denomination": "ALPHACAP DIGITAL ASSETS",
+ "nom_complet": "ALPHACAP DIGITAL ASSETS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2021-12-17",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.30Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/908913114",
+ "maj_rne": "2026-11-25T16:55:54",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "LOUIS-EDWIN GUILLAUME MARIE JOSEPH",
+   "nom": "DE TREDERN",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FRANCOIS",
+   "nom": "LAVIALE",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-BAPTISTE",
+   "nom": "PRACCA",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BAPTISTE",
+   "nom": "SAINT-MARTIN",
+   "qualite": "Président du conseil de surveillance"
+  },
+  {
+   "type": "pp",
+   "prenoms": "RÉMI PIERRE LAURENT",
+   "nom": "VAN OOTEGHEM",
+   "qualite": "Membre du conseil de surveillance"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/908913114",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.alphacap.fr/",
+ "site_pages": [
+  "https://alphacap.fr/",
+  "https://alphacap.fr/cadre-reglementaire",
+  "https://alphacap.fr/mentions-legales",
+  "https://alphacap.fr/informations-reglementaires",
+  "https://alphacap.fr/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 25 juin 2026 (n° A2026-021), pour : conservation et administration de crypto-actifs pour le compte de clients; fourniture de conseils en crypto-actifs; fourniture de services de gestion de portefeuille de crypto-actifs; fourniture de services de transfert de crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

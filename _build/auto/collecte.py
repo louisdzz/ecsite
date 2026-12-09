@@ -150,6 +150,8 @@ def main(src, out):
             "opposition_prospection": bool(a.get("opposition_diffusion_commerciale")), "registre_url": reg, "maj_rne": a.get("date_mise_a_jour_rne")})
         dirs = []
         for d in a.get("dirigeants") or []:
+            if "protég" in ((d.get("nom") or "") + (d.get("prenoms") or "") + (d.get("denomination") or "")).lower():
+                continue  # dirigeant dont l'identité est protégée au registre : jamais affiché
             q = d.get("qualite") or ""
             if re.search(r"commissaire aux comptes", q, re.I):
                 continue

@@ -1,0 +1,61 @@
+{
+ "nom_usuel": "Paymium",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "533264800",
+ "denomination": "PAYMIUM",
+ "nom_complet": "PAYMIUM",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2011-06-08",
+ "ville": "BOULOGNE-BILLANCOURT",
+ "actif": true,
+ "naf": "63.11Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/533264800",
+ "maj_rne": "2026-09-24T13:28:24",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "PIERRE",
+   "nom": "NOIZAT",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LAETITIA",
+   "nom": "ZITO",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/533264800",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.paymium.com",
+ "site_pages": [
+  "https://www.paymium.com/fr",
+  "https://www.paymium.com/fr/mentions-legales-donnees-personnelles",
+  "https://www.paymium.com/fr/documents-reglementaires"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/paymium",
+  "source": "https://www.paymium.com/fr"
+ },
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 22 juin 2026 (n° A2026-018), pour : conservation et administration de crypto-actifs pour le compte de clients; exploitation d’une plate-forme de négociation de crypto-actifs; échange de crypto-actifs contre des fonds; échange de crypto-actifs contre d’autres crypto-actifs; exécution d’ordres sur crypto-actifs pour le compte de clients; fourniture de services de transfert de crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}

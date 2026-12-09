@@ -64,6 +64,18 @@ CATS = {
     "fonds-pe": {"label": "Fonds de Private Equity & LBO", "metier": _FONDS, "questions": _FONDS_Q},
     "fonds-vc": {"label": "Fonds de Venture Capital", "metier": _FONDS, "questions": _FONDS_Q},
     "fonds-dette": {"label": "Fonds de dette", "metier": _FONDS, "questions": _FONDS_Q},
+    "actifs-numeriques": {"label": "Actifs numériques",
+            "metier": "Un prestataire de services sur crypto-actifs achète, vend, conserve ou gère des crypto-actifs pour ses clients. Depuis le règlement européen MiCA, il doit être agréé ; en France, l’agrément est délivré par l’Autorité des marchés financiers. Les services couverts, les frais et la conservation des actifs varient selon le prestataire.",
+            "questions": ["Quels services votre agrément MiCA couvre-t-il ?", "Qui conserve mes crypto-actifs, et sont-ils séparés de vos propres actifs ?", "Quels frais s’appliquent à l’achat, à la vente, à la conservation et au retrait ?"]},
+    "expatriation": {"label": "Expatriation & installation à l’étranger",
+            "metier": "Un cabinet d’accompagnement à l’expatriation prépare le départ et l’installation : résidence fiscale, structures locales, démarches administratives, famille. L’étendue des services et la rémunération varient selon le cabinet.",
+            "questions": ["Quels pays et quelles démarches prenez-vous en charge directement ?", "Avec quels avocats et fiscalistes travaillez-vous, en France et sur place ?", "Comment êtes-vous rémunérés ?"]},
+    "immobilier-patrimonial": {"label": "Investissement immobilier",
+            "metier": "Une agence ou un chasseur immobilier recherche, présente et négocie des biens pour ses clients. Les honoraires, le mandat et l’étendue de l’accompagnement varient selon la maison.",
+            "questions": ["Quel type de mandat proposez-vous, et qui vous rémunère ?", "Quels biens comparables avez-vous vendus ou trouvés récemment ?", "Qui suivra la recherche au quotidien ?"]},
+    "assurance-vie-lux": {"label": "Assurance-vie luxembourgeoise",
+            "metier": "Un courtier ou une plateforme d’assurance-vie luxembourgeoise conseille et place des contrats auprès d’assureurs de droit luxembourgeois. Les assureurs, les frais et les supports accessibles varient selon l’intermédiaire.",
+            "questions": ["Avec quels assureurs luxembourgeois travaillez-vous ?", "Quels frais s’appliquent à l’entrée, chaque année et sur les supports ?", "Comment êtes-vous rémunérés par les assureurs et par vos clients ?"]},
 }
 # Fiches personnes retirées à la demande des intéressés (droit d'opposition, RGPD art. 21) : jamais recréées.
 RETRAITS = {x["slug"] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "auto", "retraits.json"), encoding="utf-8"))}

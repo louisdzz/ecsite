@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Goin",
+ "categorie": "actifs-numeriques",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "liste blanche des prestataires de services sur crypto-actifs de l’AMF",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca"
+ },
+ "siren": "839009669",
+ "denomination": "GOIN",
+ "nom_complet": "GOIN (GOIN - FDA INVEST III)",
+ "sigle": null,
+ "enseigne": "GOIN - FDA INVEST III",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2018-04-13",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "62.01Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/839009669",
+ "maj_rne": "2026-10-15T14:34:15",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "TANGI",
+   "nom": "LE CALVEZ",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "EMMANUEL",
+   "nom": "LEVI-VALENSIN",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/839009669",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://goin-invest.com/",
+ "site_pages": [
+  "https://goin-invest.com/",
+  "https://goin-invest.com/fr/politiques/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/goin-invest",
+  "source": "https://goin-invest.com/"
+ },
+ "raison": {
+  "texte": "Agrément MiCA de prestataire de services sur crypto-actifs délivré par l’AMF le 19 juin 2025 (n° A2025-002), pour : conservation et administration de crypto-actifs pour le compte de clients; échange de crypto-actifs contre des fonds; échange de crypto-actifs contre d’autres crypto-actifs; exécution d’ordres sur crypto-actifs pour le compte de clients; fourniture de conseils en crypto-actifs; fourniture de services de gestion de portefeuille de crypto-actifs; fourniture de services de transfert de crypto-actifs pour le compte de clients.",
+  "label": "liste blanche des PSCA de l’AMF, publiée sur data.gouv.fr",
+  "url": "https://www.data.gouv.fr/datasets/liste-blanche-des-prestataires-de-services-sur-crypto-actifs-psca",
+  "date": "2026-12-09"
+ }
+}
