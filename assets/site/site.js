@@ -138,7 +138,7 @@
     var app = 'https://app.exit.club';
     box.innerHTML = '<div><p class="ne-k">Notes des exiters</p><h2 id="notes-exiters-titre">Ce que les membres ont vraiment payé chez ' + nom.replace(/</g, '&lt;') + '.</h2>'
       + '<p>Prix par action, frais réels, couches de SPV, délais, sorties. Notes anonymes des membres de l’Exit Club, réservées au club. Aucun acteur ne peut payer pour les modifier.</p>'
-      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/noter?acteur=' + slug + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes">Lire les notes</a></div></div>'
+      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/notes/noter?acteur=' + slug + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes">Lire les notes</a></div></div>'
       + '<div class="ne-flou" aria-hidden="true"><div class="ne-in"><div class="ne-big">4,1 <small>/ 5</small></div>' + rows + '</div><div class="ne-lock"><span>Réservé aux membres</span></div></div>';
     var hero = document.getElementById('pv-offre') || document.querySelector('main section');
     if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling);
@@ -155,19 +155,6 @@
   if (!m || !window.fetch) return;
   var slug = m[1];
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  /* Visiteur non membre : noter est ouvert à tous (9 décembre 2026). Les fiches du secondaire ont déjà leur encart. */
-  function inviter() {
-    if (document.getElementById('notes-exiters') || document.getElementById('noter-public')) return;
-    var h1 = document.querySelector('.pv-identity h1, h1');
-    var nom = h1 ? h1.textContent.trim() : 'cet acteur';
-    var box = document.createElement('section');
-    box.id = 'noter-public';
-    box.setAttribute('style', 'margin:28px 0;border-radius:18px;border:1px solid rgba(23,56,47,.16);background:#fff;padding:20px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px');
-    box.innerHTML = '<p style="margin:0;font-size:15px;line-height:1.5;color:#17382f">Client de ' + esc(nom) + ' ? Donnez votre avis, anonymement.</p>'
-      + '<a href="https://app.exit.club/noter?acteur=' + esc(slug) + '" style="display:inline-block;border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:600;text-decoration:none;background:#17382f;color:#f7f3e4">Noter anonymement</a>';
-    var hero = document.getElementById('pv-offre') || document.querySelector('main section');
-    if (hero && hero.parentNode) hero.parentNode.insertBefore(box, hero.nextSibling);
-  }
   function fr(v, d) { return v === null || v === undefined ? '–' : Number(v).toFixed(d === undefined ? 1 : d).replace('.', ','); }
   /* Membre sur une fiche du secondaire : l'encart flouté devient la vraie synthèse. */
   function secondaire(x, nom) {
@@ -182,7 +169,7 @@
     document.head.appendChild(css);
     var gauche = '<div><p class="ne-k">Notes des exiters · visible des seuls membres</p><h2 id="notes-exiters-titre">Ce que les membres ont vraiment payé chez ' + esc(nom) + '.</h2>'
       + '<p>' + (x.publiee ? 'Synthèse de ' + x.membres + ' membres. Médianes, anonymes. Aucun acteur ne peut payer pour les modifier.' : x.membres + ' note' + (x.membres > 1 ? 's' : '') + ' de membres sur 3. La synthèse s’affiche à 3 membres, pour l’anonymat.') + '</p>'
-      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/noter?acteur=' + esc(x.slug) + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes#' + esc(x.slug) + '">Lire les notes</a></div></div>';
+      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/notes/noter?acteur=' + esc(x.slug) + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes#' + esc(x.slug) + '">Lire les notes</a></div></div>';
     if (!x.publiee) { box.innerHTML = gauche; box.style.gridTemplateColumns = '1fr'; return; }
     var l = function (k, v) { return '<div class="ne-l"><span>' + esc(k) + '</span><b>' + v + '</b></div>'; };
     var frais = (x.libellesFrais || []).map(function (f) {
@@ -212,7 +199,6 @@
     fetch('https://app.exit.club/api/fiche-avis?slug=' + encodeURIComponent(slug) + '&nom=' + encodeURIComponent(nom), { credentials: 'include' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
-        if (d && d.membre === false) { inviter(); return; }
         if (!d || !d.membre || document.getElementById('avis-membres')) return;
         if (d.secondaire) secondaire(d.secondaire, nom);
         var TON = { positif: 'Les membres recommandent', mitige: 'Avis partagés des membres', negatif: 'Les membres mettent en garde', neutre: 'Cité par des membres' };
