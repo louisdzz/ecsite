@@ -155,6 +155,44 @@
   if (!m || !window.fetch) return;
   var slug = m[1];
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function fr(v, d) { return v === null || v === undefined ? '–' : Number(v).toFixed(d === undefined ? 1 : d).replace('.', ','); }
+  /* Membre sur une fiche du secondaire : l'encart flouté devient la vraie synthèse. */
+  function secondaire(x, nom) {
+    var box = document.getElementById('notes-exiters');
+    if (!box) return;
+    var app = 'https://app.exit.club';
+    var css = document.createElement('style');
+    css.textContent = '#notes-exiters .ne-vrai{background:rgba(247,243,228,.07);border:1px solid rgba(247,243,228,.15);border-radius:14px;padding:18px 20px}'
+      + '#notes-exiters .ne-l{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(247,243,228,.12);padding:7px 0;font-size:13px}'
+      + '#notes-exiters .ne-l b{font-variant-numeric:tabular-nums;white-space:nowrap;color:#f7f3e4}'
+      + '#notes-exiters .ne-t{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#d8b46a;margin:14px 0 4px;font-weight:600}';
+    document.head.appendChild(css);
+    var gauche = '<div><p class="ne-k">Notes des exiters · visible des seuls membres</p><h2 id="notes-exiters-titre">Ce que les membres ont vraiment payé chez ' + esc(nom) + '.</h2>'
+      + '<p>' + (x.publiee ? 'Synthèse de ' + x.membres + ' membres. Médianes, anonymes. Aucun acteur ne peut payer pour les modifier.' : x.membres + ' note' + (x.membres > 1 ? 's' : '') + ' de membres sur 3. La synthèse s’affiche à 3 membres, pour l’anonymat.') + '</p>'
+      + '<div class="ne-cta"><a class="ne-1" href="' + app + '/notes/noter?acteur=' + esc(x.slug) + '">J’ai investi avec eux : noter anonymement</a><a class="ne-2" href="' + app + '/notes#' + esc(x.slug) + '">Lire les notes</a></div></div>';
+    if (!x.publiee) { box.innerHTML = gauche; box.style.gridTemplateColumns = '1fr'; return; }
+    var l = function (k, v) { return '<div class="ne-l"><span>' + esc(k) + '</span><b>' + v + '</b></div>'; };
+    var frais = (x.libellesFrais || []).map(function (f) {
+      var v = (x.frais || {})[f.cle] || {};
+      var t = v.mediane !== null && v.mediane !== undefined ? fr(v.mediane) + ' %' : 'non communiqué';
+      if (v.nc && v.mediane !== null && v.mediane !== undefined) t += ' · ' + v.nc + ' non communiqué' + (v.nc > 1 ? 's' : '');
+      return l(f.label, t);
+    }).join('');
+    var transp = (x.criteres || {}).transparence;
+    var droite = '<div class="ne-vrai"><div class="ne-big">' + fr(x.noteGlobale) + ' <small>/ 5 · ' + x.membres + ' membres</small></div>'
+      + '<p class="ne-t">Frais réels, médianes</p>' + frais
+      + '<p class="ne-t">Prix et transparence</p>'
+      + l('Prix par action payé vs dernier tour', x.primeMediane === null || x.primeMediane === undefined ? '–' : (x.primeMediane > 0 ? '+' : '') + fr(x.primeMediane) + ' %')
+      + l('Transparence des frais', fr(transp) + ' / 5')
+      + l('Frais donnés par écrit', fr(x.ecritPart, 0) + ' %')
+      + l('SPV à plusieurs couches', fr(x.multiCouchesPart, 0) + ' %')
+      + l('Coût sur 5 ans hors carried', fr(x.coutMedian) + ' %')
+      + l('Confirmation de détention', fr(x.delaiConfirmation, 0) + ' jours')
+      + l('Recommandation', fr(x.recommandation) + ' / 10')
+      + '</div>';
+    box.innerHTML = gauche + droite;
+    box.style.alignItems = 'start';
+  }
   function go() {
     var h1 = document.querySelector('.pv-identity h1, h1');
     var nom = h1 ? h1.textContent.trim() : '';
@@ -162,6 +200,7 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (!d || !d.membre || document.getElementById('avis-membres')) return;
+        if (d.secondaire) secondaire(d.secondaire, nom);
         var TON = { positif: 'Les membres recommandent', mitige: 'Avis partagés des membres', negatif: 'Les membres mettent en garde', neutre: 'Cité par des membres' };
         var COUL = { positif: '#5fa30f', mitige: '#e3a43d', negatif: '#e0472b', neutre: '#9aa0ab' };
         var css = document.createElement('style');
