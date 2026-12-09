@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Acteo",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "339148264",
+ "denomination": "ACTEO",
+ "nom_complet": "ACTEO (ACTEO)",
+ "sigle": null,
+ "enseigne": "ACTEO",
+ "forme": null,
+ "forme_code": "6561",
+ "creation": "1986-05-01",
+ "ville": "LAGORD",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339148264",
+ "maj_rne": "2026-09-29T12:20:19",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "BEATRICE MARIE-THERESE",
+   "nom": "GRIZET (BEAUJAULT)",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ERIC JEAN-RENE",
+   "nom": "GAUTHIER",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "YANN XAVIER FRANCK ALAIN",
+   "nom": "LOIZEIL",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "HUBERT MARIE CHRISTIAN FRANCIS",
+   "nom": "SIZAIRE",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/339148264",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339148264",
+  "date": "2026-12-09"
+ }
+}

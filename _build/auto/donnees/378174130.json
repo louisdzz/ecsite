@@ -1,0 +1,72 @@
+{
+ "nom_usuel": "Avocagir",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "378174130",
+ "denomination": "AVOCAGIR",
+ "nom_complet": "AVOCAGIR",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Société d'exercice libéral à responsabilité limitée",
+ "forme_code": "5485",
+ "creation": "1990-01-01",
+ "ville": "BORDEAUX",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/378174130",
+ "maj_rne": "2026-09-22T18:36:24",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ANTOINE EUGENE YVES",
+   "nom": "BENDERDOUCH",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BRIGITTE",
+   "nom": "CHEMIN-DUFRANC",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN",
+   "nom": "CORONAT",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MARC",
+   "nom": "DUFRANC",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MICHEL",
+   "nom": "DUFRANC",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/378174130",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/378174130",
+  "date": "2026-12-09"
+ }
+}

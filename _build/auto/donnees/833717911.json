@@ -1,0 +1,90 @@
+{
+ "nom_usuel": "Ewen Avocats",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales (relevé au CRM)",
+  "url": null
+ },
+ "siren": "833717911",
+ "denomination": "EWEN AVOCATS",
+ "nom_complet": "EWEN AVOCATS",
+ "sigle": null,
+ "enseigne": "EWEN AVOCATS",
+ "forme": null,
+ "forme_code": "6220",
+ "creation": "2017-12-15",
+ "ville": "NANTES",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/833717911",
+ "maj_rne": "2026-09-25T17:37:24",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "EMMANUEL MARIE JEAN-BAPTISTE",
+   "nom": "CHENEVAL",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ETIENNE",
+   "nom": "DE LARMINAT",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANTOINE",
+   "nom": "FEREZOU",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "GUILLAUME",
+   "nom": "FOURQUET",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "OCEANE ARIELLE",
+   "nom": "GOURSAUD",
+   "qualite": "Contrôleur de gestion"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CELIA HELENE MARIE",
+   "nom": "MARTIN-GRIT (GRIT)",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pm",
+   "denomination": "MAJELI AVOCAT",
+   "siren": "799043526",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pm",
+   "denomination": "POULARD AVOCAT",
+   "siren": "844643551",
+   "qualite": "Administrateur"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/833717911",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/833717911",
+  "date": "2026-12-09"
+ }
+}
