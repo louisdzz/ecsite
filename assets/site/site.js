@@ -188,6 +188,7 @@
       + l('SPV à plusieurs couches', fr(x.multiCouchesPart, 0) + ' %')
       + l('Coût sur 5 ans hors carried', fr(x.coutMedian) + ' %')
       + l('Délai de closing', fr(x.delaiConfirmation, 0) + ' jours')
+      + (x.sortieProposeePart !== null && x.sortieProposeePart !== undefined ? l('Sortie proposée avant l’IPO', fr(x.sortieProposeePart, 0) + ' % des membres') : '')
       + l('Recommandation', fr(x.recommandation) + ' / 10')
       + '</div>';
     box.innerHTML = gauche + droite;
