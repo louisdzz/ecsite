@@ -1,0 +1,72 @@
+{
+ "nom_usuel": "Cimalpes",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel",
+  "url": "https://cimalpes.com/fr/mentions-legales/"
+ },
+ "siren": "450974332",
+ "denomination": "CIMALPES",
+ "nom_complet": "CIMALPES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2003-12-01",
+ "ville": "ALBERTVILLE",
+ "actif": true,
+ "naf": "68.32A",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/450974332",
+ "maj_rne": "2026-10-09T17:51:23",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "BENJAMIN MARTIN PAUL LOUIS",
+   "nom": "BERGER",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pm",
+   "denomination": "B2",
+   "siren": "894156249",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/450974332",
+  "numero": "26004875",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Inscrit",
+    "date": "03/04/2026"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": "https://www.cimalpes.com/",
+ "site_pages": [
+  "https://cimalpes.com/fr/",
+  "https://cimalpes.com/fr/mentions-legales/",
+  "https://cimalpes.com/fr/",
+  "https://cimalpes.com/fr/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/cimalpes",
+  "source": "https://cimalpes.com/fr/"
+ },
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 68.32A, administration d’immeubles et autres biens immobiliers.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/450974332",
+  "date": "2026-12-09"
+ }
+}

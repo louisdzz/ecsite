@@ -88589,6 +88589,34 @@
    "amf": null,
    "opposition_prospection": true,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "cote-d-azur-sotheby-s-international-realty",
+   "nom": "Côte d'Azur Sotheby's International Realty",
+   "categorie": "immobilier-patrimonial",
+   "siren": "439192832",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/cote-d-azur-sotheby-s-international-realty.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "cimalpes",
+   "nom": "Cimalpes",
+   "categorie": "immobilier-patrimonial",
+   "siren": "450974332",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/cimalpes.html",
+   "crm": null,
+   "orias": "26004875",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
   }
  ],
  "personnes": [
@@ -132055,6 +132083,22 @@
    "maison": "daniel-feau",
    "siren": "852339589",
    "chemin": "p/charles-marie-jottras.html"
+  },
+  {
+   "slug": "maud-damevin",
+   "nom": "Maud Damevin",
+   "fonction": "Gérant",
+   "maison": "cote-d-azur-sotheby-s-international-realty",
+   "siren": "439192832",
+   "chemin": "p/maud-damevin.html"
+  },
+  {
+   "slug": "benjamin-berger",
+   "nom": "Benjamin Berger",
+   "fonction": "Directeur général délégué",
+   "maison": "cimalpes",
+   "siren": "450974332",
+   "chemin": "p/benjamin-berger.html"
   }
  ],
  "refus": [
