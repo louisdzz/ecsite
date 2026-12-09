@@ -88617,6 +88617,104 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "brunswick-societe-d-avocats",
+   "nom": "Brunswick Société d'Avocats",
+   "categorie": "avocats",
+   "siren": "352242879",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/brunswick-societe-d-avocats.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "chassany-watrelot-associes",
+   "nom": "Chassany Watrelot & Associés",
+   "categorie": "avocats",
+   "siren": "353560063",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/chassany-watrelot-associes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "de-guillenchmidt-associes",
+   "nom": "De Guillenchmidt & Associés",
+   "categorie": "avocats",
+   "siren": "511378002",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/de-guillenchmidt-associes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "stc-partners",
+   "nom": "STC Partners",
+   "categorie": "avocats",
+   "siren": "521992537",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/stc-partners.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "kramer-levin",
+   "nom": "Kramer Levin",
+   "categorie": "avocats",
+   "siren": "784352429",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/kramer-levin.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "valoren",
+   "nom": "Valoren",
+   "categorie": "avocats",
+   "siren": "883482341",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/valoren.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "klein-wenner",
+   "nom": "Klein Wenner",
+   "categorie": "avocats",
+   "siren": "898724240",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/klein-wenner.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-09"
   }
  ],
  "personnes": [
@@ -132099,6 +132197,94 @@
    "maison": "cimalpes",
    "siren": "450974332",
    "chemin": "p/benjamin-berger.html"
+  },
+  {
+   "slug": "philippe-brunswick",
+   "nom": "Philippe Brunswick",
+   "fonction": "Gérant",
+   "maison": "brunswick-societe-d-avocats",
+   "siren": "352242879",
+   "chemin": "p/philippe-brunswick.html"
+  },
+  {
+   "slug": "jerome-watrelot",
+   "nom": "Jerome Watrelot",
+   "fonction": "Président de SAS",
+   "maison": "chassany-watrelot-associes",
+   "siren": "353560063",
+   "chemin": "p/jerome-watrelot.html"
+  },
+  {
+   "slug": "delphine-bariani",
+   "nom": "Delphine Bariani",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/delphine-bariani.html"
+  },
+  {
+   "slug": "pierre-bouley",
+   "nom": "Pierre Bouley",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/pierre-bouley.html"
+  },
+  {
+   "slug": "frederic-bucher",
+   "nom": "Frederic Bucher",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/frederic-bucher.html"
+  },
+  {
+   "slug": "christian-couderc",
+   "nom": "Christian Couderc",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/christian-couderc.html"
+  },
+  {
+   "slug": "herve-antoine-couderc",
+   "nom": "Herve-Antoine Couderc",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/herve-antoine-couderc.html"
+  },
+  {
+   "slug": "serge-durox",
+   "nom": "Serge Durox",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/serge-durox.html"
+  },
+  {
+   "slug": "patricia-emeriau",
+   "nom": "Patricia Emeriau",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/patricia-emeriau.html"
+  },
+  {
+   "slug": "etienne-pujol",
+   "nom": "Etienne Pujol",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/etienne-pujol.html"
+  },
+  {
+   "slug": "bruno-thomas",
+   "nom": "Bruno Thomas",
+   "fonction": "Gérant",
+   "maison": "stc-partners",
+   "siren": "521992537",
+   "chemin": "p/bruno-thomas.html"
   }
  ],
  "refus": [

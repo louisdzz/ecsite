@@ -1,0 +1,108 @@
+{
+ "nom_usuel": "STC Partners",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-09",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/521992537"
+ },
+ "siren": "521992537",
+ "denomination": "STC PARTNERS",
+ "nom_complet": "STC PARTNERS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Société d'exercice libéral à responsabilité limitée",
+ "forme_code": "5485",
+ "creation": "2010-04-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/521992537",
+ "maj_rne": "2026-07-23T09:49:51",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "DELPHINE",
+   "nom": "BARIANI",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PIERRE",
+   "nom": "BOULEY",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FREDERIC",
+   "nom": "BUCHER",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CHRISTIAN",
+   "nom": "COUDERC",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "HERVE-ANTOINE",
+   "nom": "COUDERC",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SERGE",
+   "nom": "DUROX",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PATRICIA MARIE ANDREE",
+   "nom": "EMERIAU",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEANINE",
+   "nom": "THOMAS (FRANCESCHI)",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LIONEL ANDRE OLIVIER",
+   "nom": "JUNG-DUCASSE-ALLEGRET (JUNG)",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ETIENNE",
+   "nom": "PUJOL",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BRUNO GEORGES",
+   "nom": "THOMAS",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/521992537",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/521992537",
+  "date": "2026-12-09"
+ }
+}
