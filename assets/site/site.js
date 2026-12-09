@@ -198,3 +198,46 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
+
+/* Liste de L'Annuaire : pastille « Noté par les membres » sur les acteurs notés,
+   seulement pour un membre connecté à app.exit.club. Un visiteur non membre ne
+   voit rien. Un nombre de notes, la moyenne des étoiles à partir de 3 notes,
+   jamais un nom. */
+(function () {
+  var results = document.getElementById('results');
+  if (!results || !window.fetch) return;
+  var acteurs = null;
+  function texte(l) {
+    if (l.moyenne !== null && l.moyenne !== undefined) return '★ ' + String(l.moyenne).replace('.', ',') + ' · ' + l.n + ' membres';
+    if (l.n > 0) return 'Noté par ' + l.n + ' membre' + (l.n > 1 ? 's' : '');
+    return 'Avis des membres';
+  }
+  function decorer() {
+    if (!acteurs) return;
+    results.querySelectorAll('article.house > a[href^="/f/"]').forEach(function (a) {
+      if (a.querySelector('.house-membres')) return;
+      var slug = decodeURIComponent(a.getAttribute('href').slice(3)).replace(/[\/?#].*$/, '');
+      var l = acteurs[slug];
+      if (!l || !(l.n > 0 || l.avis)) return;
+      var s = document.createElement('span');
+      s.className = 'house-membres';
+      s.title = 'Visible seulement par les membres de l’Exit Club';
+      s.textContent = texte(l);
+      a.appendChild(s);
+    });
+  }
+  fetch('https://app.exit.club/api/annuaire-notes', { credentials: 'include' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.membre || !d.acteurs) return;
+      acteurs = d.acteurs;
+      var css = document.createElement('style');
+      css.textContent = '.house-membres{align-self:flex-start;margin-top:auto;transform:translateY(10px);display:inline-flex;align-items:center;gap:6px;border-radius:999px;background:#17382f;color:#f7f3e4;font-size:10.5px;font-weight:600;letter-spacing:.02em;line-height:1;padding:6px 10px;white-space:nowrap}'
+        + '.house-membres::before{content:"Membres";font-weight:500;opacity:.7;text-transform:uppercase;letter-spacing:.1em;font-size:9px}'
+        + '@media(max-width:560px){.house-membres{font-size:10px;padding:5px 8px}.house-membres::before{display:none}}';
+      document.head.appendChild(css);
+      decorer();
+      try { new MutationObserver(decorer).observe(results, { childList: true }); } catch (e) {}
+    })
+    .catch(function () {});
+})();
