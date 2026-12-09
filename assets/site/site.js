@@ -187,7 +187,7 @@
       + l('Frais donnés par écrit', fr(x.ecritPart, 0) + ' %')
       + l('SPV à plusieurs couches', fr(x.multiCouchesPart, 0) + ' %')
       + l('Coût sur 5 ans hors carried', fr(x.coutMedian) + ' %')
-      + l('Confirmation de détention', fr(x.delaiConfirmation, 0) + ' jours')
+      + l('Délai de closing', fr(x.delaiConfirmation, 0) + ' jours')
       + l('Recommandation', fr(x.recommandation) + ' / 10')
       + '</div>';
     box.innerHTML = gauche + droite;
