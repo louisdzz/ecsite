@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "212 Yachts",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/752595413"
+ },
+ "siren": "752595413",
+ "denomination": "TWO TWELVE YACHTS GROUP",
+ "nom_complet": "TWO TWELVE YACHTS GROUP (212 YACHTS)",
+ "sigle": null,
+ "enseigne": "212 YACHTS",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2012-06-01",
+ "ville": "ANTIBES",
+ "actif": true,
+ "naf": "46.14Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/752595413",
+ "maj_rne": "2026-09-24T18:34:29",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JENNY HAZEL",
+   "nom": "CAIRD",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/752595413",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

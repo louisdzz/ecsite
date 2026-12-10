@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "CSO Yachts",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/799850367"
+ },
+ "siren": "799850367",
+ "denomination": "CSO YACHTS MANAGEMENT",
+ "nom_complet": "CSO YACHTS MANAGEMENT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2014-01-02",
+ "ville": "CANNES",
+ "actif": true,
+ "naf": "47.99B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/799850367",
+ "maj_rne": "2026-09-25T00:40:47",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ELISABETH CHRISTINE",
+   "nom": "NIEK (FINNINGER)",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/799850367",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Bernard Gallay Yacht Brokerage",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/388079972"
+ },
+ "siren": "388079972",
+ "denomination": "BGYB",
+ "nom_complet": "BGYB",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "1992-06-01",
+ "ville": "MONTPELLIER",
+ "actif": true,
+ "naf": "47.64Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/388079972",
+ "maj_rne": "2026-09-28T18:14:17",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "BERNARD",
+   "nom": "GALLAY",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/388079972",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "L'Écho Nautique",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/435303367"
+ },
+ "siren": "435303367",
+ "denomination": "L'ECHO NAUTIQUE",
+ "nom_complet": "L'ECHO NAUTIQUE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2001-04-02",
+ "ville": "SAINT-TROPEZ",
+ "actif": true,
+ "naf": "77.21Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/435303367",
+ "maj_rne": "2026-09-23T10:14:15",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "DOMINIQUE ANDREE",
+   "nom": "GAPILLOUT",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/435303367",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

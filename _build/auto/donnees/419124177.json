@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Ocean Independence French Riviera",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419124177"
+ },
+ "siren": "419124177",
+ "denomination": "OCEAN INDEPENDENCE",
+ "nom_complet": "OCEAN INDEPENDENCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "1998-06-08",
+ "ville": "VALLAURIS",
+ "actif": true,
+ "naf": "46.14Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419124177",
+ "maj_rne": "2026-11-02T13:39:09",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ALEXANDER LAURENZ GASTON",
+   "nom": "HÜRZELER",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LANA JOLANDA CATHARINA",
+   "nom": "HÜRZELER-BECKMANN (HÜRZELER)",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PETER PAUL ANDREAS",
+   "nom": "HÜRZELER",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/419124177",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

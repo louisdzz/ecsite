@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Arthaud Yachting",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/812842706"
+ },
+ "siren": "812842706",
+ "denomination": "ARTHAUD YACHTING",
+ "nom_complet": "ARTHAUD YACHTING (RIVIERA MARINE INDUSTRIE) (RMI)",
+ "sigle": "RMI",
+ "enseigne": "RIVIERA MARINE INDUSTRIE",
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2015-07-15",
+ "ville": "CANNES",
+ "actif": true,
+ "naf": "77.21Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/812842706",
+ "maj_rne": "2026-07-16T18:10:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "HUGO",
+   "nom": "PRAT",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/812842706",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}

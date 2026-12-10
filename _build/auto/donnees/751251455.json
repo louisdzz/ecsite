@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Northrop & Johnson France",
+ "categorie": "yachting",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre), adresse identique à celle publiée par MYBA",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/751251455"
+ },
+ "siren": "751251455",
+ "denomination": "NORTHROP AND JOHNSON FRANCE",
+ "nom_complet": "NORTHROP AND JOHNSON FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2012-04-11",
+ "ville": "ANTIBES",
+ "actif": true,
+ "naf": "77.21Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/751251455",
+ "maj_rne": "2026-09-24T18:12:05",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "WILLIAM BRETT",
+   "nom": "MCGILL",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MICHAEL HARVEY",
+   "nom": "MCLAMB",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALESSANDRA",
+   "nom": "NENCI",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "DANIEL",
+   "nom": "ZIRIAKUS",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/751251455",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de MYBA, l’association mondiale des courtiers en yachts, avec un bureau en France d’après l’annuaire des membres.",
+  "label": "MYBA, annuaire des membres",
+  "url": "https://www.myba-association.com/en/myba-members.cfm",
+  "date": "2026-12-10"
+ }
+}
