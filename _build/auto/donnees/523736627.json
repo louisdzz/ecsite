@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Let's Fly Helicopter and Jet",
+ "categorie": "jets",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/523736627"
+ },
+ "siren": "523736627",
+ "denomination": "LET'S FLY HELICOPTER AND JET",
+ "nom_complet": "LET'S FLY HELICOPTER AND JET",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2010-06-01",
+ "ville": "CANNES",
+ "actif": true,
+ "naf": "33.16Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/523736627",
+ "maj_rne": "2026-09-24T09:46:04",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JULIE",
+   "nom": "BIANCHINI (ALEZRA)",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CEDRIC",
+   "nom": "BIANCHINI",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/523736627",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Exploitant français titulaire d’un certificat de transporteur aérien (n° FR.AOC.0124) avec des avions d’affaires, d’après la liste des exploitants publiée par la Direction générale de l’aviation civile (mise à jour du 3 septembre 2024).",
+  "label": "DGAC, liste des exploitants avions ayant un CTA",
+  "url": "https://www.ecologie.gouv.fr/politiques-publiques/transport-public-prive",
+  "date": "2026-12-10"
+ }
+}

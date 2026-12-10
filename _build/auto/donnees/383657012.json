@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Airailes",
+ "categorie": "jets",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/383657012"
+ },
+ "siren": "383657012",
+ "denomination": "AIRAILES",
+ "nom_complet": "AIRAILES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1991-11-18",
+ "ville": "HUSSEREN-LES-CHATEAUX",
+ "actif": true,
+ "naf": "51.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/383657012",
+ "maj_rne": "2026-11-12T19:04:22",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "GUY-ERIC",
+   "nom": "OUMIER",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BRIGITTE",
+   "nom": "OUMIER (STOFFEL)",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/383657012",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Exploitant français titulaire d’un certificat de transporteur aérien (n° FR.AOC.0035) avec des avions d’affaires, d’après la liste des exploitants publiée par la Direction générale de l’aviation civile (mise à jour du 3 septembre 2024).",
+  "label": "DGAC, liste des exploitants avions ayant un CTA",
+  "url": "https://www.ecologie.gouv.fr/politiques-publiques/transport-public-prive",
+  "date": "2026-12-10"
+ }
+}
