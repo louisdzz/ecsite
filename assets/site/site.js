@@ -104,7 +104,7 @@
    Les notes vivent dans l'espace membres (app.exit.club/notes). Rien de réel n'est
    affiché ici : le contenu flouté est décoratif. */
 (function () {
-  var ACTEURS = ['maresquier-partners','upscalers','clifton-partners','fish','hiive','forge-global','equityzen','caplight','nasdaq-private-market','zanbato','mvp-manhattan-venture-partners','g-squared','industry-ventures','isomer-capital','giano-capital','ltv-long-term-value-partners','rift-capital','tempocap'];
+  var ACTEURS = ['maresquier-partners','upscalers','clifton-partners','fish','hiive','forge-global','equityzen','caplight','nasdaq-private-market','zanbato','mvp-manhattan-venture-partners','g-squared','industry-ventures','isomer-capital','giano-capital','ltv-long-term-value-partners','rift-capital','tempocap','stableton','swissquote','ubs-asset-management'];
   var m = location.pathname.match(/^\/f\/([a-z0-9-]+?)(?:\.html)?\/?$/);
   if (!m || ACTEURS.indexOf(m[1]) < 0) return;
   var slug = m[1];
