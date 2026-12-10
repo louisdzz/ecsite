@@ -1,0 +1,55 @@
+{
+ "nom_usuel": "Artcurial",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440088235"
+ },
+ "siren": "440088235",
+ "denomination": "ARTCURIAL S.A.S.",
+ "nom_complet": "ARTCURIAL S.A.S.",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2001-11-27",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "47.79Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440088235",
+ "maj_rne": "2026-09-23T11:43:03",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "ARTCURIAL",
+   "siren": "301483814",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/440088235",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.artcurial.com/",
+ "site_pages": [
+  "https://www.artcurial.com/",
+  "https://www.artcurial.com/mentions-legales/mentions-legales",
+  "https://www.artcurial.com/mentions-legales/rgpd-artcurial-protection-des-donnees-personnelles"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/artcurial",
+  "source": "https://www.artcurial.com/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

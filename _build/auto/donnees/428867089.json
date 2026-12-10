@@ -1,0 +1,51 @@
+{
+ "nom_usuel": "Rossini",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/428867089"
+ },
+ "siren": "428867089",
+ "denomination": "GROUPE ROSSINI",
+ "nom_complet": "GROUPE ROSSINI",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SA à conseil d'administration",
+ "forme_code": "5599",
+ "creation": "2000-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/428867089",
+ "maj_rne": "2026-09-23T07:30:40",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "FORTUNA MAJOR",
+   "siren": "902473552",
+   "qualite": "Administrateur"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/428867089",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.rossini.fr/",
+ "site_pages": [
+  "https://www.rossini.fr/",
+  "https://www.rossini.fr/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

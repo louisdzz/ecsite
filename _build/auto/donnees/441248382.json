@@ -1,0 +1,71 @@
+{
+ "nom_usuel": "Cannes Enchères",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441248382"
+ },
+ "siren": "441248382",
+ "denomination": "CANNES ENCHERES",
+ "nom_complet": "CANNES ENCHERES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2002-01-24",
+ "ville": "CANNES",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441248382",
+ "maj_rne": "2026-09-23T12:19:54",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CARINE GABRIELLE MICHELLE",
+   "nom": "AYMARD",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALEXANDRE CHARLES NICOLAS",
+   "nom": "DEBUSSY",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MARIE-VICTOIRE MICHELE SOLANDE",
+   "nom": "DEBUSSY",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "NICOLAS CHARLES ANDRE",
+   "nom": "DEBUSSY",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/441248382",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.cannes-encheres.com/",
+ "site_pages": [
+  "https://www.cannes-encheres.com/",
+  "https://www.cannes-encheres.com/mentions-legales-rgpd/",
+  "https://www.cannes-encheres.com/mentions-legales-rgpd/",
+  "https://www.cannes-encheres.com/mentions-legales-rgpd/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

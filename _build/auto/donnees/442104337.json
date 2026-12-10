@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Lucien Paris",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442104337"
+ },
+ "siren": "442104337",
+ "denomination": "LUCIEN PARIS",
+ "nom_complet": "LUCIEN PARIS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2002-05-22",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442104337",
+ "maj_rne": "2026-09-23T12:44:52",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CHRISTOPHE",
+   "nom": "LUCIEN",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/442104337",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.lucienparis.com/",
+ "site_pages": [
+  "https://www.lucienparis.com/",
+  "https://www.lucienparis.com/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/lucien-paris-commissaire-priseur",
+  "source": "https://www.lucienparis.com/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

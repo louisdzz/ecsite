@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Ader",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/450500707"
+ },
+ "siren": "450500707",
+ "denomination": "ADER SARL",
+ "nom_complet": "ADER SARL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2003-10-20",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "47.79Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/450500707",
+ "maj_rne": "2026-09-23T16:20:12",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "XAVIER",
+   "nom": "DOMINIQUE",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PAUL DAVID",
+   "nom": "NORDMANN",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/450500707",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://ader-paris.fr/",
+ "site_pages": [
+  "https://ader-paris.fr/",
+  "https://ader-paris.fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/ader-nordmann",
+  "source": "https://ader-paris.fr/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

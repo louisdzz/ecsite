@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Tajan",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/398182295"
+ },
+ "siren": "398182295",
+ "denomination": "TAJAN",
+ "nom_complet": "TAJAN",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SA à conseil d'administration",
+ "forme_code": "5599",
+ "creation": "1994-07-05",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "47.79Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/398182295",
+ "maj_rne": "2026-09-22T23:34:19",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CHARLES-EDOUARD",
+   "nom": "CHALLEMEL DU ROZIER",
+   "qualite": "Président du conseil d’administration et directeur général"
+  },
+  {
+   "type": "pm",
+   "denomination": "AXIO TRANSMISSION",
+   "siren": "812668192",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pm",
+   "denomination": "BIGORNEAUX ET CIE",
+   "siren": "843247636",
+   "qualite": "Administrateur"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/398182295",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.tajan.com/",
+ "site_pages": [
+  "https://www.tajan.com/",
+  "https://www.tajan.com/fr/mentions-legales-etude-tajan/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/tajan",
+  "source": "https://www.tajan.com/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

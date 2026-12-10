@@ -1,0 +1,69 @@
+{
+ "nom_usuel": "Beaussant Lefèvre & Associés",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/443080338"
+ },
+ "siren": "443080338",
+ "denomination": "BEAUSSANT LEFEVRE & ASSOCIES",
+ "nom_complet": "BEAUSSANT LEFEVRE & ASSOCIES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2002-09-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/443080338",
+ "maj_rne": "2026-09-23T13:16:50",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "ARTHUR DE MORAS ART CONSEIL",
+   "siren": "894790856",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "VINCENT HERAUD ART CONSEIL",
+   "siren": "903711711",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pm",
+   "denomination": "THEO LAVIGNON ART CONSEIL",
+   "siren": "903937464",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pm",
+   "denomination": "REAUMUR",
+   "siren": "904180585",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/443080338",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.beaussant-lefevre.com/",
+ "site_pages": [
+  "https://www.beaussantlefevre.com/",
+  "https://www.beaussantlefevre.com/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

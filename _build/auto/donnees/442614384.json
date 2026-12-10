@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Osenat",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442614384"
+ },
+ "siren": "442614384",
+ "denomination": "OSENAT",
+ "nom_complet": "OSENAT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2002-07-01",
+ "ville": "FONTAINEBLEAU",
+ "actif": true,
+ "naf": "47.79Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442614384",
+ "maj_rne": "2026-09-27T01:18:21",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JEAN-CHRISTOPHE PAUL",
+   "nom": "CHATAIGNIER",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN PIERRE",
+   "nom": "OSENAT",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/442614384",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.osenat.com/",
+ "site_pages": [
+  "https://www.osenat.com/",
+  "https://www.osenat.com/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/osenat",
+  "source": "https://www.osenat.com/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

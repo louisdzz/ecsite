@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "De Baecque et Associés",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/509647186"
+ },
+ "siren": "509647186",
+ "denomination": "DE BAECQUE ET ASSOCIES",
+ "nom_complet": "DE BAECQUE ET ASSOCIES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2008-10-23",
+ "ville": "LYON",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/509647186",
+ "maj_rne": "2026-09-24T05:41:40",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ETIENNE",
+   "nom": "DE BAECQUE",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pm",
+   "denomination": "JM. SARRAU",
+   "siren": "830841797",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/509647186",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.debaecque.fr/",
+ "site_pages": [
+  "https://www.debaecque.fr/",
+  "https://www.debaecque.fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/de-baecque-et-associes",
+  "source": "https://www.debaecque.fr/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

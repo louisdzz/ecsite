@@ -1,0 +1,51 @@
+{
+ "nom_usuel": "Gros & Delettrez",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440528230"
+ },
+ "siren": "440528230",
+ "denomination": "GROS & DELETTREZ",
+ "nom_complet": "GROS & DELETTREZ",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2002-01-14",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440528230",
+ "maj_rne": "2026-10-16T17:38:28",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "PIALIS SAS",
+   "siren": "793472655",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/440528230",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.gros-delettrez.com/",
+ "site_pages": [
+  "https://www.gros-delettrez.com/",
+  "https://www.gros-delettrez.com/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

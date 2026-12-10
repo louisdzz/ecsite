@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Piasa",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440257145"
+ },
+ "siren": "440257145",
+ "denomination": "PIASA",
+ "nom_complet": "PIASA",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2001-12-13",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "47.79Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440257145",
+ "maj_rne": "2026-12-07T16:54:10",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "FREDERIC",
+   "nom": "CHAMBRE",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "FINANCIERE PIASA",
+   "siren": "501706618",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/440257145",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.piasa.fr/",
+ "site_pages": [
+  "https://www.piasa.fr/",
+  "https://www.piasa.fr/fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/piasa",
+  "source": "https://www.piasa.fr/"
+ },
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}

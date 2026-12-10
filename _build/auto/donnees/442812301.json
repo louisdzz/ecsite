@@ -1,0 +1,61 @@
+{
+ "nom_usuel": "Aguttes",
+ "categorie": "art-collection",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442812301"
+ },
+ "siren": "442812301",
+ "denomination": "AGUTTES",
+ "nom_complet": "AGUTTES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2002-07-10",
+ "ville": "NEUILLY-SUR-SEINE",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/442812301",
+ "maj_rne": "2026-09-23T13:03:56",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CLAUDE",
+   "nom": "AGUTTES",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PHILIPPINE NICOLE",
+   "nom": "DUPRE LA TOUR (AGUTTES)",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/442812301",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.aguttes.com/",
+ "site_pages": [
+  "https://www.aguttes.com/",
+  "https://www.aguttes.com/legals/nous-contacter",
+  "https://www.aguttes.com/legals/faq_global",
+  "https://www.aguttes.com/legals/conditions-generales-d-utilisation",
+  "https://www.aguttes.com/legals/politique-de-confidentialite",
+  "https://www.aguttes.com/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Parmi les 20 premières maisons de vente d’art et d’objets de collection en France en 2025, d’après le bilan annuel du Conseil des maisons de vente (montants adjugés en France).",
+  "label": "Conseil des maisons de vente, bilan 2025 (repris par France Statistiques)",
+  "url": "https://france-statistiques.fr/classement-maisons-vente-art-objets-collection-france-2025/",
+  "date": "2026-12-10"
+ }
+}
