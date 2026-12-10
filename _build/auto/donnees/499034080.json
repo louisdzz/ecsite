@@ -1,0 +1,84 @@
+{
+ "nom_usuel": "Bouyssou & Associés",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/499034080"
+ },
+ "siren": "499034080",
+ "denomination": "SCP BOUYSSOU ET ASSOCIES",
+ "nom_complet": "SCP BOUYSSOU ET ASSOCIES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "6561",
+ "creation": "2007-07-01",
+ "ville": "TOULOUSE",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/499034080",
+ "maj_rne": "2026-09-24T02:03:58",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "SANDRINE",
+   "nom": "BOUYSSOU",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FREDERIC",
+   "nom": "DUNYACH",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ARNAUD",
+   "nom": "IZEMBARD",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "NOEMIE",
+   "nom": "LECARPENTIER",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "VINCENT",
+   "nom": "MALBERT",
+   "qualite": "Associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "THOMAS",
+   "nom": "SIRE",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CHRISTINE",
+   "nom": "TEISSEYRE",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/499034080",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/499034080",
+  "date": "2026-12-10"
+ }
+}

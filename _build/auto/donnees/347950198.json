@@ -1,0 +1,90 @@
+{
+ "nom_usuel": "FTMS Avocats",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/347950198"
+ },
+ "siren": "347950198",
+ "denomination": "FTMS AVOCATS",
+ "nom_complet": "FTMS AVOCATS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "6561",
+ "creation": "1985-01-03",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/347950198",
+ "maj_rne": "2026-10-01T13:38:24",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "OLIVIER",
+   "nom": "ANGOTTI",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MATHIAS",
+   "nom": "CHICHPORTICH",
+   "qualite": "Associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "TRISTAN",
+   "nom": "DUPRE DE PUGET",
+   "qualite": "Gérant et associé indéfiniment responsable"
+  },
+  {
+   "type": "pp",
+   "prenoms": "HENRI-PIERRE CEDRIC",
+   "nom": "FISCHER",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SABRINA",
+   "nom": "BOUHLEL (KEMEL)",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN",
+   "nom": "NÉRET",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PIERRE OLIVIER",
+   "nom": "SUR",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SILVESTRE",
+   "nom": "TANDEAU DE MARSAC",
+   "qualite": "Autre"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/347950198",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/347950198",
+  "date": "2026-12-10"
+ }
+}

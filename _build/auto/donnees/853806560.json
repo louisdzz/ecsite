@@ -1,0 +1,41 @@
+{
+ "nom_usuel": "Vatier",
+ "categorie": "avocats",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/853806560"
+ },
+ "siren": "853806560",
+ "denomination": "VATIER",
+ "nom_complet": "VATIER",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9224",
+ "creation": "2019-09-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "69.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/853806560",
+ "maj_rne": "2026-09-29T16:21:07",
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/853806560",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Activité principale déclarée au registre : 69.10Z, activités juridiques.",
+  "label": "Annuaire des entreprises (registres SIRENE et RNE)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/853806560",
+  "date": "2026-12-10"
+ }
+}

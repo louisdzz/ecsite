@@ -88827,6 +88827,48 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-09"
+  },
+  {
+   "slug": "ftms-avocats",
+   "nom": "FTMS Avocats",
+   "categorie": "avocats",
+   "siren": "347950198",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/ftms-avocats.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "bouyssou-associes",
+   "nom": "Bouyssou & Associés",
+   "categorie": "avocats",
+   "siren": "499034080",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/bouyssou-associes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "vatier",
+   "nom": "Vatier",
+   "categorie": "avocats",
+   "siren": "853806560",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/vatier.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -132453,6 +132495,22 @@
    "maison": "a-c-gestion-privee",
    "siren": "830945374",
    "chemin": "p/alexandre-cubertafont.html"
+  },
+  {
+   "slug": "tristan-dupre-de-puget",
+   "nom": "Tristan Dupre de Puget",
+   "fonction": "Gérant et associé indéfiniment responsable",
+   "maison": "ftms-avocats",
+   "siren": "347950198",
+   "chemin": "p/tristan-dupre-de-puget.html"
+  },
+  {
+   "slug": "christine-teisseyre",
+   "nom": "Christine Teisseyre",
+   "fonction": "Gérant",
+   "maison": "bouyssou-associes",
+   "siren": "499034080",
+   "chemin": "p/christine-teisseyre.html"
   }
  ],
  "refus": [
