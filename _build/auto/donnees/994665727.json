@@ -1,0 +1,58 @@
+{
+ "nom_usuel": "Vertua",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/994665727"
+ },
+ "siren": "994665727",
+ "denomination": "VERTUA",
+ "nom_complet": "VERTUA",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2025-11-28",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "70.22Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/994665727",
+ "maj_rne": "2026-09-29T13:40:01",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "PIERRE-EMMANUEL",
+   "nom": "GILLET",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/994665727",
+  "numero": "26004987",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COBSP",
+    "libelle": "Courtier en opérations de banque et en services de paiement",
+    "etat": "Inscrit",
+    "date": "03/04/2026"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Classé « Excellent » dans le classement 2026 des multi-family offices spécialisés en France de Leaders League (publié le 31 août 2026).",
+  "label": "Leaders League, classement 2026",
+  "url": "https://www.leadersleague.com/fr/classements/gestion-de-patrimoine-multi-family-offices-specialises-classement-2026-family-offices-france",
+  "date": "2026-12-10"
+ }
+}

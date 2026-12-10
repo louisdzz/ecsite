@@ -1,0 +1,88 @@
+{
+ "nom_usuel": "Celen Capital",
+ "categorie": "mfo",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registres SIRENE et RNE), recherche par dénomination",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/944909845"
+ },
+ "siren": "944909845",
+ "denomination": "CELEN CAPITAL",
+ "nom_complet": "CELEN CAPITAL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2025-05-24",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.11Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/944909845",
+ "maj_rne": "2026-10-16T17:39:12",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "OP. 24",
+   "siren": "108186768",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "ERICA ALPINA",
+   "siren": "108188251",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pm",
+   "denomination": "LUCIUS CONSULTING",
+   "siren": "108189473",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "CLÉMÉO CONSEIL",
+   "siren": "108449117",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/944909845",
+  "numero": "25006082",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "COBSP",
+    "libelle": "Courtier en opérations de banque et en services de paiement",
+    "etat": "Supprimé",
+    "date": "17/07/2026"
+   },
+   {
+    "code": "COA",
+    "libelle": "Courtier d'assurance ou de réassurance",
+    "etat": "Supprimé",
+    "date": "17/07/2026"
+   },
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Supprimé",
+    "date": "17/07/2026"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Classé « Pratique réputée » dans le classement 2026 des multi-family offices spécialisés en France de Leaders League (publié le 31 août 2026).",
+  "label": "Leaders League, classement 2026",
+  "url": "https://www.leadersleague.com/fr/classements/gestion-de-patrimoine-multi-family-offices-specialises-classement-2026-family-offices-france",
+  "date": "2026-12-10"
+ }
+}

@@ -88869,6 +88869,34 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "celen-capital",
+   "nom": "Celen Capital",
+   "categorie": "mfo",
+   "siren": "944909845",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/celen-capital.html",
+   "crm": null,
+   "orias": "25006082",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "vertua",
+   "nom": "Vertua",
+   "categorie": "mfo",
+   "siren": "994665727",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/vertua.html",
+   "crm": null,
+   "orias": "26004987",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -132511,6 +132539,14 @@
    "maison": "bouyssou-associes",
    "siren": "499034080",
    "chemin": "p/christine-teisseyre.html"
+  },
+  {
+   "slug": "pierre-emmanuel-gillet",
+   "nom": "Pierre-Emmanuel Gillet",
+   "fonction": "Président de SAS",
+   "maison": "vertua",
+   "siren": "994665727",
+   "chemin": "p/pierre-emmanuel-gillet.html"
   }
  ],
  "refus": [
