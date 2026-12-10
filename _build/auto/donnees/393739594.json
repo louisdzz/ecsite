@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Fondation Notre Dame",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/393739594"
+ },
+ "siren": "393739594",
+ "denomination": "FONDATION NOTRE DAME",
+ "nom_complet": "FONDATION NOTRE DAME",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "1992-11-30",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/393739594",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/393739594",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fondationnotredame.fr/",
+ "site_pages": [
+  "https://www.fondationnotredame.fr/",
+  "https://www.fondationnotredame.fr/mentions-legales",
+  "https://www.fondationnotredame.fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/fondation-notre-dame",
+  "source": "https://www.fondationnotredame.fr/"
+ },
+ "raison": {
+  "texte": "Fondation Notre Dame accueille sous son égide des fondations privées, familiales ou d’entreprise, d’après son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.fondationnotredame.fr/",
+  "date": "2026-12-10"
+ }
+}

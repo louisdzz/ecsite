@@ -1,0 +1,49 @@
+{
+ "nom_usuel": "Fondation de France",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784314908"
+ },
+ "siren": "784314908",
+ "denomination": "FONDATION DE FRANCE",
+ "nom_complet": "FONDATION DE FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "1900-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784314908",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/784314908",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fondationdefrance.org/",
+ "site_pages": [
+  "https://www.fondationdefrance.org/fr/",
+  "https://www.fondationdefrance.org/fr/mentions-legales",
+  "https://www.fondationdefrance.org/fr/mentions-legales",
+  "https://www.fondationdefrance.org/fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/fondation-de-france",
+  "source": "https://www.fondationdefrance.org/fr/"
+ },
+ "raison": {
+  "texte": "Fondation de France abrite des fondations à partir d’une dotation de 200 000 euros apportée sur cinq ans, d’après son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.fondationdefrance.org/fr/creer-une-fondation",
+  "date": "2026-12-10"
+ }
+}

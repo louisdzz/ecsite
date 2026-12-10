@@ -1,0 +1,50 @@
+{
+ "nom_usuel": "Institut de France",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/180044042"
+ },
+ "siren": "180044042",
+ "denomination": "INSTITUT DE FRANCE",
+ "nom_complet": "INSTITUT DE FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "7389",
+ "creation": "1982-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "84.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/180044042",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/180044042",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.institutdefrance.fr/",
+ "site_pages": [
+  "https://www.institutdefrance.fr/",
+  "https://www.institutdefrance.fr/mentions-legales/",
+  "https://www.institutdefrance.fr/wp-content/uploads/2024/09/Reglement-Proche-Orient-MAA.pdf",
+  "https://www.institutdefrance.fr/wp-content/uploads/2025/09/Reglement_Grand_Prix_Luciole.pdf",
+  "https://www.institutdefrance.fr/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/institut-de-france",
+  "source": "https://www.institutdefrance.fr/"
+ },
+ "raison": {
+  "texte": "Institut de France abrite des fondations nées de la générosité de donateurs, d’après son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.institutdefrance.fr/les-fondations-et-prix/",
+  "date": "2026-12-10"
+ }
+}

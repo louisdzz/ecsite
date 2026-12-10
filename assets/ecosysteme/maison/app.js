@@ -20,7 +20,8 @@ const labels = {
   'formations-transitions': 'Formations & nouvelles perspectives',
   'conseil-rh': 'Conseil RH et intégration',
   intermediaires: 'Intermédiaires & distribution de fonds',
-  hotels: 'Hôtels', montres: 'Montres', voyages: 'Voyages sur mesure', yachting: 'Yachting'
+  hotels: 'Hôtels', montres: 'Montres', voyages: 'Voyages sur mesure', yachting: 'Yachting',
+  philanthropie: 'Philanthropie', 'art-collection': 'Art & objets de collection', 'clubs-conciergeries': 'Clubs & conciergeries'
 };
 let houses = [], categories = [], active = '', maType = '', secondaryRole = '', remploiRegime = '', securiteType = '', limit = pageSize;
 const SECURITE = [['mots-de-passe', 'Mots de passe et clés'], ['donnees-chiffrees', 'Messagerie et données chiffrées'], ['effacer-ses-donnees', 'Effacer ses données'], ['cyber-famille', 'Cybersécurité de la famille'], ['cryptoactifs', 'Garde des cryptoactifs'], ['surete-physique', 'Sûreté physique'], ['discretion', 'Discrétion et identité']];

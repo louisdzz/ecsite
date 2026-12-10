@@ -1,0 +1,118 @@
+{
+ "nom_usuel": "Fondation Apprentis d'Auteuil",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775688799"
+ },
+ "siren": "775688799",
+ "denomination": "FONDATION APPRENTIS D'AUTEUIL",
+ "nom_complet": "FONDATION APPRENTIS D'AUTEUIL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "1900-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "85.32Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775688799",
+ "maj_rne": "2026-11-09T00:04:14",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "PASCAL",
+   "nom": "BALMAND",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ISABELLE",
+   "nom": "TOULEMONDE (D'ARRAS)",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FABRICE",
+   "nom": "DAVERIO-FEIGE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "VERONIQUE",
+   "nom": "FAYET (DE PARCEVAUX)",
+   "qualite": "Vice-Président"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANTOINE",
+   "nom": "DEVIENNE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ELISABETH",
+   "nom": "PAULY (DUPRET)",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MANUEL",
+   "nom": "GAIOLA",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-PASCAL",
+   "nom": "LOMBART",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FRANCK",
+   "nom": "MOTTE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ERIC",
+   "nom": "ROUSSEL",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-MARC",
+   "nom": "SAUVE",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MARIE",
+   "nom": "BELLEE (VAN THONG)",
+   "qualite": "Administrateur"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/775688799",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.apprentis-auteuil.org/",
+ "site_pages": [
+  "https://www.apprentis-auteuil.org/",
+  "https://www.apprentis-auteuil.org/mentions-legales",
+  "https://www.apprentis-auteuil.org/mentions-legales/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Fondation Apprentis d'Auteuil propose de créer une fondation abritée, d’après son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.apprentis-auteuil.org/",
+  "date": "2026-12-10"
+ }
+}

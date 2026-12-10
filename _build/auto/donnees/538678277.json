@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Fondation Entreprendre",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538678277"
+ },
+ "siren": "538678277",
+ "denomination": "FONDATION ENTREPRENDRE",
+ "nom_complet": "FONDATION ENTREPRENDRE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "2011-11-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/538678277",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/538678277",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fondation-entreprendre.org/",
+ "site_pages": [
+  "https://www.fondation-entreprendre.org/",
+  "https://www.fondation-entreprendre.org/mentions-legales/",
+  "https://www.fondation-entreprendre.org/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/fondation-entreprendre",
+  "source": "https://www.fondation-entreprendre.org/"
+ },
+ "raison": {
+  "texte": "Fondation Entreprendre abrite des fondations engagées pour l’entrepreneuriat et l’inclusion, d’après son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.fondation-entreprendre.org/",
+  "date": "2026-12-10"
+ }
+}

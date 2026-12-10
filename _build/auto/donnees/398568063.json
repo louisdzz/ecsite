@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "FACE, la Fondation pour l'inclusion",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/398568063"
+ },
+ "siren": "398568063",
+ "denomination": "FONDATION AGIR CONTRE L'EXCLUSION",
+ "nom_complet": "FONDATION AGIR CONTRE L'EXCLUSION (FACE)",
+ "sigle": "FACE",
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "1994-08-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "88.99B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/398568063",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/398568063",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fondationface.org/",
+ "site_pages": [
+  "https://www.fondationface.org/",
+  "https://www.fondationface.org/mentions-legales/",
+  "https://www.fondationface.org/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/fondationface",
+  "source": "https://www.fondationface.org/"
+ },
+ "raison": {
+  "texte": "FACE, la Fondation pour l'inclusion présente ses fondations abritées sur son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://www.fondationface.org/",
+  "date": "2026-12-10"
+ }
+}

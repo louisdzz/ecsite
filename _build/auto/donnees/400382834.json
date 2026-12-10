@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Fondation Française de l'Ordre de Malte",
+ "categorie": "philanthropie",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/400382834"
+ },
+ "siren": "400382834",
+ "denomination": "FONDATION FRANCAISE DE L'ORDRE DE MALTE",
+ "nom_complet": "FONDATION FRANCAISE DE L'ORDRE DE MALTE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "9300",
+ "creation": "1994-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "88.99B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/400382834",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/400382834",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://fondationordredemalte.org/",
+ "site_pages": [
+  "https://fondationordredemalte.org/",
+  "https://fondationordredemalte.org/mentions-legales/",
+  "https://fondationordredemalte.org/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/fondation-francaise-de-l%27ordre-de-malte",
+  "source": "https://fondationordredemalte.org/"
+ },
+ "raison": {
+  "texte": "Fondation Française de l'Ordre de Malte se présente comme fondation abritante sur son site. Une fondation abritée permet de créer sa propre fondation sans démarches de reconnaissance d’utilité publique.",
+  "label": "site officiel",
+  "url": "https://fondationordredemalte.org/",
+  "date": "2026-12-10"
+ }
+}
