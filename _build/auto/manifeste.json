@@ -88897,6 +88897,34 @@
    "amf": null,
    "opposition_prospection": true,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "vaneau",
+   "nom": "Vaneau",
+   "categorie": "immobilier-patrimonial",
+   "siren": "450623103",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/vaneau.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "engel-volkers-france",
+   "nom": "Engel & Völkers France",
+   "categorie": "immobilier-patrimonial",
+   "siren": "808801955",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/engel-volkers-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -132547,6 +132575,22 @@
    "maison": "vertua",
    "siren": "994665727",
    "chemin": "p/pierre-emmanuel-gillet.html"
+  },
+  {
+   "slug": "michel-pelege",
+   "nom": "Michel Pelege",
+   "fonction": "Président de SAS",
+   "maison": "vaneau",
+   "siren": "450623103",
+   "chemin": "p/michel-pelege.html"
+  },
+  {
+   "slug": "christophe-michel",
+   "nom": "Christophe Michel",
+   "fonction": "Président de SAS",
+   "maison": "engel-volkers-france",
+   "siren": "808801955",
+   "chemin": "p/christophe-michel.html"
   }
  ],
  "refus": [

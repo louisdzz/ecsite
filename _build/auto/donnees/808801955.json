@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Engel & Völkers France",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://engelvoelkers.com/fr/en/imprint"
+ },
+ "siren": "808801955",
+ "denomination": "EV MMC FRANCE",
+ "nom_complet": "EV MMC FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2015-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/808801955",
+ "maj_rne": "2026-09-25T04:19:44",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CHRISTOPHE",
+   "nom": "MICHEL",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/808801955",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.engelvoelkers.com/fr/fr",
+ "site_pages": [
+  "https://www.engelvoelkers.com/fr/fr",
+  "https://www.engelvoelkers.com/fr/fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/engel-&amp;-volkers-paris",
+  "source": "https://www.engelvoelkers.com/fr/fr"
+ },
+ "raison": {
+  "texte": "Société française du réseau Engel & Völkers (EV MMC France) ; SIREN publié dans les mentions légales du site ; activité principale 68.31Z au registre.",
+  "label": "site officiel et Annuaire des entreprises",
+  "url": "https://engelvoelkers.com/fr/en/imprint",
+  "date": "2026-12-10"
+ }
+}

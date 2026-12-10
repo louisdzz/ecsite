@@ -1,0 +1,56 @@
+{
+ "nom_usuel": "Vaneau",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://vaneau.fr/en/corporate-legal-notice"
+ },
+ "siren": "450623103",
+ "denomination": "VANEAU",
+ "nom_complet": "VANEAU",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2003-10-22",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/450623103",
+ "maj_rne": "2026-11-24T00:35:32",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "MICHEL",
+   "nom": "PELEGE",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/450623103",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.vaneau.fr/",
+ "site_pages": [
+  "https://www.vaneau.fr/fr",
+  "https://www.vaneau.fr/fr/corporate-mentions-legales",
+  "https://www.vaneau.fr/fr/corporate-mentions-legales",
+  "https://www.vaneau.fr/fr/corporate-mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/vaneau",
+  "source": "https://www.vaneau.fr/fr"
+ },
+ "raison": {
+  "texte": "Vaneau Real Estate, agence immobilière ; SIREN publié dans les mentions légales de vaneau.fr ; activité principale 68.31Z au registre.",
+  "label": "site officiel et Annuaire des entreprises",
+  "url": "https://vaneau.fr/en/corporate-legal-notice",
+  "date": "2026-12-10"
+ }
+}
