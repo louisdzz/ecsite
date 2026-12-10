@@ -1,0 +1,68 @@
+{
+ "nom_usuel": "John Paul",
+ "categorie": "clubs-conciergeries",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.johnpaul.com/"
+ },
+ "siren": "485281232",
+ "denomination": "SERVICE CONCIERGE",
+ "nom_complet": "SERVICE CONCIERGE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2005-12-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "82.99Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/485281232",
+ "maj_rne": "2026-09-23T21:34:45",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "WILLIAM PETER PHILIPPE",
+   "nom": "ALLAIS",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALEXANDRE FÉLIX ROBERT",
+   "nom": "COGE",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "JOHN PAUL GROUPE",
+   "siren": "852899806",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/485281232",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.johnpaul.com/",
+ "site_pages": [
+  "https://www.johnpaul.com/fr",
+  "https://www.johnpaul.com/fr/mentions-legales",
+  "https://www.johnpaul.com/fr/mentions-legales",
+  "https://www.johnpaul.com/fr/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://linkedin.com/company/john-paul",
+  "source": "https://www.johnpaul.com/fr"
+ },
+ "raison": {
+  "texte": "Conciergerie ; la société Service Concierge opère sous le nom commercial « John Paul », d’après ses mentions légales.",
+  "label": "site officiel, mentions légales",
+  "url": "https://www.johnpaul.com/",
+  "date": "2026-12-10"
+ }
+}

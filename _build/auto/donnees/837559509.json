@@ -1,0 +1,63 @@
+{
+ "nom_usuel": "Soho House Paris",
+ "categorie": "clubs-conciergeries",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/837559509"
+ },
+ "siren": "837559509",
+ "denomination": "SOHO HOUSE PARIS",
+ "nom_complet": "SOHO HOUSE PARIS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2018-02-07",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/837559509",
+ "maj_rne": "2026-09-25T18:45:03",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ANDREW",
+   "nom": "CARNIE",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "THIBAUT",
+   "nom": "GELIS",
+   "qualite": "Personne ayant le pouvoir d’engager à titre habituel la société"
+  },
+  {
+   "type": "pp",
+   "prenoms": "NEIL HAMILTON",
+   "nom": "THOMSON",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/837559509",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.sohohouse.com/",
+ "site_pages": [
+  "https://www.sohohouse.com/fr/",
+  "https://www.sohohouse.com/fr/terms-and-policies/legal-notice-france"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Club privé pour les membres du réseau Soho House, avec hôtel, à Paris ; société « Soho House Paris » au registre.",
+  "label": "registre",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/837559509",
+  "date": "2026-12-10"
+ }
+}

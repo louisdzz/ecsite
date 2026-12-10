@@ -1,0 +1,45 @@
+{
+ "nom_usuel": "Automobile Club de France",
+ "categorie": "clubs-conciergeries",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775671324"
+ },
+ "siren": "775671324",
+ "denomination": "AUTOMOBILE CLUB DE FRANCE",
+ "nom_complet": "AUTOMOBILE CLUB DE FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "1900-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "93.11Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775671324",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/775671324",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://automobileclubdefrance.fr/",
+ "site_pages": [
+  "https://automobileclubdefrance.fr/",
+  "https://automobileclubdefrance.fr/mentions-legales/",
+  "https://automobileclubdefrance.fr/mentions-legales/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Cercle installé dans un hôtel particulier du XVIIIe siècle, 6 place de la Concorde à Paris, d’après son site.",
+  "label": "site officiel",
+  "url": "https://automobileclubdefrance.fr/receptions/les-espaces/",
+  "date": "2026-12-10"
+ }
+}

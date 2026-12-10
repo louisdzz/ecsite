@@ -90353,6 +90353,118 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "john-paul",
+   "nom": "John Paul",
+   "categorie": "clubs-conciergeries",
+   "siren": "485281232",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/john-paul.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "quintessentially-france",
+   "nom": "Quintessentially France",
+   "categorie": "clubs-conciergeries",
+   "siren": "508402831",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/quintessentially-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "automobile-club-de-france",
+   "nom": "Automobile Club de France",
+   "categorie": "clubs-conciergeries",
+   "siren": "775671324",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/automobile-club-de-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "cercle-de-l-union-interalliee",
+   "nom": "Cercle de l'Union Interalliée",
+   "categorie": "clubs-conciergeries",
+   "siren": "784329161",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/cercle-de-l-union-interalliee.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "yacht-club-de-france",
+   "nom": "Yacht Club de France",
+   "categorie": "clubs-conciergeries",
+   "siren": "784354144",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/yacht-club-de-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "polo-de-paris",
+   "nom": "Polo de Paris",
+   "categorie": "clubs-conciergeries",
+   "siren": "784662926",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/polo-de-paris.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "le-tir-cercle-du-bois-de-boulogne",
+   "nom": "Le Tir (Cercle du Bois de Boulogne)",
+   "categorie": "clubs-conciergeries",
+   "siren": "784663171",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/le-tir-cercle-du-bois-de-boulogne.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "soho-house-paris",
+   "nom": "Soho House Paris",
+   "categorie": "clubs-conciergeries",
+   "siren": "837559509",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/soho-house-paris.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -134675,6 +134787,38 @@
    "maison": "globe-secret",
    "siren": "527638720",
    "chemin": "p/louis-de-ferry.html"
+  },
+  {
+   "slug": "william-allais",
+   "nom": "William Allais",
+   "fonction": "Directeur Général",
+   "maison": "john-paul",
+   "siren": "485281232",
+   "chemin": "p/william-allais.html"
+  },
+  {
+   "slug": "alexandre-coge",
+   "nom": "Alexandre Coge",
+   "fonction": "Directeur Général",
+   "maison": "john-paul",
+   "siren": "485281232",
+   "chemin": "p/alexandre-coge.html"
+  },
+  {
+   "slug": "andrew-carnie",
+   "nom": "Andrew Carnie",
+   "fonction": "Directeur Général",
+   "maison": "soho-house-paris",
+   "siren": "837559509",
+   "chemin": "p/andrew-carnie.html"
+  },
+  {
+   "slug": "neil-thomson",
+   "nom": "Neil Thomson",
+   "fonction": "Président de SAS",
+   "maison": "soho-house-paris",
+   "siren": "837559509",
+   "chemin": "p/neil-thomson.html"
   }
  ],
  "refus": [

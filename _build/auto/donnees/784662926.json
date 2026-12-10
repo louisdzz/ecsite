@@ -1,0 +1,46 @@
+{
+ "nom_usuel": "Polo de Paris",
+ "categorie": "clubs-conciergeries",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784662926"
+ },
+ "siren": "784662926",
+ "denomination": "POLO DE PARIS CLUB SPORTIF",
+ "nom_complet": "POLO DE PARIS CLUB SPORTIF",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "1900-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "93.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784662926",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/784662926",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.polodeparis.com/",
+ "site_pages": [
+  "https://www.polodeparis.com/fr/",
+  "https://www.polodeparis.com/fr/mentions-legales.html",
+  "https://www.polodeparis.com/fr/mentions-legales.html",
+  "https://www.polodeparis.com/fr/mentions-legales.html"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Club sportif privé parisien créé en 1891, en marge du bois de Boulogne, d’après Wikipédia ; plus ancien polo club français d’après son site.",
+  "label": "site officiel et Wikipédia",
+  "url": "https://www.polodeparis.com/fr/activites/polo.html",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "nom_usuel": "Yacht Club de France",
+ "categorie": "clubs-conciergeries",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784354144"
+ },
+ "siren": "784354144",
+ "denomination": "YACHT CLUB DE FRANCE",
+ "nom_complet": "YACHT CLUB DE FRANCE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "1900-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "93.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784354144",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/784354144",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://ycf-club.fr/",
+ "site_pages": [
+  "https://ycf-club.fr/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/yacht-club-france",
+  "source": "https://ycf-club.fr/"
+ },
+ "raison": {
+  "texte": "Club nautique privé créé en 1867, siège avenue Foch à Paris, d’après Wikipédia et son site.",
+  "label": "site officiel et Wikipédia",
+  "url": "https://ycf-club.fr/",
+  "date": "2026-12-10"
+ }
+}
