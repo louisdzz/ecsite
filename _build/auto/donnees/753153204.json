@@ -1,0 +1,68 @@
+{
+ "nom_usuel": "Tylia Invest",
+ "categorie": "intermediaires",
+ "crm": null,
+ "slug_existant": "tylia-invest",
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/753153204"
+ },
+ "siren": "753153204",
+ "denomination": "TYLIA INVEST",
+ "nom_complet": "TYLIA INVEST (EOS VENTURE)",
+ "sigle": null,
+ "enseigne": "EOS VENTURE",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2012-07-24",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.19B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/753153204",
+ "maj_rne": "2026-09-24T19:13:02",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "NICOLAS",
+   "nom": "BABOIN",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "STEPHANE",
+   "nom": "LUBIARZ",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/753153204",
+  "numero": "13003673",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Supprimé",
+    "date": "07/03/2014"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": "https://www.tylia.fr/",
+ "site_pages": [
+  "https://www.tylia.fr/",
+  "https://www.tylia.fr/mentions-legales",
+  "https://www.tylia.fr/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Se présente comme une plateforme de solutions pour l’investissement non coté : service de placement non garanti, structuration, organisation de la distribution, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.tylia.fr/",
+  "date": "2026-12-10"
+ }
+}

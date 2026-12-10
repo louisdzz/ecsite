@@ -28902,20 +28902,6 @@
    "consulte_le": "2026-11-11"
   },
   {
-   "slug": "jasmin-capital",
-   "nom": "JASMIN CAPITAL",
-   "categorie": "cgp",
-   "siren": "530739069",
-   "apercu": false,
-   "remplace": false,
-   "chemin": "f/jasmin-capital.html",
-   "crm": null,
-   "orias": "13000792",
-   "amf": null,
-   "opposition_prospection": true,
-   "consulte_le": "2026-11-12"
-  },
-  {
    "slug": "le-gestion-privee",
    "nom": "LE-GESTION PRIVEE",
    "categorie": "cgp",
@@ -90535,6 +90521,62 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "jasmin-capital",
+   "nom": "Jasmin Capital",
+   "categorie": "intermediaires",
+   "siren": "530739069",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/jasmin-capital.html",
+   "crm": null,
+   "orias": "13000792",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "tylia-invest",
+   "nom": "Tylia Invest",
+   "categorie": "intermediaires",
+   "siren": "753153204",
+   "apercu": false,
+   "remplace": true,
+   "chemin": "f/tylia-invest.html",
+   "crm": null,
+   "orias": "13003673",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "allfunds",
+   "nom": "Allfunds",
+   "categorie": "intermediaires",
+   "siren": "879907046",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/allfunds.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "campbell-lutyens",
+   "nom": "Campbell Lutyens",
+   "categorie": "intermediaires",
+   "siren": "892001090",
+   "apercu": false,
+   "remplace": true,
+   "chemin": "f/campbell-lutyens.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -103753,22 +103795,6 @@
    "maison": "yves-gicquel-conseils",
    "siren": "530667096",
    "chemin": "p/yves-gicquel.html"
-  },
-  {
-   "slug": "vincent-goupil",
-   "nom": "Vincent Goupil",
-   "fonction": "Directeur Général",
-   "maison": "jasmin-capital",
-   "siren": "530739069",
-   "chemin": "p/vincent-goupil.html"
-  },
-  {
-   "slug": "jean-christel-trabarel",
-   "nom": "Jean-Christel Trabarel",
-   "fonction": "Président de SAS",
-   "maison": "jasmin-capital",
-   "siren": "530739069",
-   "chemin": "p/jean-christel-trabarel.html"
   },
   {
    "slug": "alireza-gorzin",
@@ -134897,6 +134923,46 @@
    "maison": "porte-plume",
    "siren": "505306696",
    "chemin": "p/caroline-levinger.html"
+  },
+  {
+   "slug": "vincent-goupil",
+   "nom": "Vincent Goupil",
+   "fonction": "Directeur Général",
+   "maison": "jasmin-capital",
+   "siren": "530739069",
+   "chemin": "p/vincent-goupil.html"
+  },
+  {
+   "slug": "jean-christel-trabarel",
+   "nom": "Jean-Christel Trabarel",
+   "fonction": "Président de SAS",
+   "maison": "jasmin-capital",
+   "siren": "530739069",
+   "chemin": "p/jean-christel-trabarel.html"
+  },
+  {
+   "slug": "annabelle-judd",
+   "nom": "Annabelle Judd",
+   "fonction": "Directeur Général",
+   "maison": "campbell-lutyens",
+   "siren": "892001090",
+   "chemin": "p/annabelle-judd.html"
+  },
+  {
+   "slug": "michael-schier",
+   "nom": "Michael Schier",
+   "fonction": "Directeur général délégué",
+   "maison": "campbell-lutyens",
+   "siren": "892001090",
+   "chemin": "p/michael-schier.html"
+  },
+  {
+   "slug": "andrew-sealey",
+   "nom": "Andrew Sealey",
+   "fonction": "Président du conseil d’administration",
+   "maison": "campbell-lutyens",
+   "siren": "892001090",
+   "chemin": "p/andrew-sealey.html"
   }
  ],
  "refus": [

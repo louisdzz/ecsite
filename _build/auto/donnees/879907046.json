@@ -1,0 +1,67 @@
+{
+ "nom_usuel": "Allfunds",
+ "categorie": "intermediaires",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/879907046"
+ },
+ "siren": "879907046",
+ "denomination": "ALLFUNDS BANK S A U",
+ "nom_complet": "ALLFUNDS BANK S A U",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "3120",
+ "creation": "2020-01-01",
+ "ville": null,
+ "actif": true,
+ "naf": "64.19Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/879907046",
+ "maj_rne": "2026-09-26T04:30:59",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "GIANLUCA",
+   "nom": "RENZINI",
+   "qualite": "Dirigeant à l’étranger d’une personne morale étrangère"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANNABEL FITZGERALD",
+   "nom": "SPRING",
+   "qualite": "Dirigeant à l’étranger d’une personne morale étrangère"
+  },
+  {
+   "type": "pp",
+   "prenoms": "VÉRONIQUE FLORENCE ALICE",
+   "nom": "UZAN",
+   "qualite": "Dirigeant en France d’une personne morale étrangère"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/879907046",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://allfunds.com/",
+ "site_pages": [
+  "https://allfunds.com/en/",
+  "https://allfunds.com/en/legal-advice/privacy-policy",
+  "https://allfunds.com/en/legal-advice/legal-notice",
+  "https://allfunds.com/en/legal-advice/cookies-policy",
+  "https://allfunds.com/en/legal-advice/reporting-channel",
+  "https://allfunds.com/en/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Plateforme de distribution de fonds : donne accès aux gestionnaires de patrimoine à des fonds, ETF et fonds alternatifs, d’après son site ; succursale à Paris, place de la Madeleine.",
+  "label": "site officiel",
+  "url": "https://allfunds.com/fr/fund-houses",
+  "date": "2026-12-10"
+ }
+}

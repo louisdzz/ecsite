@@ -1,13 +1,12 @@
 {
- "nom_usuel": "JASMIN CAPITAL",
- "categorie": "cgp",
+ "nom_usuel": "Jasmin Capital",
+ "categorie": "intermediaires",
  "crm": null,
- "slug_existant": null,
- "consulte_le": "2026-11-12",
+ "slug_existant": "jasmin-capital",
+ "consulte_le": "2026-12-10",
  "sources": {},
- "origine": "lot ORIAS CIF 70.22Z dép. 75 (code postal 75009)",
  "siren_source": {
-  "type": "registre",
+  "type": "Annuaire des entreprises (registre)",
   "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/530739069"
  },
  "siren": "530739069",
@@ -52,13 +51,23 @@
   ],
   "etat": "Inscrit"
  },
- "orias_site": {},
- "site": null,
- "site_pages": [],
- "linkedin": null,
+ "orias_site": {
+  "13000792": "https://www.jasmincapital.com/"
+ },
+ "site": "https://www.jasmincapital.com/",
+ "site_pages": [
+  "https://www.jasmincapital.com/",
+  "https://www.jasmincapital.com/mentions-legales/",
+  "https://www.jasmincapital.com/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/jasmin-capital",
+  "source": "https://www.jasmincapital.com/"
+ },
  "raison": {
-  "texte": "Inscrite au registre ORIAS en catégorie conseiller en investissements financiers (CIF).",
-  "label": "Registre ORIAS",
-  "url": "https://www.orias.fr/home/showIntermediaire/530739069"
+  "texte": "Agent de placement : conseille et accompagne des sociétés de gestion dans leurs levées de fonds en private equity, infrastructure et dette privée, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.jasmincapital.com/agent-de-placement",
+  "date": "2026-12-10"
  }
 }

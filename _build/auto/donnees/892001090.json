@@ -1,0 +1,72 @@
+{
+ "nom_usuel": "Campbell Lutyens",
+ "categorie": "intermediaires",
+ "crm": null,
+ "slug_existant": "campbell-lutyens",
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/892001090"
+ },
+ "siren": "892001090",
+ "denomination": "CAMPBELL LUTYENS SA",
+ "nom_complet": "CAMPBELL LUTYENS SA",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SA à conseil d'administration",
+ "forme_code": "5599",
+ "creation": "2020-12-11",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.19B",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/892001090",
+ "maj_rne": "2026-11-24T17:38:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "MARC",
+   "nom": "DUMBELL",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANNABELLE",
+   "nom": "JUDD",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "THOMAS",
+   "nom": "LIAUDET",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MICHAEL KARL SEBASTIAN",
+   "nom": "SCHIER",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANDREW",
+   "nom": "SEALEY",
+   "qualite": "Président du conseil d’administration"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/892001090",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.campbell-lutyens.com/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Agent de placement et conseil en transactions secondaires sur les fonds privés, avec un bureau à Paris (Campbell Lutyens SA au registre).",
+  "label": "Alternative Investor Portal",
+  "url": "https://alternativeinvestorportal.com/directory/service-providers/paris-capraise-campbell-lutyens",
+  "date": "2026-12-10"
+ }
+}
