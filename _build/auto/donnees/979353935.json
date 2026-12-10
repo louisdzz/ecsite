@@ -1,0 +1,58 @@
+{
+ "nom_usuel": "Joconde Investment Management",
+ "categorie": "fonds-pe",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/979353935"
+ },
+ "siren": "979353935",
+ "denomination": "JOCONDE INVESTMENT MANAGEMENT",
+ "nom_complet": "JOCONDE INVESTMENT MANAGEMENT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2023-09-07",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "64.30Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/979353935",
+ "maj_rne": "2026-12-03T20:00:38",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "LAURA ELLYN TINA",
+   "nom": "SCUOTTO",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/979353935",
+  "numero": "24004719",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "CIF",
+    "libelle": "Conseiller en investissements financiers",
+    "etat": "Supprimé",
+    "date": "28/08/2026"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de France Invest, l’association des investisseurs pour la croissance, d’après son annuaire des membres.",
+  "label": "France Invest, annuaire des membres",
+  "url": "https://www.franceinvest.eu/annuaire-des-membres/",
+  "date": "2026-12-10"
+ }
+}

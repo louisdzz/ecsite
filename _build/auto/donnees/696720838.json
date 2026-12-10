@@ -1,0 +1,66 @@
+{
+ "nom_usuel": "Pactinvest",
+ "categorie": "fonds-pe",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/696720838"
+ },
+ "siren": "696720838",
+ "denomination": "PACTINVEST",
+ "nom_complet": "PACTINVEST (PGF)",
+ "sigle": "PGF",
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1990-12-25",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "64.30Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/696720838",
+ "maj_rne": "2026-12-01T11:53:03",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "PIERRE",
+   "nom": "ESPARBES",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MAXENCE",
+   "nom": "HECQUARD",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BÉNÉDICTE",
+   "nom": "CHIABERTO (MAZELLIER)",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pm",
+   "denomination": "SOCIETE MUTUELLE D'ASSURANCE DU BATIMENT ET DES TRAVAUX PUBLICS",
+   "siren": "775684764",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/696720838",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de France Invest, l’association des investisseurs pour la croissance, d’après son annuaire des membres.",
+  "label": "France Invest, annuaire des membres",
+  "url": "https://www.franceinvest.eu/annuaire-des-membres/",
+  "date": "2026-12-10"
+ }
+}

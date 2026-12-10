@@ -90633,6 +90633,76 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "demea-cerea-partners",
+   "nom": "Demea (Cerea Partners)",
+   "categorie": "fonds-pe",
+   "siren": "453706236",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/demea-cerea-partners.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "pactinvest",
+   "nom": "Pactinvest",
+   "categorie": "fonds-pe",
+   "siren": "696720838",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/pactinvest.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "nouvelle-aquitaine-participations",
+   "nom": "Nouvelle-Aquitaine Participations",
+   "categorie": "fonds-pe",
+   "siren": "840763049",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/nouvelle-aquitaine-participations.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "dasteria",
+   "nom": "Dasteria",
+   "categorie": "fonds-pe",
+   "siren": "851889683",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/dasteria.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "joconde-investment-management",
+   "nom": "Joconde Investment Management",
+   "categorie": "fonds-pe",
+   "siren": "979353935",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/joconde-investment-management.html",
+   "crm": null,
+   "orias": "24004719",
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -135059,6 +135129,54 @@
    "maison": "knight-frank-france",
    "siren": "732046602",
    "chemin": "p/vincent-bollaert.html"
+  },
+  {
+   "slug": "michel-chabanel",
+   "nom": "Michel Chabanel",
+   "fonction": "Président de SAS",
+   "maison": "demea-cerea-partners",
+   "siren": "453706236",
+   "chemin": "p/michel-chabanel.html"
+  },
+  {
+   "slug": "hubert-lange",
+   "nom": "Hubert Lange",
+   "fonction": "Directeur général délégué",
+   "maison": "demea-cerea-partners",
+   "siren": "453706236",
+   "chemin": "p/hubert-lange.html"
+  },
+  {
+   "slug": "fabrice-vidal",
+   "nom": "Fabrice Vidal",
+   "fonction": "Directeur général délégué",
+   "maison": "demea-cerea-partners",
+   "siren": "453706236",
+   "chemin": "p/fabrice-vidal.html"
+  },
+  {
+   "slug": "maxence-hecquard",
+   "nom": "Maxence Hecquard",
+   "fonction": "Directeur général délégué",
+   "maison": "pactinvest",
+   "siren": "696720838",
+   "chemin": "p/maxence-hecquard.html"
+  },
+  {
+   "slug": "julien-dassault",
+   "nom": "Julien Dassault",
+   "fonction": "Président de SAS",
+   "maison": "dasteria",
+   "siren": "851889683",
+   "chemin": "p/julien-dassault.html"
+  },
+  {
+   "slug": "laura-scuotto",
+   "nom": "Laura Scuotto",
+   "fonction": "Président de SAS",
+   "maison": "joconde-investment-management",
+   "siren": "979353935",
+   "chemin": "p/laura-scuotto.html"
   }
  ],
  "refus": [
@@ -138828,6 +138946,11 @@
   {
    "maison": "France Angels",
    "siren": "440670719",
+   "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
+  },
+  {
+   "maison": "Obratori, L'Occitane Group Ventures",
+   "siren": "830914032",
    "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
   }
  ],

@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Dasteria",
+ "categorie": "fonds-pe",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851889683"
+ },
+ "siren": "851889683",
+ "denomination": "DASTERIA",
+ "nom_complet": "DASTERIA (DAST)",
+ "sigle": "DAST",
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2019-06-19",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.30Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/851889683",
+ "maj_rne": "2026-09-26T01:49:11",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JULIEN",
+   "nom": "DASSAULT",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/851889683",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de France Invest, l’association des investisseurs pour la croissance, d’après son annuaire des membres.",
+  "label": "France Invest, annuaire des membres",
+  "url": "https://www.franceinvest.eu/annuaire-des-membres/",
+  "date": "2026-12-10"
+ }
+}

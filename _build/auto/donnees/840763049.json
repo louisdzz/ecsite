@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Nouvelle-Aquitaine Participations",
+ "categorie": "fonds-pe",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/840763049"
+ },
+ "siren": "840763049",
+ "denomination": "NOUVELLE AQUITAINE PARTICIPATIONS",
+ "nom_complet": "NOUVELLE AQUITAINE PARTICIPATIONS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2018-06-08",
+ "ville": "BORDEAUX",
+ "actif": true,
+ "naf": "66.30Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/840763049",
+ "maj_rne": "2026-10-16T08:10:59",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "REGION NOUVELLE AQUITAINE",
+   "siren": null,
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/840763049",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de France Invest, l’association des investisseurs pour la croissance, d’après son annuaire des membres.",
+  "label": "France Invest, annuaire des membres",
+  "url": "https://www.franceinvest.eu/annuaire-des-membres/",
+  "date": "2026-12-10"
+ }
+}

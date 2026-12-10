@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Demea (Cerea Partners)",
+ "categorie": "fonds-pe",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/453706236"
+ },
+ "siren": "453706236",
+ "denomination": "DEMEA AGRO",
+ "nom_complet": "DEMEA AGRO (CEREA PARTNERS)",
+ "sigle": null,
+ "enseigne": "CEREA PARTNERS",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2004-10-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "66.30Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/453706236",
+ "maj_rne": "2026-09-23T17:50:16",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "MICHEL",
+   "nom": "CHABANEL",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "HUBERT",
+   "nom": "LANGE",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FABRICE",
+   "nom": "VIDAL",
+   "qualite": "Directeur général délégué"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/453706236",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": null,
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Membre de France Invest, l’association des investisseurs pour la croissance, d’après son annuaire des membres.",
+  "label": "France Invest, annuaire des membres",
+  "url": "https://www.franceinvest.eu/annuaire-des-membres/",
+  "date": "2026-12-10"
+ }
+}
