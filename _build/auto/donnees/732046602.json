@@ -1,0 +1,61 @@
+{
+ "nom_usuel": "Knight Frank France",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.knightfrank.fr/mentions-legales"
+ },
+ "siren": "732046602",
+ "denomination": "KNIGHT FRANK - SNC",
+ "nom_complet": "KNIGHT FRANK - SNC (KF) (KF)",
+ "sigle": "KF",
+ "enseigne": "KF",
+ "forme": "Société en nom collectif",
+ "forme_code": "5202",
+ "creation": "1973-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/732046602",
+ "maj_rne": "2026-09-24T17:31:24",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "VINCENT DOMINIQUE HENRI GEOFFROY",
+   "nom": "BOLLAERT",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pm",
+   "denomination": "KNIGHT FRANK EUROPE HOLDINGS LIMITED",
+   "siren": null,
+   "qualite": ""
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/732046602",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.knightfrank.fr/",
+ "site_pages": [
+  "https://www.knightfrank.fr/",
+  "https://www.knightfrank.fr/mentions-legales/",
+  "https://prod.bureauxkf.fr/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/2575393",
+  "source": "https://www.knightfrank.fr/"
+ },
+ "raison": {
+  "texte": "Conseil en immobilier, place Vendôme à Paris ; SIREN publié dans les mentions légales de knightfrank.fr.",
+  "label": "site officiel, mentions légales",
+  "url": "https://www.knightfrank.fr/mentions-legales",
+  "date": "2026-12-10"
+ }
+}

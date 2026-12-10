@@ -1,0 +1,61 @@
+{
+ "nom_usuel": "Barnes",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": "barnes",
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414057992"
+ },
+ "siren": "414057992",
+ "denomination": "BARNES",
+ "nom_complet": "BARNES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1997-10-01",
+ "ville": "NEUILLY-SUR-SEINE",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414057992",
+ "maj_rne": "2026-09-27T04:38:36",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "RICHARD",
+   "nom": "TZIPINE BERGER",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "BARNES PROPERTY CONSULTING SL",
+   "siren": null,
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/414057992",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.barnes-international.com/",
+ "site_pages": [
+  "https://www.barnes-international.com/",
+  "https://www.barnes-international.com/",
+  "https://www.barnes-international.com/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/barnes_realty",
+  "source": "https://www.barnes-international.com/"
+ },
+ "raison": {
+  "texte": "Réseau d’agences immobilières de prestige ; société « Barnes » (Barnes & Associés) au registre, activité d’agence immobilière.",
+  "label": "registre",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414057992",
+  "date": "2026-12-10"
+ }
+}

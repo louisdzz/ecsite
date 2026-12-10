@@ -90577,6 +90577,62 @@
    "amf": null,
    "opposition_prospection": false,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "emile-garcin",
+   "nom": "Émile Garcin",
+   "categorie": "immobilier-patrimonial",
+   "siren": "389359951",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/emile-garcin.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "barnes",
+   "nom": "Barnes",
+   "categorie": "immobilier-patrimonial",
+   "siren": "414057992",
+   "apercu": false,
+   "remplace": true,
+   "chemin": "f/barnes.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "kretz",
+   "nom": "Kretz",
+   "categorie": "immobilier-patrimonial",
+   "siren": "494861560",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/kretz.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "knight-frank-france",
+   "nom": "Knight Frank France",
+   "categorie": "immobilier-patrimonial",
+   "siren": "732046602",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/knight-frank-france.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -134963,6 +135019,46 @@
    "maison": "campbell-lutyens",
    "siren": "892001090",
    "chemin": "p/andrew-sealey.html"
+  },
+  {
+   "slug": "richard-tzipine-berger",
+   "nom": "Richard Tzipine Berger",
+   "fonction": "Directeur Général",
+   "maison": "barnes",
+   "siren": "414057992",
+   "chemin": "p/richard-tzipine-berger.html"
+  },
+  {
+   "slug": "martin-kretz",
+   "nom": "Martin Kretz",
+   "fonction": "Gérant",
+   "maison": "kretz",
+   "siren": "494861560",
+   "chemin": "p/martin-kretz.html"
+  },
+  {
+   "slug": "olivier-kretz",
+   "nom": "Olivier Kretz",
+   "fonction": "Gérant",
+   "maison": "kretz",
+   "siren": "494861560",
+   "chemin": "p/olivier-kretz.html"
+  },
+  {
+   "slug": "valentin-kretz",
+   "nom": "Valentin Kretz",
+   "fonction": "Gérant",
+   "maison": "kretz",
+   "siren": "494861560",
+   "chemin": "p/valentin-kretz.html"
+  },
+  {
+   "slug": "vincent-bollaert",
+   "nom": "Vincent Bollaert",
+   "fonction": "Gérant",
+   "maison": "knight-frank-france",
+   "siren": "732046602",
+   "chemin": "p/vincent-bollaert.html"
   }
  ],
  "refus": [

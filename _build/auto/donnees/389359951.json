@@ -1,0 +1,55 @@
+{
+ "nom_usuel": "Émile Garcin",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389359951"
+ },
+ "siren": "389359951",
+ "denomination": "EMILE GARCIN",
+ "nom_complet": "EMILE GARCIN",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1992-10-01",
+ "ville": "SAINT-REMY-DE-PROVENCE",
+ "actif": true,
+ "naf": "64.20Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389359951",
+ "maj_rne": "2026-09-22T21:26:10",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "FINANCIERE GARCIN",
+   "siren": "448943712",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/389359951",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.emilegarcin.com/",
+ "site_pages": [
+  "https://www.emilegarcin.com/en/",
+  "https://www.emilegarcin.com/en/",
+  "https://www.emilegarcin.com/en/"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/emile-garcin-proprietes-aix-en-provence",
+  "source": "https://www.emilegarcin.com/en/"
+ },
+ "raison": {
+  "texte": "Agence immobilière de prestige, membre de la FNAIM d’après ses honoraires et mentions légales ; société « Émile Garcin » au registre, siège à Saint-Rémy-de-Provence.",
+  "label": "site officiel",
+  "url": "https://www.emilegarcin.com/honoraires",
+  "date": "2026-12-10"
+ }
+}

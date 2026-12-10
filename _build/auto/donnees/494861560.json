@@ -1,0 +1,73 @@
+{
+ "nom_usuel": "Kretz",
+ "categorie": "immobilier-patrimonial",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/494861560"
+ },
+ "siren": "494861560",
+ "denomination": "KRETZ & PARTNERS",
+ "nom_complet": "KRETZ & PARTNERS (TOUTENKRETZ - KRETZ & PARTNERS)",
+ "sigle": null,
+ "enseigne": "TOUTENKRETZ - KRETZ & PARTNERS",
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2007-03-15",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.31Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/494861560",
+ "maj_rne": "2026-09-24T01:09:58",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "SANDRINE",
+   "nom": "KRETZ (DECOUX)",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MARTIN",
+   "nom": "KRETZ",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "OLIVIER",
+   "nom": "KRETZ",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "VALENTIN",
+   "nom": "KRETZ",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/494861560",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://kretzrealestate.com/",
+ "site_pages": [
+  "https://kretzrealestate.com/fr/",
+  "https://kretzrealestate.com/fr/legal-notice/",
+  "https://kretzrealestate.com/fr/legal-privacy-policy/"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/kretz-family-real-estate",
+  "source": "https://kretzrealestate.com/fr/"
+ },
+ "raison": {
+  "texte": "Agence immobilière familiale de prestige, 100 rue du Bac à Paris ; société « Kretz & Partners » (nom commercial Toutenkretz) au registre.",
+  "label": "registre",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/494861560",
+  "date": "2026-12-10"
+ }
+}
