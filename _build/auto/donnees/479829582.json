@@ -1,0 +1,61 @@
+{
+ "nom_usuel": "Le Royal Monceau, Raffles Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479829582"
+ },
+ "siren": "479829582",
+ "denomination": "SOC D EXPLOITATION DU ROYAL MONCEAU",
+ "nom_complet": "SOC D EXPLOITATION DU ROYAL MONCEAU (LE ROYAL MONCEAU ET HOTEL ROYAL MONCEAU)",
+ "sigle": null,
+ "enseigne": "LE ROYAL MONCEAU ET HOTEL ROYAL MONCEAU",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2004-12-02",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479829582",
+ "maj_rne": "2026-09-23T19:03:03",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "SALMA AHMAD HM",
+   "nom": "ALHAMMADI",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALEXANDER",
+   "nom": "TURNER",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/479829582",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.raffles.com/",
+ "site_pages": [
+  "https://www.raffles.com/",
+  "https://www.raffles.com/legal/terms-of-use/",
+  "https://www.raffles.com/legal/accessibility/"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/raffles-hotels-&-resorts",
+  "source": "https://www.raffles.com/"
+ },
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société d’exploitation du Royal Monceau.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

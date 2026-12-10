@@ -1,0 +1,90 @@
+{
+ "nom_usuel": "Hôtel Royal, Évian Resort",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://hotel-royal.evianresort.com/"
+ },
+ "siren": "795780113",
+ "denomination": "EVIAN RESORT",
+ "nom_complet": "EVIAN RESORT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1957-01-01",
+ "ville": "EVIAN-LES-BAINS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/795780113",
+ "maj_rne": "2026-09-24T23:31:03",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "FRANCOIS JEAN-PIERRE",
+   "nom": "DUSSART",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PASCALE MARIE-THERESE COLETTE",
+   "nom": "HERISSET",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "YVES PAUL",
+   "nom": "LAMBERT",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CHRISTOPHE FRANCOIS FRANCIS",
+   "nom": "PI",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LAURENT",
+   "nom": "SACCHI",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pm",
+   "denomination": "HOLDING INTERNATIONALE DE BOISSONS",
+   "siren": "483585253",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pm",
+   "denomination": "SOCIETE ANONYME DES EAUX MINERALES D'EVIAN ET EN ABRÉGÉ \"S.A.E.M.E\"",
+   "siren": "797080850",
+   "qualite": "Autre"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/795780113",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.evianresort.com/",
+ "site_pages": [
+  "https://www.evianresort.com/fr",
+  "https://www.evianresort.com/fr/cgu",
+  "https://www.evianresort.com/fr/mentions-legales",
+  "https://www.evianresort.com/fr/mentions-legales",
+  "https://www.evianresort.com/fr/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les conditions générales de l’Hôtel Royal (SAS Évian Resort).",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

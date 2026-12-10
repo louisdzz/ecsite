@@ -1,0 +1,52 @@
+{
+ "nom_usuel": "Fouquet's Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/402594006"
+ },
+ "siren": "402594006",
+ "denomination": "SOCIETE D'EXPLOITATION DE L'HOTEL ET DU RESTAURANT LE FOUQUET'S",
+ "nom_complet": "SOCIETE D'EXPLOITATION DE L'HOTEL ET DU RESTAURANT LE FOUQUET'S (S.E.H.R.F.)",
+ "sigle": "S.E.H.R.F.",
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1995-10-20",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "56.10A",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/402594006",
+ "maj_rne": "2026-09-28T18:56:05",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JULIEN",
+   "nom": "GARDIN",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/402594006",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.hotelsbarriere.com/",
+ "site_pages": [
+  "https://www.hotelsbarriere.com/",
+  "https://www.hotelsbarriere.com/mentions-legales",
+  "https://www.hotelsbarriere.com/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société d’exploitation de l’hôtel et du restaurant Le Fouquet’s, 99 avenue des Champs-Élysées.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

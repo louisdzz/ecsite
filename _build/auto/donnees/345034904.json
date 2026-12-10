@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Le Meurice",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/345034904"
+ },
+ "siren": "345034904",
+ "denomination": "MEURICE S.P.A",
+ "nom_complet": "MEURICE S.P.A",
+ "sigle": null,
+ "enseigne": null,
+ "forme": null,
+ "forme_code": "3120",
+ "creation": "1988-05-11",
+ "ville": null,
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/345034904",
+ "maj_rne": "2026-09-22T15:35:38",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "PASCAL ARMAND",
+   "nom": "BILLARD",
+   "qualite": "Dirigeant en France d’une personne morale étrangère"
+  },
+  {
+   "type": "pp",
+   "prenoms": "SOFIAN",
+   "nom": "MD JANI",
+   "qualite": "Dirigeant à l’étranger d’une personne morale étrangère"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/345034904",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.dorchestercollection.com/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : établissement « Hotel Meurice », 228 rue de Rivoli.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

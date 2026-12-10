@@ -1,0 +1,58 @@
+{
+ "nom_usuel": "Cheval Blanc Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/797797768"
+ },
+ "siren": "797797768",
+ "denomination": "SOCIETE D'EXPLOITATION HOTELIERE CHEVAL BLANC PARIS",
+ "nom_complet": "SOCIETE D'EXPLOITATION HOTELIERE CHEVAL BLANC PARIS (CHEVAL BLANC PARIS) (SEH CBP)",
+ "sigle": "SEH CBP",
+ "enseigne": "CHEVAL BLANC PARIS",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2013-09-23",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "70.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/797797768",
+ "maj_rne": "2026-11-18T11:41:52",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "VINCENT JÉRÔME",
+   "nom": "BILLIARD",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "OLIVIER",
+   "nom": "LEFEBVRE",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/797797768",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.chevalblanc.com/",
+ "site_pages": [
+  "https://www.chevalblanc.com/fr/",
+  "https://www.chevalblanc.com/mentions-legales/",
+  "https://www.chevalblanc.com/mentions-legales/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : établissement « Cheval Blanc Paris », 8 quai du Louvre.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "nom_usuel": "Le K2 Palace",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/434490330"
+ },
+ "siren": "434490330",
+ "denomination": "P.S. VAL",
+ "nom_complet": "P.S. VAL",
+ "sigle": null,
+ "enseigne": "PRESTIGE PROPERTY",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2000-11-23",
+ "ville": "COURCHEVEL",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/434490330",
+ "maj_rne": "2026-09-23T09:49:10",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "HOLDING K",
+   "siren": "799067541",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/434490330",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://lek2collections.com/",
+ "site_pages": [
+  "https://lek2collections.com/fr/",
+  "https://lek2collections.com/fr/mentions-legales/",
+  "https://lek2collections.com/fr/mentions-legales/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : établissement « Hotel Le K2 », rue des Clarines à Courchevel, adresse reprise dans les mentions légales de Le K2 Collections.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

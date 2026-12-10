@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Bvlgari Hotel Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.bulgarihotels.com/"
+ },
+ "siren": "824085179",
+ "denomination": "HOTEL 30 AGV SAS",
+ "nom_complet": "HOTEL 30 AGV SAS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2016-11-23",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/824085179",
+ "maj_rne": "2026-09-25T12:29:01",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "RODOLPHE CHARLES LOUIS",
+   "nom": "CALLEWAERT",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "30 AGVH 2 SA",
+   "siren": null,
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/824085179",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.bulgarihotels.com/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les mentions légales du site Bvlgari Hotels.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

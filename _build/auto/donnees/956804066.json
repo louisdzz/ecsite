@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/956804066"
+ },
+ "siren": "956804066",
+ "denomination": "UNION HOTELIERE DU CAP",
+ "nom_complet": "UNION HOTELIERE DU CAP",
+ "sigle": null,
+ "enseigne": "GRAND HOTEL DU CAP FERRAT",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1956-01-01",
+ "ville": "SAINT-JEAN-CAP-FERRAT",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/956804066",
+ "maj_rne": "2026-10-16T08:18:05",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "FRANCOIS REGIS PAUL RAYMOND",
+   "nom": "SIMON",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "STT PROPERTIES LLC",
+   "siren": null,
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/956804066",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fourseasons.com/capferrat/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : établissement « Grand Hotel du Cap Ferrat » de l’Union hôtelière du Cap.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

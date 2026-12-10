@@ -1,0 +1,74 @@
+{
+ "nom_usuel": "La Réserve Paris et La Réserve Ramatuelle",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.lareserve-paris.com/"
+ },
+ "siren": "377518436",
+ "denomination": "SOCIETE FONCIERE P.L.M.",
+ "nom_complet": "SOCIETE FONCIERE P.L.M.",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1990-03-01",
+ "ville": "LYON",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/377518436",
+ "maj_rne": "2026-09-22T18:20:52",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JEAN PHILIPPE LOUIS",
+   "nom": "DELSOL",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "DAMIEN BENOÎT GILLES",
+   "nom": "LAFAURIE",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "EMMANUEL MICHEL ALAIN MARIE",
+   "nom": "PETRINKO",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MICHEL HENRI",
+   "nom": "REYBIER",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "NICOLAS ANDRE PIERRE MARIE",
+   "nom": "VINCENT",
+   "qualite": "Personne ayant le pouvoir d’engager à titre habituel la société"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/377518436",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.lareserve-paris.com/",
+ "site_pages": [
+  "https://www.lareserve-paris.com/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtels distingués Palace par Atout France (collection 2026) ; SIREN publié dans les conditions générales de La Réserve Paris (SAS Foncière PLM), qui exploite aussi La Réserve Ramatuelle.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

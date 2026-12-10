@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Four Seasons Resort Megève",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.fourseasons.com/megeve/"
+ },
+ "siren": "804503902",
+ "denomination": "MONT D'ARBOIS LUXURY RESORT",
+ "nom_complet": "MONT D'ARBOIS LUXURY RESORT",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2014-08-01",
+ "ville": "MEGEVE",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/804503902",
+ "maj_rne": "2026-09-25T03:04:23",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "SOCIETE FRANCAISE DES HOTELS DE MONTAGNE - SFHM",
+   "siren": "562134510",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/804503902",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fourseasons.com/megeve/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les mentions légales du Four Seasons Resort Megève (Mont d’Arbois Luxury Resort).",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

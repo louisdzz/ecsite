@@ -1,0 +1,51 @@
+{
+ "nom_usuel": "Airelles Saint-Tropez, Château de la Messardière",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/418899357"
+ },
+ "siren": "418899357",
+ "denomination": "SA HOTEL CHATEAU DE LA MESSARDIERE",
+ "nom_complet": "SA HOTEL CHATEAU DE LA MESSARDIERE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1998-05-19",
+ "ville": "SAINT-TROPEZ",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/418899357",
+ "maj_rne": "2026-09-23T04:37:28",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "LOV GROUP INVEST",
+   "siren": "494031008",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/418899357",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://airelles.com/",
+ "site_pages": [
+  "https://airelles.com/fr",
+  "https://airelles.com/fr/mentions-legales-airelles"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société « Hotel Château de la Messardière », Saint-Tropez.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

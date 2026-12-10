@@ -1,0 +1,57 @@
+{
+ "nom_usuel": "Airelles Courchevel, Les Airelles",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/494378607"
+ },
+ "siren": "494378607",
+ "denomination": "AIRELLES",
+ "nom_complet": "AIRELLES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2007-02-12",
+ "ville": "COURCHEVEL",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/494378607",
+ "maj_rne": "2026-09-24T00:52:10",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ANNE-LAURE SIBILLE MARIE-CHRISTINE",
+   "nom": "FERRE (OLLAGNON)",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pm",
+   "denomination": "LOV GROUP INVEST",
+   "siren": "494031008",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/494378607",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://airelles.com/",
+ "site_pages": [
+  "https://airelles.com/fr",
+  "https://airelles.com/fr/mentions-legales-airelles"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société « Airelles », Courchevel.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

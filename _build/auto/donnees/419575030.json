@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Four Seasons Hotel George V",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.fourseasons.com/paris/"
+ },
+ "siren": "419575030",
+ "denomination": "FOUR SEASONS HOTELS (PARIS) SARL",
+ "nom_complet": "FOUR SEASONS HOTELS (PARIS) SARL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "1998-06-29",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "68.32A",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419575030",
+ "maj_rne": "2026-09-23T04:45:55",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "VASOULLA",
+   "nom": "BERGER",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "THIBAUT",
+   "nom": "DREGE",
+   "qualite": "Gérant"
+  },
+  {
+   "type": "pp",
+   "prenoms": "GERARDO",
+   "nom": "KALAW",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/419575030",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.fourseasons.com/paris/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les mentions légales du Four Seasons Hotel George V.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

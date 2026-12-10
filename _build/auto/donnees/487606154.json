@@ -1,0 +1,51 @@
+{
+ "nom_usuel": "Hôtel de Crillon, A Rosewood Hotel",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.rosewoodhotels.com/fr/hotel-de-crillon"
+ },
+ "siren": "487606154",
+ "denomination": "C. HOTEL",
+ "nom_complet": "C. HOTEL",
+ "sigle": null,
+ "enseigne": "HOTEL CRILLON",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2005-12-15",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/487606154",
+ "maj_rne": "2026-09-27T06:05:41",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "LABAIK SAS",
+   "siren": "529423964",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/487606154",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.rosewoodhotels.com/fr/hotel-de-crillon",
+ "site_pages": [
+  "https://www.rosewoodhotels.com/fr/hotel-de-crillon",
+  "https://www.rosewoodhotels.com/fr/hotel-de-crillon/legal-notice"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les informations légales de Rosewood Hôtel de Crillon.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

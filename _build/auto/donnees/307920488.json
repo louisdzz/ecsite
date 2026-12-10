@@ -1,0 +1,54 @@
+{
+ "nom_usuel": "Les Prés d'Eugénie",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/307920488"
+ },
+ "siren": "307920488",
+ "denomination": "CIE HOTEL FERM EUGENIE M. GUERARD",
+ "nom_complet": "CIE HOTEL FERM EUGENIE M. GUERARD (CHEF EMG)",
+ "sigle": "CHEF EMG",
+ "enseigne": "CHEF EMG",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1976-01-01",
+ "ville": "EUGENIE-LES-BAINS",
+ "actif": true,
+ "naf": "56.10A",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/307920488",
+ "maj_rne": "2026-10-23T17:02:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "ADELINE",
+   "nom": "ROBERT-GUERARD",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ELÉONORE",
+   "nom": "ROBERT-GUERARD",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/307920488",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.michelguerard.com/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : Compagnie hôtelière et fermière d’Eugénie-les-Bains Michel Guérard.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

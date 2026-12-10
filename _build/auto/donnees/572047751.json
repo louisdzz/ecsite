@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Le Bristol Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572047751"
+ },
+ "siren": "572047751",
+ "denomination": "HOTEL LE BRISTOL",
+ "nom_complet": "HOTEL LE BRISTOL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1957-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572047751",
+ "maj_rne": "2026-10-28T18:35:43",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "TIMO",
+   "nom": "DR GRÜNERT",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JENS",
+   "nom": "HACKEBEIL-HERMANN (HACKEBEIL)",
+   "qualite": "Autre"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FABRICE DANIEL PIERRICK",
+   "nom": "MOIZAN",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/572047751",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.oetkercollection.com/",
+ "site_pages": [],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société « Hotel Le Bristol ».",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

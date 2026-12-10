@@ -1,0 +1,50 @@
+{
+ "nom_usuel": "Mandarin Oriental Lutetia Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://laboutique.hotellutetia.com/"
+ },
+ "siren": "451324867",
+ "denomination": "L.HOTEL",
+ "nom_complet": "L.HOTEL",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Société en nom collectif",
+ "forme_code": "5202",
+ "creation": "2003-12-18",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/451324867",
+ "maj_rne": "2026-09-23T16:36:18",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "L.HOTEL.HOLDING",
+   "siren": "521860882",
+   "qualite": "Gérant et associé indéfiniment et solidairement responsable"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/451324867",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.hotellutetia.com/",
+ "site_pages": [
+  "https://www.mandarinoriental.com/en/paris/lutetia"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les conditions générales de vente de la boutique de l’hôtel Lutetia (L.Hôtel, 43 boulevard Raspail).",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

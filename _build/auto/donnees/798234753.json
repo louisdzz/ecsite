@@ -1,0 +1,62 @@
+{
+ "nom_usuel": "Fouquet's Courchevel",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/798234753"
+ },
+ "siren": "798234753",
+ "denomination": "SOCIETE D'EXPLOITATION DE L'HOTEL DES NEIGES",
+ "nom_complet": "SOCIETE D'EXPLOITATION DE L'HOTEL DES NEIGES (HOTEL FOUQUET'S COURCHEVEL)",
+ "sigle": null,
+ "enseigne": "HOTEL FOUQUET'S COURCHEVEL",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2013-10-25",
+ "ville": "COURCHEVEL",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/798234753",
+ "maj_rne": "2026-09-29T04:18:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JULIEN PIERRE PAUL",
+   "nom": "BARGES",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/798234753",
+  "numero": "22001196",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Supprimé",
+    "date": "08/03/2024"
+   }
+  ],
+  "etat": "Radié"
+ },
+ "orias_site": {},
+ "site": "https://www.hotelsbarriere.com/",
+ "site_pages": [
+  "https://www.hotelsbarriere.com/",
+  "https://www.hotelsbarriere.com/mentions-legales",
+  "https://www.hotelsbarriere.com/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société d’exploitation de l’Hôtel des Neiges (Hôtel Fouquet’s Courchevel).",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

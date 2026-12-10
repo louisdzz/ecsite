@@ -1,0 +1,56 @@
+{
+ "nom_usuel": "The Peninsula Paris",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://www.peninsula.com/"
+ },
+ "siren": "509873543",
+ "denomination": "LE 19 AVENUE KLEBER",
+ "nom_complet": "LE 19 AVENUE KLEBER",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2009-01-12",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "55.10Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/509873543",
+ "maj_rne": "2026-09-24T05:46:38",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "SALMA",
+   "nom": "AHMAD AL HAMMADI",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "GIUSEPPE",
+   "nom": "RICOTTA",
+   "qualite": "Directeur Général"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/509873543",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.peninsula.com/",
+ "site_pages": [
+  "https://www.peninsula.com/en/default"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN publié dans les informations légales de The Peninsula Paris (Le 19 Avenue Kléber).",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}

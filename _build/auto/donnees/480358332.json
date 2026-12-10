@@ -1,0 +1,55 @@
+{
+ "nom_usuel": "Les Sources de Caudalie",
+ "categorie": "hotels",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/480358332"
+ },
+ "siren": "480358332",
+ "denomination": "LES SOURCES DE CAUDALIE",
+ "nom_complet": "LES SOURCES DE CAUDALIE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2004-07-27",
+ "ville": "MARTILLAC",
+ "actif": true,
+ "naf": "56.10A",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/480358332",
+ "maj_rne": "2026-10-16T05:28:54",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "LA COLLECTION DES HOTELS DU VIGNOBLE",
+   "siren": "920548211",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/480358332",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.sources-caudalie.com/",
+ "site_pages": [
+  "https://www.sources-hotels.com/bordeaux/",
+  "https://www.sources-hotels.com/mentions-legales/",
+  "https://www.sources-hotels.com/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/les-sources-de-caudalie",
+  "source": "https://www.sources-hotels.com/bordeaux/"
+ },
+ "raison": {
+  "texte": "Hôtel distingué Palace par Atout France (collection 2026) ; SIREN relevé au registre : société « Les Sources de Caudalie », Martillac.",
+  "label": "Atout France, liste des Palaces",
+  "url": "https://www.atout-france.fr/fr/informations/connaitre-les-etablissements-distingues-palace",
+  "date": "2026-12-10"
+ }
+}
