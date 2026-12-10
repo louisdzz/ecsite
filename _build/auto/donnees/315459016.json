@@ -1,0 +1,136 @@
+{
+ "nom_usuel": "Voyageurs du Monde",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/315459016"
+ },
+ "siren": "315459016",
+ "denomination": "VOYAGEURS DU MONDE",
+ "nom_complet": "VOYAGEURS DU MONDE",
+ "sigle": null,
+ "enseigne": "VOYAGEURS DU MONDE",
+ "forme": "SA à conseil d'administration",
+ "forme_code": "5599",
+ "creation": "1979-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/315459016",
+ "maj_rne": "2026-12-02T14:42:31",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "NATHALIE",
+   "nom": "BELLOIR",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CONSTANCE",
+   "nom": "BENQUE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ALAIN",
+   "nom": "CAPESTAN",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PHILIPPE",
+   "nom": "CHÉRÈQUE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ANNIE",
+   "nom": "FERTON (CONTRA)",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "PHILIPPE",
+   "nom": "GRANGEON",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LIONEL",
+   "nom": "HABASQUE",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "LOIC",
+   "nom": "MINVIELLE",
+   "qualite": "Directeur général délégué"
+  },
+  {
+   "type": "pp",
+   "prenoms": "FREDERIC",
+   "nom": "MOULIN",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-FRANCOIS",
+   "nom": "RIAL",
+   "qualite": "Président du conseil d’administration et directeur général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "ISABELLE JEANINE",
+   "nom": "ZIMMERHAKL (ZEARO)",
+   "qualite": "Administrateurs représentant les salariés"
+  },
+  {
+   "type": "pm",
+   "denomination": "CREDIT MUTUEL EQUITY SCR",
+   "siren": "317586220",
+   "qualite": "Administrateur"
+  },
+  {
+   "type": "pm",
+   "denomination": "AVANTAGE",
+   "siren": "842463127",
+   "qualite": "Administrateur"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/315459016",
+  "numero": "18007991",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Inscrit",
+    "date": "14/12/2018"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {
+  "18007991": "https://www.voyageursdumonde.fr/voyage-sur-mesure/institutionnel/noticelegale"
+ },
+ "site": "https://www.voyageursdumonde.fr/",
+ "site_pages": [
+  "https://www.voyageursdumonde.fr/voyage-sur-mesure",
+  "https://www.voyageursdumonde.fr/voyage-sur-mesure/institutionnel/noticelegale",
+  "https://www.voyageursdumonde.fr/voyage-sur-mesure/institutionnel/cgu-application"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Voyageurs du Monde se présente comme spécialiste du voyage sur mesure, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.voyageursdumonde.fr/voyage-sur-mesure",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "Amplitudes",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380775122"
+ },
+ "siren": "380775122",
+ "denomination": "VIGMA SARL",
+ "nom_complet": "VIGMA SARL (VM)",
+ "sigle": "VM",
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1991-02-04",
+ "ville": "TOULOUSE",
+ "actif": true,
+ "naf": "79.11Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380775122",
+ "maj_rne": "2026-09-22T19:21:29",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "MONTE ALMANZOR INVEST",
+   "siren": "504536301",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/380775122",
+  "numero": "20005973",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Inscrit",
+    "date": "01/09/2023"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": "https://www.amplitudes.com/",
+ "site_pages": [
+  "https://www.amplitudes.com/",
+  "https://www.amplitudes.com/informations/mentions-legales.html"
+ ],
+ "linkedin": {
+  "url": "https://fr.linkedin.com/company/amplitudes",
+  "source": "https://www.amplitudes.com/"
+ },
+ "raison": {
+  "texte": "Amplitudes se présente comme créateur de voyages sur mesure (établissement « Amplitudes », 60 rue Sainte-Anne, au registre), d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.amplitudes.com/",
+  "date": "2026-12-10"
+ }
+}

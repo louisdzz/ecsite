@@ -1,0 +1,64 @@
+{
+ "nom_usuel": "Comptoir des Voyages",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/341006310"
+ },
+ "siren": "341006310",
+ "denomination": "COMPTOIR DES VOYAGES",
+ "nom_complet": "COMPTOIR DES VOYAGES",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1987-05-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/341006310",
+ "maj_rne": "2026-09-29T12:58:26",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "VOYAGEURS DU MONDE",
+   "siren": "315459016",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/341006310",
+  "numero": "19000713",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Inscrit",
+    "date": "13/12/2019"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {
+  "19000713": "https://www.comptoirdesvoyages.fr/mentions-legales"
+ },
+ "site": "https://www.comptoir.fr/",
+ "site_pages": [
+  "https://www.comptoirdesvoyages.fr/",
+  "https://www.comptoirdesvoyages.fr/mentions-legales",
+  "https://www.comptoirdesvoyages.fr/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Comptoir des Voyages agence de voyages organisée en comptoirs par destination, à Paris, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.comptoir.fr/",
+  "date": "2026-12-10"
+ }
+}

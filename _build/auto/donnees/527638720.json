@@ -1,0 +1,52 @@
+{
+ "nom_usuel": "Globe Secret",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/527638720"
+ },
+ "siren": "527638720",
+ "denomination": "GLOBE SECRET",
+ "nom_complet": "GLOBE SECRET (GLOBE SECRET)",
+ "sigle": null,
+ "enseigne": "GLOBE SECRET",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2010-11-11",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.90Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/527638720",
+ "maj_rne": "2026-09-24T10:36:47",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "LOUIS",
+   "nom": "DE FERRY",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/527638720",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.globesecret.com/",
+ "site_pages": [
+  "https://www.globesecret.com/",
+  "https://www.globesecret.com/mentions-legales/",
+  "https://www.globesecret.com/mentions-legales"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Globe Secret se présente comme agence de voyage sur mesure, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.globesecret.com/",
+  "date": "2026-12-10"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "nom_usuel": "Les Maisons du Voyage",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/382938009"
+ },
+ "siren": "382938009",
+ "denomination": "LES MAISONS DU VOYAGE",
+ "nom_complet": "LES MAISONS DU VOYAGE (GMDCO)",
+ "sigle": "GMDCO",
+ "enseigne": "LES MAISONS DU VOYAGE",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1991-09-05",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/382938009",
+ "maj_rne": "2026-09-27T00:40:34",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "JEAN-LUC",
+   "nom": "BREYSSE",
+   "qualite": "Président de SAS"
+  },
+  {
+   "type": "pp",
+   "prenoms": "JEAN-EMMANUEL",
+   "nom": "CHOMETON",
+   "qualite": "Directeur Général"
+  },
+  {
+   "type": "pp",
+   "prenoms": "OLIVIER",
+   "nom": "COSTA DE BEAUREGARD",
+   "qualite": "Membre du conseil de surveillance"
+  },
+  {
+   "type": "pp",
+   "prenoms": "CAROLE",
+   "nom": "FIQUEMONT (DEMAILLY)",
+   "qualite": "Membre du conseil de surveillance"
+  },
+  {
+   "type": "pp",
+   "prenoms": "MARC",
+   "nom": "FEUILLÉE",
+   "qualite": "Membre du conseil de surveillance"
+  },
+  {
+   "type": "pp",
+   "prenoms": "BENOIT",
+   "nom": "HABERT",
+   "qualite": "Membre du conseil de surveillance"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/382938009",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.maisonsduvoyage.com/",
+ "site_pages": [
+  "https://www.maisonsduvoyage.com/",
+  "https://www.maisonsduvoyage.com/mentions-legales",
+  "https://www.maisonsduvoyage.com/mentions-legales"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/groupe-maison-de-la-chine-et-de-l&",
+  "source": "https://www.maisonsduvoyage.com/"
+ },
+ "raison": {
+  "texte": "Les Maisons du Voyage propose des circuits d’exception et des voyages sur mesure avec des spécialistes par destination, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.maisonsduvoyage.com/",
+  "date": "2026-12-10"
+ }
+}

@@ -90213,6 +90213,146 @@
    "amf": null,
    "opposition_prospection": true,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "voyageurs-du-monde",
+   "nom": "Voyageurs du Monde",
+   "categorie": "voyages",
+   "siren": "315459016",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/voyageurs-du-monde.html",
+   "crm": null,
+   "orias": "18007991",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "comptoir-des-voyages",
+   "nom": "Comptoir des Voyages",
+   "categorie": "voyages",
+   "siren": "341006310",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/comptoir-des-voyages.html",
+   "crm": null,
+   "orias": "19000713",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "amplitudes",
+   "nom": "Amplitudes",
+   "categorie": "voyages",
+   "siren": "380775122",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/amplitudes.html",
+   "crm": null,
+   "orias": "20005973",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "les-maisons-du-voyage",
+   "nom": "Les Maisons du Voyage",
+   "categorie": "voyages",
+   "siren": "382938009",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/les-maisons-du-voyage.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "intermedes",
+   "nom": "Intermèdes",
+   "categorie": "voyages",
+   "siren": "390976249",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/intermedes.html",
+   "crm": null,
+   "orias": "24005871",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "exclusif-voyages",
+   "nom": "Exclusif Voyages",
+   "categorie": "voyages",
+   "siren": "422586362",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/exclusif-voyages.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "globe-secret",
+   "nom": "Globe Secret",
+   "categorie": "voyages",
+   "siren": "527638720",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/globe-secret.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "voyages-confidentiels",
+   "nom": "Voyages Confidentiels",
+   "categorie": "voyages",
+   "siren": "534902937",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/voyages-confidentiels.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "eluxtravel",
+   "nom": "Eluxtravel",
+   "categorie": "voyages",
+   "siren": "809018609",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/eluxtravel.html",
+   "crm": null,
+   "orias": "26004541",
+   "amf": null,
+   "opposition_prospection": true,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "the-travel-corner",
+   "nom": "The Travel Corner",
+   "categorie": "voyages",
+   "siren": "812924827",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/the-travel-corner.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -134487,6 +134627,54 @@
    "maison": "arthaud-yachting",
    "siren": "812842706",
    "chemin": "p/hugo-prat.html"
+  },
+  {
+   "slug": "loic-minvielle",
+   "nom": "Loic Minvielle",
+   "fonction": "Directeur général délégué",
+   "maison": "voyageurs-du-monde",
+   "siren": "315459016",
+   "chemin": "p/loic-minvielle.html"
+  },
+  {
+   "slug": "jean-francois-rial",
+   "nom": "Jean-Francois Rial",
+   "fonction": "Président du conseil d’administration et directeur général",
+   "maison": "voyageurs-du-monde",
+   "siren": "315459016",
+   "chemin": "p/jean-francois-rial.html"
+  },
+  {
+   "slug": "jean-luc-breysse",
+   "nom": "Jean-Luc Breysse",
+   "fonction": "Président de SAS",
+   "maison": "les-maisons-du-voyage",
+   "siren": "382938009",
+   "chemin": "p/jean-luc-breysse.html"
+  },
+  {
+   "slug": "jean-emmanuel-chometon",
+   "nom": "Jean-Emmanuel Chometon",
+   "fonction": "Directeur Général",
+   "maison": "les-maisons-du-voyage",
+   "siren": "382938009",
+   "chemin": "p/jean-emmanuel-chometon.html"
+  },
+  {
+   "slug": "sophie-arrib",
+   "nom": "Sophie Arrib",
+   "fonction": "Gérant",
+   "maison": "exclusif-voyages",
+   "siren": "422586362",
+   "chemin": "p/sophie-arrib.html"
+  },
+  {
+   "slug": "louis-de-ferry",
+   "nom": "Louis de Ferry",
+   "fonction": "Président de SAS",
+   "maison": "globe-secret",
+   "siren": "527638720",
+   "chemin": "p/louis-de-ferry.html"
   }
  ],
  "refus": [

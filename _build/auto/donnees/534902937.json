@@ -1,0 +1,53 @@
+{
+ "nom_usuel": "Voyages Confidentiels",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/534902937"
+ },
+ "siren": "534902937",
+ "denomination": "VOYAGES CONFIDENTIELS",
+ "nom_complet": "VOYAGES CONFIDENTIELS (VOYAGES CONFIDENTIELS)",
+ "sigle": null,
+ "enseigne": "VOYAGES CONFIDENTIELS",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2011-10-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/534902937",
+ "maj_rne": "2026-09-24T14:29:07",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "MG INVEST",
+   "siren": "992069005",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/534902937",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.voyagesconfidentiels.fr/",
+ "site_pages": [
+  "https://www.voyagesconfidentiels.fr/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/voyages-confidentiels",
+  "source": "https://www.voyagesconfidentiels.fr/"
+ },
+ "raison": {
+  "texte": "Voyages Confidentiels se présente comme agence de voyage de luxe et d’ultra luxe à Paris ; licence Atout France IM075230053 d’après ses mentions légales, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.voyagesconfidentiels.fr/",
+  "date": "2026-12-10"
+ }
+}

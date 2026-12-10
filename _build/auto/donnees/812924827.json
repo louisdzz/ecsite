@@ -1,0 +1,50 @@
+{
+ "nom_usuel": "The Travel Corner",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/812924827"
+ },
+ "siren": "812924827",
+ "denomination": "THE TRAVEL CORNER",
+ "nom_complet": "THE TRAVEL CORNER",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "2015-07-27",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.11Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/812924827",
+ "maj_rne": "2026-09-25T06:21:43",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CAROLINE",
+   "nom": "SEIGNEUR (CONTESSE)",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/812924827",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.thetravelcorner.com/",
+ "site_pages": [
+  "https://www.thetravelcorner.com/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "The Travel Corner se présente comme agence de voyages sur mesure haut de gamme, rue Cler à Paris, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.thetravelcorner.com/",
+  "date": "2026-12-10"
+ }
+}

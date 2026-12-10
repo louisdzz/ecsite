@@ -1,0 +1,55 @@
+{
+ "nom_usuel": "Exclusif Voyages",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/422586362"
+ },
+ "siren": "422586362",
+ "denomination": "EXCLUSIF COMMUNICATION",
+ "nom_complet": "EXCLUSIF COMMUNICATION",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "1999-01-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/422586362",
+ "maj_rne": "2026-09-23T06:10:33",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "SOPHIE",
+   "nom": "ARRIB",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/422586362",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://exclusifvoyages.com/",
+ "site_pages": [
+  "https://exclusifvoyages.com/",
+  "https://exclusifvoyages.com/mentions-legales/",
+  "https://exclusifvoyages.com/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/exclusif-voyages",
+  "source": "https://exclusifvoyages.com/"
+ },
+ "raison": {
+  "texte": "Exclusif Voyages compose à Paris, depuis 1999, des voyages de luxe sur mesure (Exclusif Communication au registre), d’après son site.",
+  "label": "site officiel",
+  "url": "https://exclusifvoyages.com/",
+  "date": "2026-12-10"
+ }
+}

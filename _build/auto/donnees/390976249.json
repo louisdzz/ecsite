@@ -1,0 +1,60 @@
+{
+ "nom_usuel": "Intermèdes",
+ "categorie": "voyages",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/390976249"
+ },
+ "siren": "390976249",
+ "denomination": "INTERMEDES",
+ "nom_complet": "INTERMEDES (ORIENTS)",
+ "sigle": null,
+ "enseigne": "ORIENTS",
+ "forme": "SAS, société par actions simplifiée",
+ "forme_code": "5710",
+ "creation": "1993-04-06",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "79.12Z",
+ "opposition_prospection": true,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/390976249",
+ "maj_rne": "2026-08-25T16:48:21",
+ "dirigeants": [
+  {
+   "type": "pm",
+   "denomination": "INTERLUDES",
+   "siren": "844912030",
+   "qualite": "Président de SAS"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/390976249",
+  "numero": "24005871",
+  "inscrit": true,
+  "categories": [
+   {
+    "code": "MIA",
+    "libelle": "Mandataire d'intermédiaire d'assurance",
+    "etat": "Inscrit",
+    "date": "30/08/2024"
+   }
+  ],
+  "etat": "Inscrit"
+ },
+ "orias_site": {},
+ "site": "https://www.intermedes.com/",
+ "site_pages": [
+  "https://www.intermedes.com/"
+ ],
+ "linkedin": null,
+ "raison": {
+  "texte": "Intermèdes agence de voyages culturels, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.intermedes.com/",
+  "date": "2026-12-10"
+ }
+}
