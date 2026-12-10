@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "France Angels",
+ "categorie": "formations-transitions",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440670719"
+ },
+ "siren": "440670719",
+ "denomination": "FRANCE ANGELS",
+ "nom_complet": "FRANCE ANGELS",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "2001-05-18",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/440670719",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/440670719",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.franceangels.org/",
+ "site_pages": [
+  "https://www.franceangels.org/",
+  "https://www.franceangels.org/mentions-legales/",
+  "https://www.franceangels.org/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/france-angels",
+  "source": "https://www.franceangels.org/"
+ },
+ "raison": {
+  "texte": "Fédération nationale des réseaux de business angels, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.franceangels.org/",
+  "date": "2026-12-10"
+ }
+}

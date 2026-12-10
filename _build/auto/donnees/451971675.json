@@ -1,0 +1,49 @@
+{
+ "nom_usuel": "Institut Français des Administrateurs (IFA)",
+ "categorie": "formations-transitions",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/451971675"
+ },
+ "siren": "451971675",
+ "denomination": "INSTITUT FRANCAIS DES ADMINISTRATEURS",
+ "nom_complet": "INSTITUT FRANCAIS DES ADMINISTRATEURS (IFA)",
+ "sigle": "IFA",
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "2003-07-25",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/451971675",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/451971675",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.ifa-asso.com/",
+ "site_pages": [
+  "https://www.ifa-asso.com/",
+  "https://www.ifa-asso.com/mentions-legales/",
+  "https://www.ifa-asso.com/cgu/",
+  "https://www.ifa-asso.com/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/institut-francais-des-administrateurs",
+  "source": "https://www.ifa-asso.com/"
+ },
+ "raison": {
+  "texte": "Propose un certificat pour exercer un mandat d’administrateur de sociétés, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.ifa-asso.com/programme_certifiant/certificat-administrateur-de-societes/",
+  "date": "2026-12-10"
+ }
+}

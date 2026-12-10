@@ -1,0 +1,48 @@
+{
+ "nom_usuel": "Réseau Entreprendre",
+ "categorie": "formations-transitions",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419051156"
+ },
+ "siren": "419051156",
+ "denomination": "RESEAU ENTREPRENDRE",
+ "nom_complet": "RESEAU ENTREPRENDRE",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "1998-01-01",
+ "ville": "MARCQ-EN-BARŒUL",
+ "actif": true,
+ "naf": "94.99Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419051156",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/419051156",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.reseau-entreprendre.org/",
+ "site_pages": [
+  "https://www.reseau-entreprendre.org/",
+  "https://www.reseau-entreprendre.org/mentions-legales/",
+  "https://www.reseau-entreprendre.org/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/r-seau-entreprendre",
+  "source": "https://www.reseau-entreprendre.org/"
+ },
+ "raison": {
+  "texte": "Réseau où des chefs d’entreprise accompagnent des entrepreneurs lauréats, individuellement et en club, d’après son site.",
+  "label": "site officiel",
+  "url": "https://www.reseau-entreprendre.org/notre-accompagnement/",
+  "date": "2026-12-10"
+ }
+}

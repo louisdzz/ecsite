@@ -1,0 +1,49 @@
+{
+ "nom_usuel": "Apm, Association Progrès du Management",
+ "categorie": "formations-transitions",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "Annuaire des entreprises (registre)",
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339612392"
+ },
+ "siren": "339612392",
+ "denomination": "ASS PROGRES DU MANAGEMENT",
+ "nom_complet": "ASS PROGRES DU MANAGEMENT (APM)",
+ "sigle": "APM",
+ "enseigne": null,
+ "forme": "Association déclarée",
+ "forme_code": "9220",
+ "creation": "1986-11-01",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "85.59A",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/339612392",
+ "maj_rne": null,
+ "dirigeants": [],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/339612392",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://www.apm.fr/",
+ "site_pages": [
+  "https://www.apm.fr/",
+  "https://www.apm.fr/apm-mentions-legales/",
+  "https://www.apm.fr/erreur-404",
+  "https://www.apm.fr/erreur-404"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/apm",
+  "source": "https://www.apm.fr/"
+ },
+ "raison": {
+  "texte": "Se présente comme une école de questionnement des dirigeants, organisée en clubs de 20 à 25 dirigeants cooptés.",
+  "label": "site officiel",
+  "url": "https://www.apm.fr/",
+  "date": "2026-12-10"
+ }
+}

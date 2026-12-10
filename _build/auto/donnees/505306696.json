@@ -1,0 +1,55 @@
+{
+ "nom_usuel": "Porte-plume",
+ "categorie": "biographies",
+ "crm": null,
+ "slug_existant": null,
+ "consulte_le": "2026-12-10",
+ "sources": {},
+ "siren_source": {
+  "type": "site officiel, mentions légales",
+  "url": "https://porteplume.fr/mentions-legales"
+ },
+ "siren": "505306696",
+ "denomination": "PORTE PLUME",
+ "nom_complet": "PORTE PLUME",
+ "sigle": null,
+ "enseigne": null,
+ "forme": "SARL, société à responsabilité limitée",
+ "forme_code": "5499",
+ "creation": "2008-05-02",
+ "ville": "PARIS",
+ "actif": true,
+ "naf": "58.11Z",
+ "opposition_prospection": false,
+ "registre_url": "https://annuaire-entreprises.data.gouv.fr/entreprise/505306696",
+ "maj_rne": "2026-09-27T02:24:08",
+ "dirigeants": [
+  {
+   "type": "pp",
+   "prenoms": "CAROLINE",
+   "nom": "LEVINGER",
+   "qualite": "Gérant"
+  }
+ ],
+ "orias": {
+  "url": "https://www.orias.fr/home/showIntermediaire/505306696",
+  "inscrit": false
+ },
+ "orias_site": {},
+ "site": "https://porteplume.fr/",
+ "site_pages": [
+  "https://porteplume.fr/",
+  "https://porteplume.fr/mentions-legales/",
+  "https://porteplume.fr/mentions-legales/"
+ ],
+ "linkedin": {
+  "url": "https://www.linkedin.com/company/porte-plume-%C3%A9ditions",
+  "source": "https://porteplume.fr/"
+ },
+ "raison": {
+  "texte": "Maison d’édition qui réalise des biographies sur mesure avec une équipe de professionnels de l’édition, d’après son site.",
+  "label": "site officiel",
+  "url": "https://porteplume.fr/les-biographies",
+  "date": "2026-12-10"
+ }
+}

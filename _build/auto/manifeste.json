@@ -90465,6 +90465,76 @@
    "amf": null,
    "opposition_prospection": true,
    "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "apm-association-progres-du-management",
+   "nom": "Apm, Association Progrès du Management",
+   "categorie": "formations-transitions",
+   "siren": "339612392",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/apm-association-progres-du-management.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "reseau-entreprendre",
+   "nom": "Réseau Entreprendre",
+   "categorie": "formations-transitions",
+   "siren": "419051156",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/reseau-entreprendre.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "institut-francais-des-administrateurs-ifa",
+   "nom": "Institut Français des Administrateurs (IFA)",
+   "categorie": "formations-transitions",
+   "siren": "451971675",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/institut-francais-des-administrateurs-ifa.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "les-business-angels-des-grandes-ecoles-badge",
+   "nom": "Les Business Angels des Grandes Écoles (BADGE)",
+   "categorie": "formations-transitions",
+   "siren": "492320601",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/les-business-angels-des-grandes-ecoles-badge.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
+  },
+  {
+   "slug": "porte-plume",
+   "nom": "Porte-plume",
+   "categorie": "biographies",
+   "siren": "505306696",
+   "apercu": false,
+   "remplace": false,
+   "chemin": "f/porte-plume.html",
+   "crm": null,
+   "orias": null,
+   "amf": null,
+   "opposition_prospection": false,
+   "consulte_le": "2026-12-10"
   }
  ],
  "personnes": [
@@ -134819,6 +134889,14 @@
    "maison": "soho-house-paris",
    "siren": "837559509",
    "chemin": "p/neil-thomson.html"
+  },
+  {
+   "slug": "caroline-levinger",
+   "nom": "Caroline Levinger",
+   "fonction": "Gérant",
+   "maison": "porte-plume",
+   "siren": "505306696",
+   "chemin": "p/caroline-levinger.html"
   }
  ],
  "refus": [
@@ -138583,6 +138661,11 @@
   {
    "maison": "Leto Partners",
    "siren": "948965702",
+   "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
+  },
+  {
+   "maison": "France Angels",
+   "siren": "440670719",
    "motif": "slug déjà pris par une autre fiche, rapprochement non établi"
   }
  ],
