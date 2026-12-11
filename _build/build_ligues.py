@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Régénère la section #ligues de ecosysteme.html depuis _build/ligues-deals.json
+# Régénère la section #ligues de ecosysteme-ligues.html (page /ligues ; ecosysteme.html est redirigée) depuis _build/ligues-deals.json
 # SOURCE DE VÉRITÉ : base Notion "Opérations — Ligues de l'Exit"
 #   (data source collection://936c1991-f1b6-44f0-971d-15a84dd83581, sous la page Webapp Exit Club)
 # Flux de mise à jour : la session Claude exporte la base Notion (Statut = Comptée)
@@ -16,7 +16,8 @@ def nk(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 deals = json.load(open('_build/ligues-deals.json'))["deals"]
-page = open('ecosysteme.html').read()
+PAGE = 'ecosysteme-ligues.html'
+page = open(PAGE).read()
 
 slugs = {}
 for m in re.finditer(r'<li><a href="/f/([^"]+)">([^<]+)</a></li>', page):
@@ -86,5 +87,5 @@ end = page.index('<div class="mid">', start)
 page = page[:start] + fragment + "\n\n  " + page[end:]
 # La classe interne .league devient .league-t pour ne pas hériter du scroll-margin, même CSS
 page = page.replace(".league-t", ".league-t")
-open('ecosysteme.html','w').write(page)
+open(PAGE,'w').write(page)
 print(f"ligues OK — {nb} deals, {len(conseils)} conseils (leader: {conseils[0]['firme']}), {len(avocats)} avocats")

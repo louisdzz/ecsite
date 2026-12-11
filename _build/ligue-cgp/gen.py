@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Génère La Ligue des CGP et l'injecte dans ecosysteme.html entre les marqueurs
+"""Génère La Ligue des CGP et l'injecte dans ecosysteme-ligues.html (page /ligues ; ecosysteme.html est redirigée) entre les marqueurs
 <!-- LIGUE-CGP:START --> et <!-- LIGUE-CGP:END -->.
 Sources : _build/ligue-cgp/encours-gros.json + encours-intermediaires.json
 (recherche documentée, chaque ligne porte son URL de source et sa date)."""
@@ -119,11 +119,15 @@ def norm(s):
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 
-H = open('ecosysteme.html', encoding='utf-8').read()
+PAGE = 'ecosysteme-ligues.html'
+H = open(PAGE, encoding='utf-8').read()
 SLUG = {}
-for m in re.finditer(r'href="/f/([a-z0-9\-]+)"[^>]*>(.*?)</a>', H, re.S):
-    nm = re.sub(r'<[^>]+>', '', m.group(2)).strip()
-    SLUG.setdefault(norm(nm), m.group(1))
+for h in json.load(open('assets/ecosysteme/maison/data.json', encoding='utf-8'))['houses']:
+    SLUG.setdefault(norm(h['name']), h['slug'])
+# Rattachements vérifiés par SIREN (homonymes) : ils priment sur le nom.
+_L = json.load(open(SRC + '/encours-liens.json', encoding='utf-8'))
+LIENS = _L['liens']
+EXCLUS = _L.get('exclus', {})   # société fermée ou homonyme : aucun lien vers une fiche
 
 OVERRIDE = {"Fair": None, "Alias Finance": None, "Kara Patrimoine, Previka": None,
             "PCA Est": None, "JEC Finances": None, "Conseils Patrimoine Services": None,
@@ -134,6 +138,10 @@ OVERRIDE = {"Fair": None, "Alias Finance": None, "Kara Patrimoine, Previka": Non
 
 
 def slug_of(nom_src, disp):
+    if nom_src in EXCLUS:
+        return None
+    if nom_src in LIENS:
+        return LIENS[nom_src].get('fiche')
     plain = re.sub(r'&amp;', '&', disp)
     if plain in OVERRIDE:
         return OVERRIDE[plain]
@@ -267,7 +275,7 @@ BLOC = """<!-- LIGUE-CGP:START -->
 
 new = re.sub(r'<!-- LIGUE-CGP:START -->.*?<!-- LIGUE-CGP:END -->', lambda m: BLOC, H, flags=re.S)
 assert new != H, 'marqueurs introuvables'
-open('ecosysteme.html', 'w', encoding='utf-8').write(new)
+open(PAGE, 'w', encoding='utf-8').write(new)
 sans = [d for ns, d, mu, na, r in GROUPES + CABINETS if not slug_of(ns, d)]
 print('Ligue des CGP : %d groupes + %d cabinets, %d indépendants, %d écartés'
       % (len(GROUPES), len(CABINETS), nb_ind, len(ECARTES)))
