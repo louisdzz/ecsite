@@ -43,6 +43,7 @@
   }
   const context=houseContext();
   if (!context) return;
+  if (/Profil vérifié/.test(document.querySelector('.pv-status')?.textContent || '')) return; // fiche déjà revendiquée par la maison
   const main=document.querySelector('main');
   let actions=document.querySelector('.pv-main .pv-actions');
   if (!actions) {actions=document.createElement('p');actions.className='profile-complete-actions';(main.querySelector('.lead') || main.querySelector('h1')).after(actions);}
