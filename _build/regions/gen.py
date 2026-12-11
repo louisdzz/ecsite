@@ -99,6 +99,12 @@ def e(s):
 
 # ---------------------------------------------------------------- données
 GEO = json.load(open('_build/cgp-geo.json'))
+# Cabinets ajoutés par le pipeline automatique (ORIAS CIF + registre), localisés
+# par _build/regions/geo_auto.py. Un SIREN déjà présent n'est jamais doublé.
+_SG = {v.get('siren') for v in GEO.values() if v.get('siren')}
+for _k, _v in json.load(open('_build/cgp-geo-auto.json')).items():
+    if _k not in GEO and _v['siren'] not in _SG:
+        GEO[_k] = _v
 for v in GEO.values():                       # outre-mer : le code à 2 chiffres
     d, cp = v.get('dep'), v.get('cp') or ''  # ne distingue pas les territoires
     if d in ('97', '98') and len(cp) >= 3 and cp[:3].isdigit():
@@ -146,7 +152,8 @@ for nom, l in LIENS.items():
     ENCS.setdefault(slug, r)
     FICHE[slug] = l.get('fiche')
 
-ENCS = {k: r for k, r in ENCS.items() if r.get('encours_meur')}   # « publié » = un montant
+_EXCL = json.load(open('_build/ligue-cgp/encours-liens.json')).get('exclus', {})
+ENCS = {k: r for k, r in ENCS.items() if r.get('encours_meur') and r['nom'] not in _EXCL}   # « publié » = un montant
 
 VERIF = {os.path.basename(p)[:-5] for p in glob.glob('_build/verified/*.json')
          if not os.path.basename(p).startswith('demo')}
@@ -360,7 +367,7 @@ def carte(slug, v, r):
 
 
 TOTAL = len(GEO)
-ITOT = 4160                     # institutions de l’Annuaire de l’Exit, toutes catégories
+ITOT = len(json.load(open('assets/ecosysteme/maison/data.json'))['houses'])   # institutions de l’Annuaire, toutes catégories
 counts = {}      # cabinets de CONSEIL patrimonial, hors courtage declare
 LOCALL = 0       # tous les cabinets localises, courtage inclus
 for nom, prep, deps in REGIONS:
@@ -422,7 +429,7 @@ for nom, prep, deps in REGIONS:
              '<h2>Les cabinets qui publient leurs encours.</h2>')
     if withenc:
         b.append('<p class="intro">Encours relevés dans une source publique, datée et liée. '
-                 'Les autres cabinets de la région n\'en publient aucun.</p>')
+                 'Pour les autres cabinets de la région, nous n\'avons pas encore relevé d\'encours publié.</p>')
         b.append('<div class="cards">%s</div>'
                  % ''.join(carte(s, v, r) for s, v, r in withenc))
     else:
