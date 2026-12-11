@@ -56,4 +56,10 @@ open(pa, "w", encoding="utf-8").write(h)
 import subprocess
 r = subprocess.run([sys.executable, os.path.join(ROOT, "_build", "sitemap.py")], check=True, capture_output=True, text=True)
 n_map = r.stdout.strip()
+
+# 4. Pages régionales : chaque nouveau cabinet CGP y entre au même passage (consigne du 11/12/2026,
+#    elles étaient restées figées à 2 301 cabinets depuis juillet).
+r = subprocess.run([sys.executable, os.path.join(ROOT, "_build", "regions", "geo_auto.py")], check=True, capture_output=True, text=True)
+subprocess.run([sys.executable, os.path.join(ROOT, "_build", "regions", "gen.py")], check=True, capture_output=True, text=True, cwd=ROOT)
+n_map += " · régions : " + r.stdout.strip()
 print("renommées %d ·" % ren, "répertoire +%d · liste statique +%d · %s" % (len(add), n_static, n_map))
