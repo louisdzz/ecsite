@@ -19,6 +19,7 @@
     'peakside-dws-20261006': {sector:'Gestion immobilière', image:'/assets/annuaire/cessions-images/peakside.png', imageKind:'logo', title:"DWS signe pour Peakside et ses 1,7 Md€ d’actifs", detail:"Encours gérés · Prix de vente non communiqué", initials:'P'},
     'sofie-ge-healthcare-20261006': {sector:'Radiopharmacie', image:'/assets/annuaire/cessions-images/sofie.webp', imageKind:'photo', title:"945 M$ : GE HealthCare mise sur SOFIE", detail:"Accord de rachat · Réalisation attendue en 2027", initials:'S'}
   };
+  let LOGOS = {};
   function compactCard(card, story) {
     const link = card.querySelector('h2 a');
     if (!link || card.querySelector('.exit-avatar')) return;
@@ -32,6 +33,7 @@
     const logo = card.querySelector('.news-house img');
     if (record?.image) { const img = document.createElement('img'); img.src = record.image; img.alt = ''; img.width = 76; img.height = 76; img.loading = 'lazy'; mark.classList.add('exit-thumb', record.imageKind); mark.append(img); }
     else if (logo) { const img = logo.cloneNode(true); img.alt = ''; mark.append(img); }
+    else if (LOGOS[card.dataset.house]) { const L = LOGOS[card.dataset.house]; const img = document.createElement('img'); img.src = L.src; if (L.dark) mark.style.background = '#253c31'; img.alt = ''; img.width = 76; img.height = 76; img.loading = 'lazy'; mark.classList.add('exit-thumb', 'logo'); mark.append(img); }
     else { mark.textContent = record?.initials || houseName.split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase(); }
     card.prepend(mark);
     if (record) {
@@ -99,6 +101,8 @@
     const top = element('div', 'person-top');
     const mark = element('span', 'person-monogram', '•');
     mark.setAttribute('aria-hidden', 'true');
+    const houseLogo = LOGOS[source.dataset.house];
+    if (houseLogo) { mark.textContent = ''; const img = element('img'); img.src = houseLogo.src; img.alt = ''; img.width = 56; img.height = 56; img.loading = 'lazy'; img.style.cssText = 'width:100%;height:100%;object-fit:contain;border-radius:50%;background:' + (houseLogo.dark ? '#253c31' : '#fff') + ';padding:8px;box-sizing:border-box'; mark.append(img); }
     const meta = element('span', 'person-type', source.dataset.kind);
     const time = source.querySelector('time[datetime]');
     if (time) { meta.append(document.createElement('br'), time.cloneNode(true)); }
@@ -157,9 +161,10 @@
   grid.replaceChildren(...prepareCards([...grid.querySelectorAll('[data-news]')]));
   render();
   // Only use the published, same-origin feed. A failed or empty response keeps the existing edition.
+  const logosReady = fetch('/assets/annuaire/actus-logos.json',{credentials:'omit'}).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(m => { LOGOS = m || {}; });
   fetch('/actualites.html',{credentials:'omit', cache:'no-cache'}).then(response => {
     if (!response.ok) throw new Error('Feed unavailable');
-    return response.text();
+    return Promise.all([response.text(), logosReady]).then(([text]) => text);
   }).then(html => {
     const doc = new DOMParser().parseFromString(html,'text/html');
     const seen = new Set();
