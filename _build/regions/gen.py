@@ -123,6 +123,31 @@ for k, r in ENC.items():
     if s and s not in ENCS:
         ENCS[s] = r
 
+# Rattachements vérifiés par SIREN : ils priment sur le rapprochement par nom,
+# qui confond les homonymes (deux « Vauban Patrimoine », deux « Fipagest »).
+LIENS = json.load(open('_build/ligue-cgp/encours-liens.json'))['liens']
+FICHE = {}
+_REC = {}
+for p in ['_build/ligue-cgp/encours-gros.json',
+          '_build/ligue-cgp/encours-intermediaires.json']:
+    for r in json.load(open(p)):
+        _REC.setdefault(r['nom'], r)
+for nom, l in LIENS.items():
+    r = _REC.get(nom)
+    if not r or not r.get('encours_meur'):
+        continue
+    slug = l['slug']
+    if l.get('registre') and (slug not in GEO or GEO[slug].get('siren') != l['siren']):
+        GEO[slug] = dict(l['registre'])
+    if GEO.get(slug, {}).get('siren') != l['siren']:
+        continue
+    for s2 in [s2 for s2, r2 in ENCS.items() if r2['nom'] == r['nom']]:
+        del ENCS[s2]
+    ENCS.setdefault(slug, r)
+    FICHE[slug] = l.get('fiche')
+
+ENCS = {k: r for k, r in ENCS.items() if r.get('encours_meur')}   # « publié » = un montant
+
 VERIF = {os.path.basename(p)[:-5] for p in glob.glob('_build/verified/*.json')
          if not os.path.basename(p).startswith('demo')}
 
@@ -325,9 +350,12 @@ def carte(slug, v, r):
     # celui du cabinet local. On le dit, sinon le chiffre trompe.
     if 'groupement' in (r.get('note') or '').lower() or r.get('nature') == 'groupe':
         nat += ' · périmètre groupe'
-    return ('<div class="cd"><div class="hd"><div><a class="nm" href="/f/%s">%s</a>%s</div>%s</div>'
+    fi = FICHE.get(slug, slug)
+    nm = ('<a class="nm" href="/f/%s">%s</a>' % (e(fi), e(v['nom']))
+          if fi and os.path.exists('f/%s.html' % fi) else '<span class="nm">%s</span>' % e(v['nom']))
+    return ('<div class="cd"><div class="hd"><div>%s%s</div>%s</div>'
             '<div class="mt">%s%s%s</div></div>'
-            % (e(slug), e(v['nom']), vb, enc,
+            % (nm, vb, enc,
                e(ville(v.get('commune')) or '—'), nat, src))
 
 
