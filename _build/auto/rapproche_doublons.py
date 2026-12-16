@@ -2,7 +2,7 @@
 """Rapprochement par SIREN des doublons possibles écartés par lot_orias.py.
 Pour chaque société écartée (dénomination ou enseigne déjà au répertoire), on cherche la fiche existante de même nom,
 on lit le site connu de cette fiche (_build/domains/) et on ne conclut que si ce site publie le SIREN de la société
-(mentions légales). Dans ce cas seulement, et si la fiche existante est non revendiquée et de rubrique cgp ou mfo,
+(mentions légales). Dans ce cas seulement, et si la fiche existante est au statut « Profil référencé » et de rubrique cgp ou mfo,
 un enregistrement sourcé est produit avec slug_existant : build_fiches_auto.py archive l'ancienne version et la remplace.
 Aucune conclusion sur le nom seul. Reprise possible : le fichier de sortie est relu.
 Usage : python3 _build/auto/rapproche_doublons.py <sortie_dir> [libellé de lot contenu dans le champ lot]
@@ -10,6 +10,8 @@ Usage : python3 _build/auto/rapproche_doublons.py <sortie_dir> [libellé de lot 
 import json, os, sys, re, glob, time, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from collecte import get, orias, norm, NJ, TODAY, site_scan, api
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import patch_profil_verifie as pv
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 out = sys.argv[1]
 filtre = sys.argv[2] if len(sys.argv) > 2 else ""
@@ -54,7 +56,7 @@ for x in rej:
         c = cat[sl]
         if 'data-fiche-auto="maison"' in old:
             j["issue"] = "la fiche de même nom est déjà une fiche automatique d'un autre SIREN : homonyme, non résolu"
-        elif "non revendiqué" not in old:
+        elif not pv.fiche_libre(old):
             j["issue"] = "fiche existante revendiquée, vérifiée ou protégée : intacte"
         elif len(c) != 1 or c[0] not in ("cgp", "mfo"):
             j["issue"] = "fiche existante d'une autre rubrique (%s) : intacte" % ", ".join(c)

@@ -100,6 +100,20 @@ def compact_facts(facts):
         f'<div class="pv-reason"><span class="pv-reason-value">{esc(f["value"])}</span><p>{esc(f["label"])}</p></div>' for f in small) + '</section>'
     return mobile, desktop
 
+def statut_public(status):
+    """Map a source status line onto the three public labels."""
+    status = (status or '').strip()
+    if re.match(r'Profil vérifié\b', status):
+        return 'Profil vérifié'
+    if re.search(r'profil revendiqué', status, re.I):
+        return 'Informations confirmées par la maison'
+    if re.search(r'non revendiqu', status, re.I) or re.search(r'fiche référencée', status, re.I):
+        return 'Profil référencé'
+    if (not status or len(status) > 100 or re.search(r'étalon|aperçu|nouveau format', status, re.I)
+            or not re.search(r'profil|fiche|annuaire|confirm', status, re.I)):
+        return 'Profil référencé'
+    return status
+
 def render_summary(profile, soup):
     code, cat = category_for(profile)
     name = profile['name']
@@ -124,9 +138,7 @@ def render_summary(profile, soup):
         below = sentence(below, 350) or cat['context']
     facts = profile.get('facts',[])[:3]
     mobile, desktop = compact_facts(facts)
-    status = profile.get('status') or 'Profil référencé'
-    if len(status) > 100 or re.search(r'étalon|aperçu|nouveau format',status,re.I) or not re.search(r'profil|fiche|annuaire',status,re.I):
-        status = 'Profil référencé'
+    status = statut_public(profile.get('status'))
     url = confirmed_url(profile, soup)
     if url:
         primary = f'<a class="pv-primary" href="{esc(url)}"' + (' target="_blank" rel="noopener noreferrer"' if url.startswith('https://') else '') + f'>{"Contacter la maison" if url.startswith("mailto:") else "Découvrir la maison"} {EXTERNAL}</a>'

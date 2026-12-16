@@ -38,7 +38,8 @@ _GENERIC_LEADS = {
 _BOILERPLATE = re.compile(
     r"interview|à (?:venir|compléter|confirmer|documenter|recueillir|préciser)|"
     r"(?:informations?|éléments) (?:indicati|publi|contrôl|vérifi)|"
-    r"communiqué(?:e)? par la maison|millésime|profil (?:référencé|non revendiqué)|"
+    r"communiqué(?:e)? par la maison|millésime|informations confirmées par la maison|"
+    r"profil (?:référencé|vérifié|non revendiqué)|"
     r"fiche (?:non revendiquée|non validée)|le référencement|"
     r"vous représentez|complétez la fiche|rejoindre|abonnez|"
     r"ce que les fondateurs|questions? (?:proposées?|à documenter)|"

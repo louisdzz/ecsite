@@ -16,6 +16,31 @@ NOTE = 'Profil vérifié : sans effet sur le classement. <a href="/methodologie"
 LIENS = ' <span class="ec-liens"><a href="/methodologie">Méthodologie</a> · <a href="/tarifs">Tarifs</a></span>'
 NAV = '<a href="/methodologie">Méthodologie</a><a href="/tarifs">Tarifs</a>'
 TARIF = 'Profil vérifié · 2 400 € HT par an'
+STATUT_REFERENCE = 'Profil référencé'
+STATUT_CONFIRME = 'Informations confirmées par la maison'
+
+
+def fiche_libre(h):
+    """True when a published fiche is still the default « Profil référencé ».
+
+    A later public-source build may replace it. Confirmed fiches, verified
+    fiches, étalon pages and fiches without that default status stay in place.
+    The legacy markers « non revendiqué » and « non revendiquée » still count
+    as the default status.
+    """
+    if "Profil étalon" in h or "Fiche étalon" in h:
+        return False
+    if STATUT_CONFIRME in h:
+        return False
+    if re.search(r'<p class="pv-status">[^<]*Profil vérifié', h):
+        return False
+    if "non revendiqué" in h or "non revendiquée" in h:
+        return True
+    if not re.search(r'<p class="(?:pv-status|over|eyebrow)">Profil référencé</p>', h):
+        return False
+    # Fiches already shortened to « Profil référencé » before this scheme, and
+    # without a claim invitation, were not replaceable. Keep that protection.
+    return "Revendiquer ce profil" in h or "Revendiquer cette fiche" in h
 
 
 def texte(s):
@@ -94,8 +119,10 @@ def patch(path):
         # 1. Bouton en tête de fiche (gabarit automatique et gabarit visuel).
         if "data-ec-claim" not in h and not verifie and 'class="pv-identity"' in h:
             st = re.search(r'<p class="pv-status">([^<]*)</p></header>', h)
-            if st and "non revendiqu" in st.group(1):
+            if st and (re.search(r"non revendiqu", st.group(1), re.I) or st.group(1).strip() == STATUT_REFERENCE):
                 h = h.replace(st.group(0), '<div class="ec-claim-box"><p class="pv-status">%s</p>%s</div></header>' % (st.group(1), bouton), 1)
+            elif st and st.group(1).strip() == STATUT_CONFIRME:
+                pass
             elif not st and re.search(r'<header class="pv-identity">.*?</header>', h, re.S) and "pv-status" not in h:
                 h = re.sub(r'(<header class="pv-identity">.*?)</header>', lambda m: m.group(1) + '<div class="ec-claim-box">%s</div></header>' % bouton, h, count=1, flags=re.S)
         # 2. Fiche automatique, maison.

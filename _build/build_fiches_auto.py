@@ -11,10 +11,12 @@ et sa date de consultation. Un champ sans source reste « Non renseigné ».
 
 Sorties :
   f/<slug>.html                    maison sans fiche, ou remplacement d'une fiche existante
-                                   non revendiquée (décision de Louis du 11 novembre 2026).
+                                   au statut « Profil référencé » (décision de Louis du
+                                   16 décembre 2026 : trois statuts, « Profil référencé »,
+                                   « Informations confirmées par la maison », « Profil vérifié »).
                                    L'ancienne version est archivée sous
                                    _build/auto/historique/f/ avant remplacement. Une fiche
-                                   revendiquée, vérifiée ou liée à une offre au CRM
+                                   confirmée, vérifiée ou liée à une offre au CRM
                                    (PROTEGES) n'est jamais remplacée.
   p/<slug>.html                    président, gérant, directeur général ou directeur général
                                    délégué au registre ; aucun autre mandataire
@@ -418,7 +420,7 @@ def fiche_maison(r, slug, apercu, personnes, base_style):
     liste = "".join('<li><b><a href="/p/%s">%s</a></b><span>%s</span></li>' % (x["slug"], e(x["nom"]), e(x["fonction"])) for x in personnes if x["siren"] == r["siren"] and x.get("slug"))
     body = """<div class="crumb"><a href="/annuaire">L’Annuaire de l’Exit</a> · <a href="/annuaire#{cat}">{label}</a></div>
 <main class="pv-main pv-house-summary fa-main" data-category="{cat}" data-fiche-auto="maison" id="fiche-visuelle">{av}
-<header class="pv-identity"><div class="pv-brand">{logo}<div><h1>{nom}</h1><a class="pv-category" href="/annuaire?metier={cat}">{label}</a></div></div></header>
+<header class="pv-identity"><div class="pv-brand">{logo}<div><h1>{nom}</h1><a class="pv-category" href="/annuaire?metier={cat}">{label}</a></div></div><div class="ec-claim-box"><p class="pv-status">Profil référencé</p><a class="ec-claim" data-ec-claim="" href="{claim}">Revendiquer ce profil</a></div></header>
 <p class="fa-bandeau">Fiche générée à partir de sources publiques · non relue par la maison · consultée le {date}</p>
 <div class="pv-information"><div>
 <section aria-labelledby="fa-identite" id="identite"><h2 class="pv-section-title" id="fa-identite">Identité.</h2><dl class="pv-condition-list">{ident}</dl></section>
@@ -450,7 +452,7 @@ def fiche_personne(p, r, slug_maison, base_style):
     c = CATS[r["categorie"]]
     body = """<div class="crumb"><a href="/annuaire">L’Annuaire de l’Exit</a> · <a href="/annuaire#{cat}">{label}</a> · <a href="/f/{sm}">{maison}</a></div>
 <main class="pv-main fa-main" data-fiche-auto="personne" id="fiche-visuelle">
-<header class="pv-identity"><div class="pv-brand"><div aria-hidden="true" class="pv-brand-logo pv-brand-initials">{ini}</div><div><h1>{nom}</h1><a class="pv-category" href="/f/{sm}">{maison}</a></div></div></header>
+<header class="pv-identity"><div class="pv-brand"><div aria-hidden="true" class="pv-brand-logo pv-brand-initials">{ini}</div><div><h1>{nom}</h1><a class="pv-category" href="/f/{sm}">{maison}</a></div></div><div class="ec-claim-box"><p class="pv-status">Profil référencé</p><a class="ec-claim" data-ec-claim="" href="{claim}">Revendiquer ce profil</a></div></header>
 <p class="fa-bandeau">Fiche générée à partir de sources publiques · non relue par la personne · consultée le {date}</p>
 <div class="pv-information"><div>
 <section aria-labelledby="fa-role"><h2 class="pv-section-title" id="fa-role">Fonction et maison.</h2><dl class="pv-condition-list">{f}{m}{a}{i}</dl></section>
@@ -517,7 +519,7 @@ def main():
         if os.path.exists(dest):
             old = open(dest, encoding="utf-8").read()
             if not est_auto(old):
-                if slug in PROTEGES or "non revendiqué" not in old:
+                if slug in PROTEGES or not pv.fiche_libre(old):
                     manifeste["refus"].append({"maison": r["nom_usuel"], "motif": "fiche existante revendiquée, vérifiée ou liée à une offre au CRM : non remplacée"})
                     continue
                 if not r.get("slug_existant"):
