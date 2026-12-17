@@ -20,14 +20,14 @@
 <link rel="stylesheet" href="/assets/annuaire/aviation.css?v=20261106">
 <script defer src="/assets/annuaire/aviation.js?v=20261106"></script>
 <script defer src="/assets/annuaire/completer-profil.js?v=20261106-clients"></script>
-<script defer="" src="/assets/ecosysteme/maison/app.js?v=20261210-rubriques2"></script>
+<script defer="" src="/assets/ecosysteme/maison/app.js?v=20261217-remploi"></script>
 <link href="/assets/annuaire-navigation.css?v=20260915" rel="stylesheet"/>
 <link href="/assets/tresorerie-bandeau.css?v=20260925" rel="stylesheet"/>
 <meta content="origin" name="referrer"/>
 <script defer="" src="/assets/annuaire-mesure.js?v=20261013"></script>
 <link href="/assets/annuaire/editorial.css?v=20260927" rel="stylesheet"/>
 <link href="/assets/ecosysteme/maison/ma-filters.css?v=20260927" rel="stylesheet"/>
-<link href="/assets/annuaire/media.css?v=20260927-compact" rel="stylesheet"/><link href="/assets/annuaire/regards.css" rel="stylesheet"/><script defer="" src="/assets/annuaire/media.js?v=20261116-sanspm"></script><link href="/assets/annuaire/fil.css" rel="stylesheet"/><script defer="" src="/assets/annuaire/fil.js?v=20261211-logos"></script><link href="/assets/annuaire/une.css?v=20261116-regular" rel="stylesheet"/><link rel="stylesheet" href="/assets/mercury/directory.css?v=1"><link rel="stylesheet" href="/assets/mercury/directory-full.css?v=1"><link rel="stylesheet" href="/assets/site/site.css?v=20261013-2"><script defer src="/assets/site/site.js?v=20261209-notes"></script><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="/assets/annuaire/media.css?v=20260927-compact" rel="stylesheet"/><link href="/assets/annuaire/regards.css" rel="stylesheet"/><script defer="" src="/assets/annuaire/media.js?v=20261217-remploi"></script><link href="/assets/annuaire/fil.css" rel="stylesheet"/><script defer="" src="/assets/annuaire/fil.js?v=20261211-logos"></script><link href="/assets/annuaire/une.css?v=20261116-regular" rel="stylesheet"/><link rel="stylesheet" href="/assets/mercury/directory.css?v=1"><link rel="stylesheet" href="/assets/mercury/directory-full.css?v=1"><link rel="stylesheet" href="/assets/site/site.css?v=20261013-2"><script defer src="/assets/site/site.js?v=20261209-notes"></script><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" href="/favicon.ico"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="twitter:card" content="summary_large_image"><link rel="preload" as="image" href="/assets/mercury/hero-coast-640.webp" media="(max-width:760px)"><link rel="preload" as="image" href="/assets/mercury/hero-coast.webp" media="(min-width:761px)"><link rel="preload" href="/assets/mercury/font-6.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/annuaire/comparatif.css?v=20261020">
 
 <script defer src="/assets/annuaire/classements.js?v=20261214-arrete"></script>
@@ -47,12 +47,13 @@
   .patrimoine-preview-grid { grid-template-columns: 1fr; }
 }
 </style>
+<link rel="stylesheet" href="/assets/annuaire/remploi.css?v=20261217">
 </head>
 <body class="annuaire-editorial media-edition" data-media-view="journal"><a class="ec-skip" href="#ec-main">Aller au contenu</a>
 <a class="skip" href="#recherche">Aller à la recherche</a>
 <header class="header shell">
 <a aria-label="Exit Club, accueil" class="wordmark" href="/">exit<span>.</span><i>club</i></a>
-<nav aria-label="Navigation principale" class="main-nav"><a data-view="journal" href="#journal">Actualités</a><a data-view="annuaire" href="#annuaire">Annuaire</a><a href="/annuaire#classements">Classements</a><a href="/">Le Club</a></nav>
+<nav aria-label="Navigation principale" class="main-nav"><a data-view="journal" href="#journal">Actualités</a><a data-view="annuaire" href="#annuaire">Annuaire</a><a id="remploi-nav" href="/annuaire?metier=remploi-150-0-b-ter#annuaire">150-0 B ter</a><a href="/annuaire#classements">Classements</a><a href="/">Le Club</a></nav>
 </header>
 <main id="ec-main">
 <section class="mercury-masthead" aria-labelledby="mercury-directory-title">
@@ -65,7 +66,7 @@
 <label class="visually-hidden" for="recherche">Nom, métier ou service</label>
 <input aria-controls="results" autocomplete="off" id="recherche" name="q" placeholder="Rechercher une société, un conseiller ou un service" spellcheck="false" type="search"/>
 <button aria-label="Rechercher" class="search-submit" type="submit"><span>Rechercher</span><span aria-hidden="true"></span></button>
-</form><div aria-label="Suggestions de recherche" class="search-suggestions"><a href="?metier=conseil-ma#annuaire">Conseil M&amp;A</a><a href="?metier=banques-privees#annuaire">Banques privées</a><a href="?metier=cgp#comparatif-patrimoine">CGP</a><a href="?metier=mfo#annuaire">MFO</a><a href="?metier=treso#annuaire">Trésorerie</a><a href="?metier=secondaire#annuaire">Secondaire &amp; pré-IPO</a><a href="?metier=jets#annuaire">Jets privés</a></div></section></div>
+</form><div aria-label="Suggestions de recherche" class="search-suggestions"><a href="?metier=conseil-ma#annuaire">Conseil M&amp;A</a><a href="?metier=banques-privees#annuaire">Banques privées</a><a href="?metier=cgp#comparatif-patrimoine">CGP</a><a href="?metier=mfo#annuaire">MFO</a><a href="?metier=remploi-150-0-b-ter#annuaire">150-0 B ter</a><a href="?metier=treso#annuaire">Trésorerie</a><a href="?metier=secondaire#annuaire">Secondaire &amp; pré-IPO</a><a href="?metier=jets#annuaire">Jets privés</a></div></section></div>
   </div>
 </section>
 <section class="shell patrimoine-preview" aria-labelledby="patrimoine-preview-title" id="comparatif-patrimoine">
@@ -162,6 +163,45 @@
 </section>
 <div class="results-meta"><p id="results-context">Par ordre alphabétique</p><a class="league-mobile" href="/ecosysteme-ligues#ligues">Les Ligues </a><button class="reset-all" hidden="" id="reset-results" type="button">Effacer les filtres <span aria-hidden="true">×</span></button></div>
 <div class="ma-filters" hidden="" id="ma-filters"></div>
+<section id="remploi-filters" aria-label="Comparer les offres de remploi" hidden>
+  <div class="remploi-controls">
+    <label>Cession par la holding
+      <select id="remploi-regime">
+        <option value="">Tous les régimes</option>
+        <option value="ancien">Avant le 21 février 2026</option>
+        <option value="nouveau">Depuis le 21 février 2026</option>
+        <option value="inconnu">Régime non précisé</option>
+      </select>
+    </label>
+    <label>Type d’investissement
+      <select id="remploi-format">
+        <option value="">Tous les types</option>
+        <option value="direct">En direct</option>
+        <option value="fonds">Fonds</option>
+        <option value="club">Club deals et plateformes</option>
+        <option value="autre">Autres véhicules</option>
+      </select>
+    </label>
+    <label>Montant à réinvestir (€)
+      <input id="remploi-budget" inputmode="numeric" type="text" autocomplete="off" placeholder="Montant libre" maxlength="20" aria-describedby="remploi-help remploi-error">
+      <span id="remploi-error" role="alert" hidden>Indiquez le montant en euros, par exemple 50 000.</span>
+    </label>
+  </div>
+  <p id="remploi-help">Le montant filtre les minimums connus, y compris les seuils sous conditions. Une date de cession sélectionnée écarte les régimes non précisés.</p>
+  <div class="remploi-options">
+    <label><input id="remploi-dated" type="checkbox"> Clôture datée uniquement</label>
+    <label><input id="remploi-archives" type="checkbox"> Inclure les offres closes ou échues</label>
+    <button id="remploi-reset" type="button">Réinitialiser</button>
+  </div>
+  <details>
+    <summary>Une échéance proche ? Les vérifications à faire</summary>
+    <p>Faites confirmer par votre fiscaliste les dates d’apport et de cession, le solde à réinvestir et la date limite. Si la holding a cédé les titres apportés dans les trois ans, la date de cette cession détermine le régime applicable.</p>
+    <p>Pour les cessions du 1er janvier 2020 au 20 février 2026, le seuil est de 60 % du produit en deux ans. La durée fiscale minimale est de douze mois en direct et de cinq ans via un fonds. Depuis le 21 février 2026, le seuil est de 70 % en trois ans et la durée minimale de cinq ans dans les deux cas.</p>
+    <p>Pour souscrire directement au capital, la holding doit verser les fonds dans le délai. Pour certains fonds, un engagement de souscription signé dans le délai peut suffire sous conditions de versements et de quotas. Demandez par écrit la date de réception du dossier complet, l’acte qui sera réalisé et son justificatif.</p>
+    <p><a href="https://bofip.impots.gouv.fr/bofip/12039-PGP.html/identifiant=BOI-RPPM-PVBMI-30-10-60-20-20250818">BOFiP avant la réforme</a> · <a href="https://bofip.impots.gouv.fr/bofip/12039-PGP.html/identifiant=BOI-RPPM-PVBMI-30-10-60-20-20260827">BOFiP depuis la réforme</a> · <a href="/annuaire?metier=avocats#annuaire">Trouver un fiscaliste</a></p>
+  </details>
+  <p>Les régimes et dates indiqués restent à confirmer pour votre opération. Une clôture annoncée ne garantit pas la prise en charge du dossier. Risque de perte en capital et d’illiquidité. La durée fiscale ne garantit aucune date de sortie.</p>
+</section>
 <aside class="ma-filters" id="hotels-editorial" hidden aria-labelledby="hotels-editorial-title"><h3 id="hotels-editorial-title">Les échappées du Club</h3><p class="ma-help">Partir en famille, s’offrir deux jours à deux ou se retrouver autour d’une table : huit adresses et les détails pratiques qui changent le choix.</p><a class="text-link" href="/echappees-du-club">Explorer les huit adresses<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="vertical-align:middle;margin-left:4px"><path d="M5 19L19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></aside>
 <section id="treso-comparison" class="treso-compare" hidden aria-labelledby="treso-compare-title"></section>
 <div class="results-grid" id="results"></div>

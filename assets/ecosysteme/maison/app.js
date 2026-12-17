@@ -23,9 +23,9 @@ const labels = {
   hotels: 'Hôtels', montres: 'Montres', voyages: 'Voyages sur mesure', yachting: 'Yachting',
   philanthropie: 'Philanthropie', 'art-collection': 'Art & objets de collection', 'clubs-conciergeries': 'Clubs & conciergeries'
 };
-let houses = [], categories = [], active = '', maType = '', secondaryRole = '', remploiRegime = '', securiteType = '', limit = pageSize;
+let houses = [], categories = [], active = '', maType = '', secondaryRole = '', securiteType = '', limit = pageSize;
 const SECURITE = [['mots-de-passe', 'Mots de passe et clés'], ['donnees-chiffrees', 'Messagerie et données chiffrées'], ['effacer-ses-donnees', 'Effacer ses données'], ['cyber-famille', 'Cybersécurité de la famille'], ['cryptoactifs', 'Garde des cryptoactifs'], ['surete-physique', 'Sûreté physique'], ['discretion', 'Discrétion et identité']];
-const REGIMES = { ancien_seulement: 'Cessions avant le 21/02/2026', nouveau_compatible: 'Cessions depuis le 21/02/2026', les_deux: 'Cessions avant et après le 21/02/2026', non_precise: 'Régime non précisé par le gestionnaire' };
+const REGIMES = { ancien_seulement: 'Cessions avant le 21/02/2026', nouveau_compatible: 'Cessions depuis le 21/02/2026', les_deux: 'Cessions avant et depuis le 21/02/2026', non_precise: 'Régime non précisé par le gestionnaire' };
 const regimeMatch = (r, key) => !key || (key === 'ancien' ? ['ancien_seulement', 'les_deux'].includes(r.regime) : key === 'nouveau' ? ['nouveau_compatible', 'les_deux'].includes(r.regime) : r.regime === 'non_precise');
 // Public identity export, controlled 1 November 2026. No CRM/private data.
 const publicProfiles = [{"id":"degryck","name":"Michel Degryck","house":"Investec Advisory France","houseSlug":null,"role":"Président d’Investec Advisory France","specialty":"Services & industrie","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/degryck.jpg"},{"id":"vonbulow","name":"Nicolas von Bülow","house":"Clipperton","houseSlug":"clipperton","role":"Managing Partner","specialty":"Tech & logiciels","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/vonbulow.jpg"},{"id":"salabi","name":"David Salabi","house":"Cambon Partners","houseSlug":"cambon-partners","role":"Associé fondateur","specialty":"Entreprises de croissance","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/salabi.jpg"},{"id":"benin","name":"David Benin","house":"Houlihan Lokey","houseSlug":"houlihan-lokey","role":"Managing Director","specialty":"Industrie & aéronautique","category":"conseil-ma","photo":null},{"id":"scheer","name":"Fabrice Scheer","house":"Alantra","houseSlug":"alantra","role":"Managing Partner","specialty":"Services & industrie","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/scheer.jpg"},{"id":"noat","name":"Franck Noat","house":"Alantra","houseSlug":"alantra","role":"Managing Partner","specialty":"Santé","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/noat.jpg"},{"id":"bertier","name":"Thomas Bertier","house":"Cambon Partners","houseSlug":"cambon-partners","role":"Managing Director","specialty":"Venture & growth","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/bertier.jpg"},{"id":"larreur","name":"Charles-Henri Larreur","house":"Virellian Partners","houseSlug":null,"role":"Managing Partner","specialty":"Infrastructure","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/larreur.jpg"},{"id":"alter","name":"Arik Alter","house":"Rothschild & Co · Transaction R&Co","houseSlug":"rothschild-co","role":"Conseil M&A · Transaction R&Co","specialty":"PME & ETI","category":"conseil-ma","photo":null},{"id":"deltoso","name":"Christophe Del Toso","house":"In Extenso Finance","houseSlug":"in-extenso-finance","role":"Directeur général","specialty":"PME & ETI","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/deltoso.jpg"},{"id":"montille","name":"Thomas de Montille","house":"Clipperton","houseSlug":"clipperton","role":"Managing Partner","specialty":"Travel tech & services B2B","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/montille.jpg"},{"id":"dardel","name":"Olivier Dardel","house":"Natixis Partners","houseSlug":"natixis-partners","role":"Conseil M&A","specialty":"Acquisitions & private equity","category":"conseil-ma","photo":null},{"id":"tenhave","name":"Guillaume ten Have","house":"Investec Advisory France","houseSlug":null,"role":"Associé","specialty":"Industrie & services","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/tenhave.jpg"},{"id":"alle","name":"Augustin Alle","house":"Investec Advisory France","houseSlug":null,"role":"Directeur","specialty":"Services & transmissions","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/alle.jpg"},{"id":"dattee","name":"Jean-Arthur Dattée","house":"Investec Advisory France","houseSlug":null,"role":"Associé","specialty":"TMT & services professionnels","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/dattee.jpg"},{"id":"feydeau","name":"Ghislain de Feydeau","house":"Oaklins France","houseSlug":"oaklins-arjil","role":"Director","specialty":"Industrie & packaging","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/feydeau.jpg"},{"id":"senlis","name":"Nicolas Senlis","house":"Alantra","houseSlug":"alantra","role":"Managing Partner","specialty":"Santé & services","category":"conseil-ma","photo":null},{"id":"bursztyn","name":"Jonathan Bursztyn","house":"Financière de Courcelles","houseSlug":"financiere-de-courcelles","role":"Managing Partner","specialty":"Industrie & services","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/bursztyn.jpg"},{"id":"felixfaure","name":"Eric Félix-Faure","house":"Oaklins France","houseSlug":"oaklins-arjil","role":"Managing Partner et fondateur","specialty":"TMT, services aux entreprises & private equity","category":"conseil-ma","photo":"/assets/annuaire/portraits/eric-felix-faure.jpg"},{"id":"vielle","name":"Martin Vielle","house":"Clipperton","houseSlug":"clipperton","role":"Partner","specialty":"Logiciels & deep tech","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/vielle.jpg"},{"id":"revel","name":"Thibaut Revel","house":"Clipperton","houseSlug":"clipperton","role":"Managing Partner","specialty":"Logiciels & services B2B","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/revel.jpg"},{"id":"schafer","name":"Marc Schäfer","house":"Clipperton","houseSlug":"clipperton","role":"Executive Director","specialty":"Logiciels B2B","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/schafer.jpg"},{"id":"rodriguez","name":"Stéphane Rodriguez","house":"Lamartine Conseil","houseSlug":"lamartine-conseil","role":"Avocat associé","specialty":"LBO & transmission","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/rodriguez.jpg"},{"id":"ricome","name":"Thibault Ricome","house":"Lexicube","houseSlug":null,"role":"Avocat associé","specialty":"LBO & capital-investissement","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/ricome.avif"},{"id":"laubert","name":"Déborah Laubert","house":"Lexicube","houseSlug":null,"role":"Avocate","specialty":"Corporate & croissance externe","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/laubert.avif"},{"id":"segonds","name":"Tristan Segonds","house":"Mermoz Avocats","houseSlug":null,"role":"Avocat associé","specialty":"Private equity & M&A","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/segonds.jpg"},{"id":"roux","name":"Gilles Roux","house":"Mermoz Avocats","houseSlug":null,"role":"Avocat associé","specialty":"Private equity & M&A","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/roux.jpg"},{"id":"crepy","name":"Sébastien Crepy","house":"Gide","houseSlug":"gide-loyrette-nouel","role":"Avocat associé","specialty":"LBO & private equity","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/crepy.jpg"},{"id":"nacinovic","name":"Vincent Nacinovic","house":"Gide","houseSlug":"gide-loyrette-nouel","role":"Avocat associé","specialty":"LBO & private equity","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/nacinovic.jpg"},{"id":"thebault","name":"Olivier Thébault","house":"A&O Shearman","houseSlug":"a-o-shearman","role":"Avocat associé","specialty":"Corporate & marchés de capitaux","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/thebault.jpg"},{"id":"romain","name":"Kate Romain","house":"Bredin Prat","houseSlug":"bredin-prat","role":"Avocate associée","specialty":"Fusions-acquisitions","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/romain.jpg"},{"id":"angel","name":"Karine Angel","house":"Bredin Prat","houseSlug":"bredin-prat","role":"Avocate associée","specialty":"Fusions-acquisitions","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/angel.jpg"},{"id":"soumagne","name":"Adrien Soumagne","house":"Bredin Prat","houseSlug":"bredin-prat","role":"Avocat associé","specialty":"Fiscalité transactionnelle","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/soumagne.jpg"},{"id":"mandelbaum","name":"Jean-Florent Mandelbaum","house":"Bredin Prat","houseSlug":"bredin-prat","role":"Avocat associé","specialty":"Fiscalité transactionnelle","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/mandelbaum.jpg"},{"id":"robert","name":"Anne Robert","house":"Bredin Prat","houseSlug":"bredin-prat","role":"Avocate associée","specialty":"Fiscalité transactionnelle","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/robert.jpg"},{"id":"bosc","name":"Frédéric Bosc","house":"Moncey Avocats","houseSlug":null,"role":"Avocat associé","specialty":"Fiscalité des LBO et de la cession","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/bosc.jpg"},{"id":"bruneel","name":"Marie-Laure Bruneel","house":"Goodwin","houseSlug":"goodwin-procter-france","role":"Avocate associée","specialty":"Fiscalité transactionnelle","category":"avocats","photo":null},{"id":"fourniere","name":"Paul Fournière","house":"Goodwin","houseSlug":"goodwin-procter-france","role":"Avocat collaborateur","specialty":"Fiscalité transactionnelle","category":"avocats","photo":null},{"id":"filleux","name":"Charles Filleux-Pommerol","house":"Paul Hastings","houseSlug":"paul-hastings","role":"Avocat associé","specialty":"Fiscalité transactionnelle","category":"avocats","photo":null},{"id":"loup","name":"André Loup","house":"Ydès","houseSlug":"ydes","role":"Avocat associé","specialty":"Fiscalité de la cession","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/loup.png"},{"id":"gour","name":"Pascal Gour","house":"Jeausserand Audouard","houseSlug":"jeausserand-audouard","role":"Avocat associé","specialty":"Fiscalité des dirigeants et de la cession","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/gour.jpg"},{"id":"rauch","name":"Olivia Rauch-Ravisé","house":"Latham & Watkins","houseSlug":"latham-watkins","role":"Avocate associée","specialty":"Fiscalité transactionnelle","category":"avocats","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/rauch.jpg"},{"id":"xerri","name":"Emmanuel Xerri","house":"Financière de Courcelles","houseSlug":"financiere-de-courcelles","role":"Managing Partner","specialty":"Dette & financement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/xerri.png"},{"id":"avosse","name":"Kodjo Avosse","house":"Financière de Courcelles","houseSlug":"financiere-de-courcelles","role":"Analyst","specialty":"Dette & financement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/avosse.png"},{"id":"nahon","name":"Pierre-Louis Nahon","house":"Alantra","houseSlug":"alantra","role":"Managing Partner · Head of Debt Advisory France","specialty":"Dette & refinancement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/nahon.png"},{"id":"berta","name":"Simon Berta","house":"Alantra","houseSlug":"alantra","role":"Director · Debt Advisory","specialty":"Dette & refinancement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/berta.png"},{"id":"vlach","name":"Jérémy Vlach","house":"Grant Thornton France","houseSlug":"grant-thornton-france","role":"Associé · Modeling & Debt Advisory","specialty":"Financement de projets","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/vlach.jpg"},{"id":"ranaivosoa","name":"Dinan Ranaivosoa","house":"Grant Thornton France","houseSlug":"grant-thornton-france","role":"Manager · Modeling & Debt Advisory","specialty":"Financement de projets","category":"conseil-ma","photo":null},{"id":"nguyen","name":"Stéphane Nguyen","house":"Grant Thornton France","houseSlug":"grant-thornton-france","role":"Analyste · Modeling & Debt Advisory","specialty":"Financement de projets","category":"conseil-ma","photo":null},{"id":"palleau","name":"Serge Palleau","house":"Lincoln International","houseSlug":"lincoln-international","role":"Managing Director","specialty":"Dette & financement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/palleau.jpg"},{"id":"assael","name":"Paul Assaël","house":"Edmond de Rothschild Corporate Finance","houseSlug":"edmond-de-rothschild-cf","role":"Managing Director · Conseil en financement","specialty":"Dette & financement","category":"conseil-ma","photo":"https://annuaire-exit-classement-maquette.louisdeb.chatgpt.site/assets/portraits/assael.jpg"},{"id":"martinez","name":"Carlos Martinez Oliva","house":"Edmond de Rothschild Corporate Finance","houseSlug":"edmond-de-rothschild-cf","role":"Conseil en financement","specialty":"Dette & financement","category":"conseil-ma","photo":null},{"id":"pat-estelle-castres","name":"Estelle Castres","house":"BlackRock","houseSlug":"blackrock-france-s-a-s","role":"Directrice générale France, Belgique et Luxembourg","specialty":"Gestion d’actifs","category":"gestion-actifs","photo":"/assets/annuaire/portraits/pat-estelle-castres.jpg","aliases":[""]},{"id":"pat-sebastien-verdeaux","name":"Sébastien Verdeaux","house":"Bordier & Cie","houseSlug":"bordier-cie","role":"Banque privée, Genève","specialty":"Banques privées","category":"banques-privees","photo":null,"aliases":[""]},{"id":"pat-alix-de-renty","name":"Alix de Renty","house":"Ladies Bank","houseSlug":"ladies-bank","role":"Cofondatrice de Ladies Bank ; ancienne professionnelle ODDO BHF","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-alix-de-renty.jpg","aliases":[""]},{"id":"pat-pierre-tassin","name":"Pierre Tassin","house":"Aginor","houseSlug":"aginor","role":"Cofondateur, conseiller en gestion de patrimoine","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-pierre-tassin.jpg","aliases":[""]},{"id":"pat-maxime-defasy","name":"Maxime Defasy","house":"Althos Patrimoine","houseSlug":"althos-patrimoine","role":"Directeur des investissements, associé","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-maxime-defasy.webp","aliases":[""]},{"id":"pat-thierry-herrmann","name":"Thierry Herrmann","house":"Herrmann Immeubles","houseSlug":"herrmann-immeubles","role":"Président","specialty":"Investissement immobilier","category":"immobilier-patrimonial","photo":null,"aliases":[""]},{"id":"pat-joachim-savigny","name":"Joachim Savigny","house":"Cheval Blanc Patrimoine","houseSlug":"cheval-blanc-patrimoine","role":"Président, associé fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-joachim-savigny.jpg","aliases":[""]},{"id":"pat-jean-olivier-ousset","name":"Jean-Olivier Ousset","house":"Centre du Patrimoine","houseSlug":"centre-du-patrimoine","role":"Dirigeant fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-olivier-farouz","name":"Olivier Farouz","house":"Groupe Premium","houseSlug":"groupe-premium","role":"Président fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-olivier-farouz.jpg","aliases":[""]},{"id":"pat-remi-douchet","name":"Rémi Douchet","house":"iVesta Family Office","houseSlug":"ivesta-family-office","role":"CEO, cofondateur","specialty":"Multi-family offices","category":"mfo","photo":"/assets/annuaire/portraits/pat-remi-douchet.jpg","aliases":[""]},{"id":"pat-kevin-lajus","name":"Kévin Lajus","house":"ZEUS Investment Solutions","houseSlug":"zeus-investment-solutions","role":"Représentant légal, président","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-thomas-higadere","name":"Thomas Higadère","house":"Charlie","houseSlug":"charlie-finance","role":"CMO","specialty":"Services aux professionnels","category":"services-professionnels","photo":null,"aliases":[""]},{"id":"pat-gustav-sonden","name":"Gustav Sondén","house":"Colbr","houseSlug":"colbr","role":"Chairman, cofondateur, Head of Advisory & Development","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-gustav-sonden.png","aliases":[""]},{"id":"pat-ali-cherradi","name":"Ali Cherradi","house":"BlackPearl Family Office","houseSlug":"black-pearl","role":"Fondateur, président","specialty":"Multi-family offices","category":"mfo","photo":"/assets/annuaire/portraits/pat-ali-cherradi.webp","aliases":[""]},{"id":"pat-claire-bourgeois","name":"Claire Bourgeois","house":"Alpha Conseils Co","houseSlug":"alpha-conseils-co","role":"Fondatrice","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-claire-bourgeois.webp","aliases":[""]},{"id":"pat-aldric-emie","name":"Aldric Emié","house":"Climb","houseSlug":"climb","role":"Cofondateur, CEO","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-aldric-emie.jpg","aliases":[""]},{"id":"pat-stephane-rudzinski","name":"Stéphane Rudzinski","house":"Rhétorès Finance","houseSlug":"rhetores-finance","role":"Cofondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-stephane-rudzinski.webp","aliases":[""]},{"id":"pat-nicolas-decaudain","name":"Nicolas Decaudain","house":"Prosper Conseil","houseSlug":"prosper-conseil","role":"Président, associé cofondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-nicolas-decaudain.jpg","aliases":[""]},{"id":"pat-guillaume-simonin","name":"Guillaume Simonin","house":"Wizify","houseSlug":"wizify","role":"Fondateur, formateur en finance","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-guillaume-simonin.jpg","aliases":[""]},{"id":"pat-yann-defloraine","name":"Yann Defloraine","house":"MODO Patrimoine","houseSlug":"modo-patrimoine","role":"Professionnel de gestion de patrimoine","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-olivier-herbout","name":"Olivier Herbout","house":"Ramify","houseSlug":"ramify","role":"Directeur général, cofondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-pierre-marin","name":"Pierre Marin","house":"RockFi","houseSlug":"rockfi","role":"Cofondateur, directeur général","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-pierre-marin.webp","aliases":[""]},{"id":"pat-mikael-gueviguian","name":"Mikael Guéviguian","house":"Livingstone","houseSlug":"livingstone-wealth","role":"Interlocuteur du family office","specialty":"Multi-family offices","category":"mfo","photo":null,"aliases":[""]},{"id":"pat-emmanuel-narrat","name":"Emmanuel Narrat","house":"Haussmann Patrimoine","houseSlug":"haussmann-patrimoine","role":"Dirigeant fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-pierre-sabatier","name":"Pierre Sabatier","house":"PrimeView","houseSlug":"primeview","role":"Directeur de publication","specialty":"Services aux professionnels","category":"services-professionnels","photo":"/assets/annuaire/portraits/pat-pierre-sabatier.jpg","aliases":[""]},{"id":"pat-benoit-berchebru","name":"Benoît Berchebru","house":"Astoria Finance","houseSlug":"astoria-finance","role":"Directeur Ingénierie Patrimoniale Groupe","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-benoit-berchebru.png","aliases":[""]},{"id":"pat-camil-mikolajczack","name":"Camil Mikolajczack","house":"The Wealth Office","houseSlug":"the-wealth-office","role":"Gérant et fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-camil-mikolajczack.webp","aliases":["Camill Mikolajczack"]},{"id":"pat-xavier-delmas","name":"Xavier Delmas","house":"Bourseko","houseSlug":"bourseko","role":"Membre de l’équipe et mentor","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-xavier-delmas.webp","aliases":[""]},{"id":"pat-marion-chapel-massot","name":"Marion Chapel-Massot","house":"DeCarion","houseSlug":"decarion","role":"Dirigeante fondatrice","specialty":"Multi-family offices","category":"mfo","photo":"/assets/annuaire/portraits/pat-marion-chapel-massot.jpg","aliases":["Marlon Chapel-Massot"]},{"id":"pat-christopher-dembik","name":"Christopher Dembik","house":"Pictet Asset Management","houseSlug":"pictet-asset-management","role":"Senior Investment Adviser","specialty":"Gestion d’actifs","category":"gestion-actifs","photo":"/assets/annuaire/portraits/pat-christopher-dembik.jpg","aliases":[""]},{"id":"pat-aurelie-vaesen","name":"Aurélie Vaesen","house":"IFB France","houseSlug":"ifb-france","role":"Conseillère secteur patrimonial","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":["IFB Finance"]},{"id":"pat-cyril-bouffet","name":"Cyril Bouffet","house":"Rise Patrimoine","houseSlug":"rise-patrimoine","role":"Conseiller en investissements","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":[""]},{"id":"pat-nicolas-pajot","name":"Nicolas Pajot","house":"STELCA CONSEILS","houseSlug":"stelca-conseils","role":"Fondateur et gérant","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":["Stelac Conseils"]},{"id":"pat-pauline-gonzales","name":"Pauline Gonzales","house":"PGGP","houseSlug":"pggp","role":"Fondatrice","specialty":"Gestion de patrimoine","category":"cgp","photo":null,"aliases":["PGP"]},{"id":"pat-jeremy-doyen","name":"Jérémy Doyen","house":"Bonnet & Doyen Conseil","houseSlug":"bonnet-doyen-conseil","role":"Associé fondateur, conseiller en gestion de patrimoine","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-jeremy-doyen.jpg","aliases":[""]},{"id":"pat-anais-gouirand","name":"Anaïs Gouirand","house":"AG Patrimoine","houseSlug":"ag-patrimoine","role":"Fondatrice, conseillère en gestion de patrimoine","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-anais-gouirand.jpg","aliases":["Anaïs Gourand"]},{"id":"pat-loris-dalleau","name":"Loris Dalleau","house":"Bourseko","houseSlug":"bourseko","role":"Cofondateur et stratégiste","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-loris-dalleau.webp","aliases":[""]},{"id":"pat-christophe-porcell","name":"Christophe Porcell","house":"Welance Conseil","houseSlug":"welance-conseil","role":"Directeur de publication","specialty":"Services aux professionnels","category":"services-professionnels","photo":null,"aliases":[""]},{"id":"pat-guillaume-clement","name":"Guillaume Clément","house":"News Asset Pro","houseSlug":"news-asset-pro","role":"Rédacteur en chef","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-guillaume-clement.png","aliases":[""]},{"id":"pat-jeremy-blackwell","name":"Jérémy Blackwell","house":"Blackwell Family Office","houseSlug":"blackwell-family-office","role":"Cofondateur","specialty":"Multi-family offices","category":"mfo","photo":null,"aliases":[""]},{"id":"pat-charles-elias-farah","name":"Charles-Elias Farah","house":"Le Grand Bain","houseSlug":"le-grand-bain","role":"Fondateur","specialty":"Médias & éducation financière","category":"medias-formation","photo":"/assets/annuaire/portraits/pat-charles-elias-farah.avif","aliases":[""]},{"id":"pat-regis-meyer","name":"Régis Meyer","house":"Rezult","houseSlug":"rezult","role":"Fondateur","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-regis-meyer.jpg","aliases":[""]},{"id":"pat-elie-attia","name":"Elie Attia","house":"A2T Finances","houseSlug":"a2t-finances","role":"Conseiller en investissement","specialty":"Gestion de patrimoine","category":"cgp","photo":"/assets/annuaire/portraits/pat-elie-attia.png","aliases":[""]},{"id":"pat-olivier-lendrevie","name":"Olivier Lendrevie","house":"MoneySmart","houseSlug":"moneysmart","role":"Fondateur","specialty":"Médias & éducation financière","category":"medias-formation","photo":null,"aliases":[""]},{"id":"charles-winckler","name":"Charles Winckler","house":"Parallel Invest","houseSlug":"parallel","role":"Managing Partner","specialty":"Private equity immobilier · Advisor chez Vasco","category":"immobilier-patrimonial","photo":"/assets/annuaire/portraits/charles-winckler.jpg","aliases":["Parallel","Vasco"]}];
@@ -57,6 +57,12 @@ function updateURL() {
   if (active) params.set('metier', active);
   if (active === 'secondaire' && secondaryRole) params.set('role', secondaryRole);
   if (active === 'conseil-ma' && maType) params.set('type', maType);
+  if (active === REMPLOI && remploi.panel) {
+    if (remploi.regime.value) params.set('regime', remploi.regime.value);
+    if (remploi.format.value) params.set('format', remploi.format.value);
+    if (remploi.dated.checked) params.set('cloture', 'datee');
+    if (remploi.archives.checked) params.set('archives', '1');
+  }
   const query = params.toString();
   history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
 }
@@ -71,17 +77,115 @@ function renderCategories() {
     const count = category.id ? houses.filter(h => h.categories.includes(category.id)).length : houses.length;
     button.append(el('span', '', labels[category.id] || category.name), el('span', '', number.format(count)));
     button.addEventListener('click', () => {
-      active = category.id; maType = ''; secondaryRole = ''; remploiRegime = ''; securiteType = ''; limit = pageSize; closeCategories(); render();
+      active = category.id; maType = ''; secondaryRole = ''; resetRemploi(); securiteType = ''; limit = pageSize; closeCategories(); render();
       if (matchMedia('(max-width:800px)').matches) $('#results-title').focus({ preventScroll: true });
     });
     categoryList.append(button);
   });
 }
+const REMPLOI = 'remploi-150-0-b-ter';
+const formats = { direct: 'En direct', fonds: 'Fonds', club: 'Club deal ou plateforme', autre: 'Autre véhicule' };
+const remploi = {
+  panel: $('#remploi-filters'), regime: $('#remploi-regime'), format: $('#remploi-format'),
+  budget: $('#remploi-budget'), dated: $('#remploi-dated'), archives: $('#remploi-archives')
+};
+const parisDay = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' });
+const shortDate = iso => iso.split('-').reverse().join('/');
+function restoreRemploi(params) {
+  if (!remploi.panel) return;
+  remploi.regime.value = params.get('regime') || '';
+  remploi.format.value = params.get('format') || '';
+  for (const select of [remploi.regime, remploi.format]) if (select.selectedIndex < 0) select.value = '';
+  remploi.budget.value = '';
+  remploi.dated.checked = params.get('cloture') === 'datee';
+  remploi.archives.checked = params.get('archives') === '1';
+}
+function resetRemploi() {
+  restoreRemploi(new URLSearchParams());
+}
+function refreshRemploi() {
+  limit = pageSize;
+  render();
+}
+for (const field of [remploi.regime, remploi.format, remploi.dated, remploi.archives]) {
+  field?.addEventListener('change', refreshRemploi);
+}
+remploi.budget?.addEventListener('input', refreshRemploi);
+$('#remploi-reset')?.addEventListener('click', () => {
+  resetRemploi();
+  input.value = '';
+  refreshRemploi();
+});
+function matchingOffers(words) {
+  const day = parisDay.format(new Date());
+  const budget = (remploi.budget?.value || '').replace(/\s/g, '').replace(/€$/, '').replace(',', '.');
+  const invalid = budget !== '' && !/^\d+(\.\d{1,2})?$/.test(budget);
+  if (remploi.panel) {
+    $('#remploi-error').hidden = !invalid;
+    remploi.budget.setAttribute('aria-invalid', String(invalid));
+  }
+  if (invalid) return [];
+  const offers = new Map();
+  for (const h of houses) {
+    for (const r of h.remploi || []) {
+      const expired = r.cloture && r.cloture < day;
+      if (!remploi.archives?.checked && (r.ferme || expired)) continue;
+      if (remploi.dated?.checked && !r.cloture) continue;
+      if (budget && (!r.minimum || r.minimum > Number(budget))) continue;
+      if (remploi.format?.value && r.format !== remploi.format.value) continue;
+      if (!regimeMatch(r, remploi.regime?.value)) continue;
+      // A manager and its adviser may both reference the same vehicle.
+      if (!offers.has(r.fonds)) offers.set(r.fonds, { ...r, expired, firms: [] });
+      offers.get(r.fonds).firms.push(h);
+    }
+  }
+  return [...offers.values()].filter(r => {
+    const searchable = normalize([r.fonds, r.detail, ...r.firms.map(h => h.search)].join(' '));
+    return words.every(w => searchable.includes(w));
+  });
+}
+function offerCard(r) {
+  const card = el('article', 'remploi-card');
+  const top = el('div', 'remploi-firms');
+  r.firms.forEach(h => {
+    const link = el('a', '', h.name + ' ↗');
+    link.href = '/f/' + encodeURIComponent(h.slug);
+    top.append(link);
+  });
+  const badge = el('span', 'remploi-tag', formats[r.format] || formats.autre);
+  const title = el('h3', '', r.fonds);
+  const facts = el('dl');
+  function fact(name, value) { facts.append(el('dt', '', name), el('dd', '', value)); }
+  fact('Minimum', r.minimum ? number.format(r.minimum) + ' €' + (r.conditionnel ? ' sous conditions' : '') : 'À confirmer');
+  fact('Souscriptions', r.ferme ? 'Fermées' : r.cloture ? (r.expired ? 'Date dépassée · ' : 'Clôture annoncée le ') + shortDate(r.cloture) : 'Calendrier à confirmer');
+  fact('Régime indiqué', REGIMES[r.regime] || 'À confirmer');
+  fact('Horizon', r.horizon || 'À confirmer');
+  card.append(top, badge, title, facts);
+  if (r.detail) card.append(el('p', '', r.detail));
+  const links = el('footer');
+  if (r.verifie) links.append(el('span', '', 'Relevé le ' + shortDate(r.verifie)));
+  for (const [label, url] of [['Source', r.source], ['Page de l’offre', r.page]]) {
+    if (!url) continue;
+    if (/^https?:\/\//.test(url)) {
+      const a = el('a', '', label + ' ↗');
+      a.href = url.split(/\s+\(/)[0];
+      a.rel = 'noopener noreferrer';
+      a.target = '_blank';
+      links.append(a);
+    } else links.append(el('span', '', url));
+  }
+  card.append(links);
+  return card;
+}
+
 function render() {
   const words = normalize(input.value).split(' ').filter(Boolean);
   const matchedProfiles = words.length ? publicProfiles.filter(p => (!active || p.category === active) && (!maType || (p.houseSlug && houses.some(h => h.slug === p.houseSlug && h.maTypes.includes(maType)))) && words.every(w => normalize(p.name + ' ' + p.house + ' ' + p.specialty + ' ' + (p.aliases||[]).join(' ')).includes(w))) : [];
   const matchedHouseSlugs = new Set(matchedProfiles.map(p => p.houseSlug).filter(Boolean));
-  const filtered = houses.filter(h => (!active || h.categories.includes(active)) && (active !== 'conseil-ma' || !maType || h.maTypes.includes(maType)) && (active !== 'secondaire' || !secondaryRole || h.secondaryRole === secondaryRole) && (active !== 'remploi-150-0-b-ter' || !remploiRegime || (h.remploi || []).some(r => regimeMatch(r, remploiRegime))) && (active !== 'securite-identite' || !securiteType || h.securite === securiteType) && (words.every(w => h.search.includes(w)) || matchedHouseSlugs.has(h.slug)));
+  const isRemploi = active === REMPLOI;
+  if (remploi.panel) remploi.panel.hidden = !isRemploi;
+  results.classList.toggle('remploi-grid', isRemploi);
+  const filtered = isRemploi ? matchingOffers(words) : houses.filter(h => (!active || h.categories.includes(active)) && (active !== 'conseil-ma' || !maType || h.maTypes.includes(maType)) && (active !== 'secondaire' || !secondaryRole || h.secondaryRole === secondaryRole) && (active !== 'securite-identite' || !securiteType || h.securite === securiteType) && (words.every(w => h.search.includes(w)) || matchedHouseSlugs.has(h.slug)));
   renderProfileResults(matchedProfiles);
   const rankSecondaire = active === 'secondaire' && !words.length;
   if (rankSecondaire) filtered.sort((a, b) => (a.rangSecondaire || 99) - (b.rangSecondaire || 99));
@@ -89,7 +193,8 @@ function render() {
   const previousSize = results.children.length;
   const visible = filtered.slice(0, limit);
   results.replaceChildren();
-  visible.forEach(h => {
+  if (isRemploi) results.append(...visible.map(offerCard));
+  else visible.forEach(h => {
     const item = el('article', 'house');
     const a = el('a');
     a.href = `/f/${encodeURIComponent(h.slug)}`;
@@ -108,16 +213,21 @@ function render() {
     top.append(mark, arrow);
     a.append(top, el('h3', '', h.name), el('p', '', h.categories.map(c => labels[c] || c).join(' · ')));
     if (rankSecondaire && h.rangSecondaire) top.after(el('span', 'house-rank', `N° ${h.rangSecondaire} · les plus connus`));
-    if (active === 'remploi-150-0-b-ter' && h.remploi) h.remploi.filter(r => regimeMatch(r, remploiRegime)).forEach(r => { const line = el('p', 'house-note house-remploi'); line.append(el('strong', '', r.fonds), document.createTextNode(r.detail ? ' · ' + r.detail : '')); a.append(line); if (r.regime) a.append(el('span', 'house-rank house-regime', REGIMES[r.regime] || r.regime)); });
     if (h.note) a.append(el('p', 'house-note', h.note));
     if (h.logoAttribution) a.append(el('p', 'house-note logo-attribution', h.logoAttribution));
     item.append(a); results.append(item);
   });
   $('#results-title').textContent = active ? labels[active] : ($('#results-title').dataset.defaultTitle || 'Toutes les sociétés');
-  $('#results-count').textContent = `${number.format(filtered.length)} société${filtered.length > 1 ? 's' : ''}${words.length ? ' trouvée' + (filtered.length > 1 ? 's' : '') : ' référencée' + (filtered.length > 1 ? 's' : '')}` + (matchedProfiles.length ? ` · ${number.format(matchedProfiles.length)} professionnel${matchedProfiles.length > 1 ? 's' : ''}` : '');
+  const unit = isRemploi ? 'offre' : 'société';
+  const countText = number.format(filtered.length) + ' ' + unit + (filtered.length === 1 ? '' : 's');
+  if (isRemploi) $('#results-count').textContent = countText;
+  else $('#results-count').textContent = `${number.format(filtered.length)} société${filtered.length > 1 ? 's' : ''}${words.length ? ' trouvée' + (filtered.length > 1 ? 's' : '') : ' référencée' + (filtered.length > 1 ? 's' : '')}` + (matchedProfiles.length ? ` · ${number.format(matchedProfiles.length)} professionnel${matchedProfiles.length > 1 ? 's' : ''}` : '');
   $('#results-context').textContent = input.value.trim() ? `Recherche : « ${input.value.trim()} »` : rankSecondaire ? 'Les plus connus des exiters en tête, selon la rédaction, puis par ordre alphabétique' : ['remploi-150-0-b-ter', 'securite-identite'].includes(active) ? 'Par ordre alphabétique · aucun classement, aucune recommandation' : 'Par ordre alphabétique';
   $('#reset-results').hidden = !active && !input.value.trim();
-  $('#shown-count').textContent = filtered.length ? `${number.format(visible.length)} sur ${number.format(filtered.length)} sociétés` : '';
+  $('#shown-count').textContent = filtered.length ? `${number.format(visible.length)} sur ${countText}` : '';
+  $('#load-more').firstChild.textContent = isRemploi ? 'Voir les offres suivantes ' : 'Voir les maisons suivantes ';
+  $('#empty-state h3').textContent = isRemploi ? 'Aucune offre documentée avec ces critères.' : 'Aucune maison ne correspond.';
+  $('#empty-state p').textContent = isRemploi ? 'Les minimums ou les régimes inconnus peuvent écarter des offres. Élargissez vos filtres ou demandez les conditions à la maison.' : 'Essayez un autre nom ou élargissez votre recherche.';
   $('#load-more').hidden = limit >= filtered.length && limit >= matchedProfiles.length;
   $('#empty-state').hidden = filtered.length !== 0 || matchedProfiles.length !== 0;
   categoryList.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.category === active)));
@@ -125,7 +235,7 @@ function render() {
   const hotelEditorial = $('#hotels-editorial');
   if (hotelEditorial) hotelEditorial.hidden = active !== 'hotels';
   updateURL();
-  document.dispatchEvent(new CustomEvent('annuaire:results', { detail: { category: active, query: input.value.trim(), slugs: filtered.map(h => h.slug) } }));
+  document.dispatchEvent(new CustomEvent('annuaire:results', { detail: { category: active, query: input.value.trim(), slugs: isRemploi ? [...new Set(filtered.flatMap(r => r.firms.map(h => h.slug)))] : filtered.map(h => h.slug) } }));
   return { previousSize, visible };
 }
 function renderProfileResults(profiles) {
@@ -156,7 +266,7 @@ function renderProfileResults(profiles) {
   section.append(grid, el('p', 'ma-help', 'Profils individuels documentés. Les sources et références disponibles sont accessibles sur chaque profil. La couverture reste partielle.'));
 }
 function reset(event) {
-  event.preventDefault(); input.value = ''; active = ''; maType = ''; secondaryRole = ''; limit = pageSize; closeCategories(); render(); input.focus({ preventScroll: true });
+  event.preventDefault(); input.value = ''; active = ''; maType = ''; secondaryRole = ''; resetRemploi(); limit = pageSize; closeCategories(); render(); input.focus({ preventScroll: true });
 }
 document.querySelectorAll('.reset-all').forEach(b => b.addEventListener('click', reset));
 input.addEventListener('input', () => { limit = pageSize; render(); });
@@ -164,7 +274,7 @@ $('.search-form').addEventListener('submit', e => {
   e.preventDefault(); limit = pageSize; render(); $('#results-title').focus({ preventScroll: true }); $('#annuaire').scrollIntoView({ block: 'start' });
 });
 document.querySelectorAll('.example').forEach(b => b.addEventListener('click', () => {
-  input.value = b.dataset.query; active = ''; maType = ''; secondaryRole = ''; limit = pageSize; closeCategories(); render(); $('#results-title').focus({ preventScroll: true }); $('#annuaire').scrollIntoView({ block: 'start' });
+  input.value = b.dataset.query; active = ''; maType = ''; secondaryRole = ''; resetRemploi(); limit = pageSize; closeCategories(); render(); $('#results-title').focus({ preventScroll: true }); $('#annuaire').scrollIntoView({ block: 'start' });
 }));
 $('#load-more').addEventListener('click', () => {
   const old = results.children.length; limit += pageSize; render(); (results.children[old]?.querySelector('a') || $('#person-results a'))?.focus({ preventScroll: true });
@@ -180,11 +290,12 @@ document.addEventListener('keydown', e => {
 function selectCategory(key, type = '') {
   const legacy = { 'boutiques-ma': 'boutiques', 'banques-affaires': 'banques' };
   active = legacy[key] ? 'conseil-ma' : categories.some(c => c.id === key) ? key : '';
+  if (active === REMPLOI) restoreRemploi(new URLSearchParams(location.search));
   maType = active === 'conseil-ma' ? (legacy[key] || (['boutiques', 'banques'].includes(type) ? type : '')) : '';
 }
 function renderMaFilters() {
   const box = $('#ma-filters');
-  box.hidden = !['conseil-ma', 'secondaire', 'remploi-150-0-b-ter', 'securite-identite'].includes(active);
+  box.hidden = !['conseil-ma', 'secondaire', 'securite-identite'].includes(active);
   box.replaceChildren();
   if (box.hidden) return;
   if (active === 'securite-identite') {
@@ -199,23 +310,6 @@ function renderMaFilters() {
     });
     box.append(controls);
     box.append(el('p', 'ma-help', 'Après une cession, votre nom, votre adresse et votre patrimoine deviennent plus visibles : registre du commerce, presse, réseaux. Cette rubrique recense les outils et prestataires pour protéger vos accès, vos données, votre famille et vos actifs. Offres relevées le 22 novembre 2026 sur les sites des acteurs ; elles évoluent.'));
-    return;
-  }
-  if (active === 'remploi-150-0-b-ter') {
-    const controls = el('div', 'ma-types');
-    controls.setAttribute('role', 'group'); controls.setAttribute('aria-label', 'Date de la cession');
-    [['', 'Tous'], ['ancien', 'Cession avant le 21/02/2026'], ['nouveau', 'Cession depuis le 21/02/2026'], ['inconnu', 'Régime non précisé']].forEach(([key, label]) => {
-      const count = houses.filter(h => h.categories.includes('remploi-150-0-b-ter') && (h.remploi || []).some(r => regimeMatch(r, key))).length;
-      const button = el('button', 'ma-type', `${label} · ${number.format(count)}`);
-      button.type = 'button'; button.setAttribute('aria-pressed', String(remploiRegime === key));
-      button.addEventListener('click', () => { remploiRegime = key; limit = pageSize; render(); });
-      controls.append(button);
-    });
-    box.append(controls);
-    box.append(el('p', 'ma-help', 'La loi de finances 2026 a durci le dispositif pour les cessions réalisées depuis le 21 février 2026 : 70 % à réinvestir au lieu de 60 %, en 3 ans au lieu de 2, conservation 5 ans dans tous les cas, et exclusion des activités immobilières (marchands de biens, promotion, location meublée), financières et à revenus garantis. Les cessions antérieures restent soumises aux anciennes règles. Vérifiez le régime visé par chaque offre.'));
-    const link = el('a', '', 'Les avocats fiscalistes');
-    link.href = '/annuaire?metier=avocats#annuaire';
-    box.append(el('p', 'ma-help', 'Fonds, club deals, plateformes et sociétés qui se présentent comme éligibles au remploi après un apport-cession (article 150-0 B ter du CGI). L’éligibilité s’apprécie à la souscription, selon votre opération : date de cession, part à réinvestir, délai. Conditions relevées le 22 novembre 2026 ; elles évoluent.'), link);
     return;
   }
   if (active === 'secondaire') {
@@ -252,7 +346,7 @@ function renderMaFilters() {
 }
 async function init() {
   try {
-    const response = await fetch('/assets/ecosysteme/maison/data.json?v=20261210-rubriques2');
+    const response = await fetch('/assets/ecosysteme/maison/data.json?v=20261217-remploi');
     if (!response.ok) throw new Error('Data unavailable');
     const data = await response.json();
     const group = data.categoryGroups.find(c => c.id === 'conseil-ma');
