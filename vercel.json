@@ -2,6 +2,26 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/f/mahr-associes-grand-ouest",
+      "destination": "/f/mahr-associes#lorient",
+      "permanent": true
+    },
+    {
+      "source": "/f/mahr-associes-grand-ouest.html",
+      "destination": "/f/mahr-associes#lorient",
+      "permanent": true
+    },
+    {
+      "source": "/p/domiique-mahr",
+      "destination": "/p/dominique-mahr",
+      "permanent": true
+    },
+    {
+      "source": "/p/domiique-mahr.html",
+      "destination": "/p/dominique-mahr",
+      "permanent": true
+    },
+    {
       "source": "/ecosysteme",
       "destination": "/annuaire",
       "permanent": true
