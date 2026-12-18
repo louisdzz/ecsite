@@ -74,6 +74,9 @@ def main():
         o["ferme_le"] = (o.pop("ferme", None) if isinstance(o.get("ferme"), str) else None) or ferme_le
         o["ticket"] = o.pop("minimum", None) or ticket
         o["statut"] = "ferme" if o["ferme_le"] or o.get("ferme") is True else "ouvert" if o["cloture"] else statut
+        for m in comp.get("maj", []):  # information plus récente donnée par la maison
+            if m["fonds"] == o["fonds"] and any(x["slug"] == m["maison"] for x in o["maisons"]):
+                o.update({k: v for k, v in m.items() if k not in ("maison", "fonds")})
         o["type"] = genre(o)
         o.pop("format", None); o.pop("ferme", None)
         remploi.append(o)
@@ -95,6 +98,7 @@ def main():
     out = {"version": 1,
            "note": "Dérivé de data.json par _build/bourse_build.py. Ne pas modifier à la main.",
            "remploi": remploi, "secondaire": secondaire, "dette_pe": dette_pe,
+           "membres": [{"slug": m["maison"], "nom": noms[m["maison"]], "classe": m["classe"]} for m in comp.get("membres", [])],
            "reperes": {"fonds-dette": compte("fonds-dette"), "fonds-pe": compte("fonds-pe")}}
     json.dump(out, open(os.path.join(ROOT, "bourse.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(remploi), "offres de remploi,", len(secondaire), "maisons de secondaire,", len(dette_pe), "fonds dette et PE")

@@ -126,6 +126,16 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 
 .soon-panel{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fffdf7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+.mb-rows{grid-column:1/-1;display:grid;gap:8px}
+.mb-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.3fr) auto;gap:14px;align-items:center;padding:13px 16px;border-radius:12px;background:var(--board);color:var(--cream);text-decoration:none}
+.mb-row b{font-weight:500;font-size:15.5px}
+.mb-row .who{display:flex;flex-direction:column;gap:2px}
+.mb-row .who small{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--open)}
+.mb-row .cls{font-size:12.5px;color:var(--dim)}
+.mb-row .mask{display:flex;gap:6px;align-items:center}
+.mb-row .mask i{height:9px;border-radius:5px;background:rgba(255,255,255,.16)}
+.mb-row .go{font-size:13px;white-space:nowrap}
+@media (max-width:860px){.mb-row{grid-template-columns:1fr auto}.mb-row .cls{grid-column:1}.mb-row .mask{grid-column:1/-1;grid-row:3}.mb-row .go{grid-column:2;grid-row:1}}
 .soon-panel p{color:var(--muted);font-size:14.5px;max-width:640px}
 .soon-panel b{color:var(--ink)}
 
@@ -222,6 +232,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
     <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
     <div><h3>L’étage membres</h3><p>Blocs de secondaire et véhicules dédiés présentés aux membres de l’Exit Club : le nom de la société et quelques faits, jamais de document commercial. Réservé aux membres connectés.</p></div>
     <div class="cta"><a class="btn" href="https://app.exit.club">Ouvrir l’app</a><a class="btn ghost" href="https://www.exit.club/adherer">Rejoindre le club</a></div>
+    <div class="mb-rows" id="rows-membres" hidden></div>
   </div>
   <p class="legend">Le prix d’un titre non coté se compare sur un même titre, une même classe et une même date : voir le <a href="/comparateur-secondaire">comparateur du secondaire</a>.</p>
 </section>
@@ -293,17 +304,17 @@ let remploi = [], treso = [], sec = [], dpe = [], filterS = 'acces', filter = 'o
 
 function state(o) { // statut du jour : une clôture annoncée et dépassée fait sortir l'offre des ouvertes
   if (o.statut === 'ferme') return 'ferme';
-  if (o.cloture && days(o.cloture) < 0) return 'passe';
+  const e = endD(o); if (e && days(e) < 0) return 'passe';
   return o.statut;
 }
 const live = o => state(o) !== 'ferme' && state(o) !== 'passe';
 const TYPE = {fonds:'Fonds', club:'Club deal', societe:'Société en direct'};
 function order(a, b) {
-  const rank = o => { const s = state(o); return s === 'ouvert' ? (o.cloture ? 0 : 1) : s === 'non_publie' ? 2 : 3; };
+  const rank = o => { const s = state(o); return s === 'ouvert' ? (endD(o) ? 0 : 1) : s === 'non_publie' ? 2 : 3; };
   const ra = rank(a), rb = rank(b);
   if (ra !== rb) return ra - rb;
-  if (ra === 0) return a.cloture.localeCompare(b.cloture) || a.fonds.localeCompare(b.fonds,'fr');
-  if (ra === 3) return (b.ferme_le || b.cloture).localeCompare(a.ferme_le || a.cloture);
+  if (ra === 0) return endD(a).localeCompare(endD(b)) || a.fonds.localeCompare(b.fonds,'fr');
+  if (ra === 3) return (b.ferme_le || endD(b)).localeCompare(a.ferme_le || endD(a));
   return a.fonds.localeCompare(b.fonds,'fr');
 }
 function drawRemploi() {
@@ -311,12 +322,13 @@ function drawRemploi() {
   $('rows-remploi').innerHTML = list.length ? list.map(o => {
     const s = state(o), d = o.cloture ? days(o.cloture) : null, end = o.ferme_le || o.cloture;
     const jj = s === 'ouvert' && d != null ? '<span class="jj'+(d <= 30 ? ' soon' : '')+'" title="Jours avant la clôture annoncée">J-'+d+'</span>'
-      : (s === 'ferme' || s === 'passe') ? '<span class="jj none">clos</span>' : '<span class="jj none" title="Pas de date de clôture publiée">sans date</span>';
+      : (s === 'ferme' || s === 'passe') ? '<span class="jj none">clos</span>'
+      : o.cloture_mois ? '<span class="jj mo" title="La source donne le mois, pas le jour">'+frMonth(o.cloture_mois)+'</span>' : '<span class="jj none" title="Pas de date de clôture publiée">sans date</span>';
     const [rl, rc] = REG[o.regime] || REG.non_precise;
     return '<details class="row" data-s="'+s+'"><summary><span class="st '+s+'">'+STATUS[s]+'</span>'
       +'<span class="name"><b>'+esc(o.fonds)+'</b><small>'+(o.type !== 'fonds' ? '<em class="ty">'+TYPE[o.type]+'</em>' : '')+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span>'
       +'<span class="reg '+rc+'">'+rl+'</span>'+ticket(o.ticket)
-      +'<span class="num cl'+(end ? '' : ' nc')+'">'+(end ? fr(end) : 'n.c.')+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
+      +'<span class="num cl'+(end || o.cloture_mois ? '' : ' nc')+'">'+(end ? fr(end) : o.cloture_mois ? frMonth(o.cloture_mois) : 'n.c.')+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
       +'<div class="more"><p>'+(o.verdict === 'publier_avec_reserve' ? '<span class="reserve">Avec réserve</span>' : '')+esc(o.detail)+'</p>'
       +'<p class="meta">Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
   }).join('') : '<p class="empty">Aucune offre ne correspond à ce filtre aujourd’hui.</p>';
@@ -389,6 +401,8 @@ Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch
   drawRemploi(); drawTreso();
   sec = b.secondaire; drawSec();
   dpe = b.dette_pe || []; drawDpe();
+  const mb = b.membres || [];
+  if (mb.length) { $('rows-membres').hidden = false; $('rows-membres').innerHTML = mb.map(m => '<a class="mb-row" href="https://app.exit.club" title="Détail réservé aux membres connectés"><span class="who"><small>Deal réservé aux membres</small><b>'+esc(m.nom)+'</b></span><span class="cls">'+esc(m.classe)+'</span><span class="mask" aria-label="Société, ticket et calendrier masqués"><i style="width:38%"></i><i style="width:16%"></i><i style="width:22%"></i></span><span class="go">Voir dans l’app →</span></a>').join(''); }
   $('c-dall').textContent = ' ' + dpe.length; $('c-ddette').textContent = ' ' + dpe.filter(o => o.classe === 'dette').length; $('c-dpe').textContent = ' ' + dpe.filter(o => o.classe === 'pe').length;
   $('c-ouvert').textContent = ' ' + remploi.filter(o => state(o) === 'ouvert').length; $('c-all').textContent = ' ' + remploi.length; $('c-hors').textContent = ' ' + remploi.filter(o => o.type !== 'fonds' && live(o)).length; $('c-sec').textContent = ' ' + sec.length;
   $('marks').innerHTML = (t.reperes || []).map(r => '<span>'+esc(r.libelle)+' <b>'+esc(r.valeur)+'</b> · '+esc(r.detail)+'</span>').join('');

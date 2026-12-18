@@ -29,15 +29,16 @@
      "nom": "Maison Goldstein"
     }
    ],
-   "detail": "Négoce d’or physique, entrée au capital à partir de 100 000 €, rescrit du 22 décembre 2025 sur le caractère commercial de l’activité ; éligibilité au remploi à confirmer pour chaque opération",
+   "detail": "Négoce d’or physique. Entrée au capital ouverte jusqu’à fin mars 2027, à partir de 100 000 €, selon Maison Goldstein. Rescrit du 22 décembre 2025 sur le caractère commercial de l’activité ; éligibilité au remploi à confirmer pour chaque opération.",
    "regime": "non_precise",
-   "source": "https://www.maisongoldstein.com/faq-maison-goldstein",
+   "source": "https://www.maisongoldstein.com/faq-maison-goldstein (date de fin indiquée par la maison le 18/12/2026)",
    "verdict": "publier",
-   "verifie": "2026-11-26",
+   "verifie": "2026-12-18",
    "cloture": null,
    "ferme_le": null,
    "ticket": 100000,
-   "statut": "non_publie",
+   "statut": "ouvert",
+   "cloture_mois": "2027-03",
    "type": "societe"
   },
   {
@@ -1337,6 +1338,7 @@
    "verifie": "2026-12-18"
   }
  ],
+ "membres": [],
  "reperes": {
   "fonds-dette": 67,
   "fonds-pe": 334

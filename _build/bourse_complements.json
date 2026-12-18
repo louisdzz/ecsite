@@ -21,5 +21,19 @@
    "verdict": "publier_avec_reserve",
    "verifie": "2026-12-18"
   }
- ]
+ ],
+ "maj": [
+  {
+   "maison": "maison-goldstein",
+   "fonds": "Actions de Maison Goldstein",
+   "statut": "ouvert",
+   "cloture_mois": "2027-03",
+   "detail": "Négoce d’or physique. Entrée au capital ouverte jusqu’à fin mars 2027, à partir de 100 000 €, selon Maison Goldstein. Rescrit du 22 décembre 2025 sur le caractère commercial de l’activité ; éligibilité au remploi à confirmer pour chaque opération.",
+   "source": "https://www.maisongoldstein.com/faq-maison-goldstein (date de fin indiquée par la maison le 18/12/2026)",
+   "verifie": "2026-12-18"
+  }
+ ],
+ "note_maj": "maj : champs qui remplacent ceux d'une ligne de data.json (repérée par maison + fonds), quand la maison donne une information plus récente.",
+ "membres": [],
+ "note_membres": "membres : maisons qui ont un deal privé partagé aux membres. Seuls le nom de la maison et la classe sortent dans bourse.json ; jamais le nom de la société visée, ni montant, ni document."
 }
