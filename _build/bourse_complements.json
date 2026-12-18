@@ -1,0 +1,25 @@
+{
+ "note": "Offres de remploi hors fonds relevées pour la Bourse et pas encore dans data.json. Une ligne = une source lue et datée. À verser dans data.json (champ remploi de la maison) quand l'onglet Remploi sera mis à jour.",
+ "remploi": [
+  {
+   "fonds": "SCA France Valley Bourgogne Excellence I",
+   "maison": "france-valley",
+   "type": "societe",
+   "detail": "Société en commandite par actions qui détient des vignes en Bourgogne. Un distributeur la présente en collecte et mentionne l’apport-cession, avec un minimum de 5 000 € : statut, minimum et régime à confirmer auprès de France Valley. Relevé du distributeur daté du 19 février 2026, avant l’entrée en vigueur des règles 2026.",
+   "regime": "non_precise",
+   "source": "https://cleerly.fr/defiscalisation/france-valley (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Foncière Champenoise France Valley I",
+   "maison": "france-valley",
+   "type": "societe",
+   "detail": "Foncière viticole en Champagne. Un distributeur mentionne l’apport-cession et un minimum de 100 016 €, sans préciser le statut de la souscription : à confirmer auprès de France Valley. Relevé du distributeur daté du 19 février 2026, avant l’entrée en vigueur des règles 2026.",
+   "regime": "non_precise",
+   "source": "https://cleerly.fr/defiscalisation/france-valley (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-12-18"
+  }
+ ]
+}

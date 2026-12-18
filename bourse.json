@@ -1,0 +1,1003 @@
+{
+ "version": 1,
+ "note": "Dérivé de data.json par _build/bourse_build.py. Ne pas modifier à la main.",
+ "remploi": [
+  {
+   "fonds": "Access Hotel 150",
+   "maisons": [
+    {
+     "slug": "balestra",
+     "nom": "BALESTRA"
+    }
+   ],
+   "detail": "Hôtellerie, statut non publié, millésime précédent d’Access Hotel 250",
+   "regime": "non_precise",
+   "source": "https://www.clubpatrimoine.com/contenus/fonds-private-equity-hotellerie-balestra",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "Actions de Maison Goldstein",
+   "maisons": [
+    {
+     "slug": "maison-goldstein",
+     "nom": "Maison Goldstein"
+    }
+   ],
+   "detail": "Négoce d’or physique, entrée au capital à partir de 100 000 €, rescrit du 22 décembre 2025 sur le caractère commercial de l’activité ; éligibilité au remploi à confirmer pour chaque opération",
+   "regime": "non_precise",
+   "source": "https://www.maisongoldstein.com/faq-maison-goldstein",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "societe"
+  },
+  {
+   "fonds": "Club Deal Entrepreneurs Immo Lyon n°2",
+   "maisons": [
+    {
+     "slug": "entrepreneur-invest",
+     "nom": "Entrepreneur Invest"
+    }
+   ],
+   "detail": "Ouvert, ticket 100 000 € · Activité de marchand de biens, exclue pour les cessions depuis le 21/02/2026 ; le communiqué du gestionnaire n’en dit rien",
+   "regime": "non_precise",
+   "source": "https://www.entrepreneurinvest.com/newsroom/apres-le-succes-de-son-premier-club-deal-entrepreneur-invest-lance-un-deuxieme-opus-dedie-a-limmobilier-residentiel-de-la-region-lyonnaise/",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "club"
+  },
+  {
+   "fonds": "Club deals MIMCO Platform",
+   "maisons": [
+    {
+     "slug": "mimco-asset-management",
+     "nom": "MIMCO ASSET MANAGEMENT"
+    }
+   ],
+   "detail": "Gamme de club deals, éligibilité appréciée opération par opération · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.mimco-am.fr/investement-solution/club-deals-2/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "club"
+  },
+  {
+   "fonds": "Club MAGELLIM Paris Boutique Hôtels",
+   "maisons": [
+    {
+     "slug": "magellim-reim",
+     "nom": "MAGELLIM REIM"
+    }
+   ],
+   "detail": "Club deal hôtelier (deux hôtels 4 étoiles à Paris, murs et fonds), ticket 100 000 €, listé par Magellim parmi ses opportunités éligibles, sans mention propre au véhicule pour les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.groupemagellim.com/reim/150-0-b-ter/",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "club"
+  },
+  {
+   "fonds": "Club MAGELLIM Saint-Michel",
+   "maisons": [
+    {
+     "slug": "magellim-reim",
+     "nom": "MAGELLIM REIM"
+    }
+   ],
+   "detail": "Hôtellerie murs et fonds, ticket 100 000 €, rien sur les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.magellim-reim.com/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "club"
+  },
+  {
+   "fonds": "FCPR Eiffel Entrepreneurs",
+   "maisons": [
+    {
+     "slug": "eiffel-investment-group",
+     "nom": "Eiffel Investment Group"
+    }
+   ],
+   "detail": "Ouvert, clôture annoncée au 31 décembre 2026, ticket 20 000 € (distributeur)",
+   "regime": "non_precise",
+   "source": "https://finyear.com/eiffel-investment-group-lance-eiffel-entrepreneurs-un-nouveau-fonds-eligible-au-regime-dapport-cession",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": "2026-12-31",
+   "ferme_le": null,
+   "ticket": 20000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FCPR Eurazeo Entrepreneurs Club 3",
+   "maisons": [
+    {
+     "slug": "eurazeo",
+     "nom": "Eurazeo"
+    }
+   ],
+   "detail": "Ouvert jusqu’au 30 avril 2027, ticket 10 000 € (parts A)",
+   "regime": "non_precise",
+   "source": "https://wealth.eurazeo.com/api/proxy/documents/cdo-117348/view",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": "2027-04-30",
+   "ferme_le": null,
+   "ticket": 10000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FCPR Odyssée Actions n°4",
+   "maisons": [
+    {
+     "slug": "odyssee-venture",
+     "nom": "Odyssée Venture"
+    }
+   ],
+   "detail": "Ouverture jusqu’au 31 mars 2028 et ticket 10 000 € relevés le 22/11/2026, non relus depuis (site du gestionnaire inaccessible le 26/11/2026)",
+   "regime": "non_precise",
+   "source": "https://www.odyssee-venture.com/",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": "2028-03-31",
+   "ferme_le": null,
+   "ticket": 10000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "Foncière Champenoise France Valley I",
+   "type": "societe",
+   "detail": "Foncière viticole en Champagne. Un distributeur mentionne l’apport-cession et un minimum de 100 016 €, sans préciser le statut de la souscription : à confirmer auprès de France Valley. Relevé du distributeur daté du 19 février 2026, avant l’entrée en vigueur des règles 2026.",
+   "regime": "non_precise",
+   "source": "https://cleerly.fr/defiscalisation/france-valley (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-12-18",
+   "maisons": [
+    {
+     "slug": "france-valley",
+     "nom": "France Valley"
+    }
+   ],
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie"
+  },
+  {
+   "fonds": "FPCI Adelie Remploi 1",
+   "maisons": [
+    {
+     "slug": "adelie-advisors",
+     "nom": "Adelie Advisors"
+    }
+   ],
+   "detail": "Géré par FundPartner AM sur les conseils d’Adelie Advisors, lancé en juin 2025, ticket 500 000 € selon un distributeur (dérogation possible)",
+   "regime": "non_precise",
+   "source": "https://finyear.com/airfund-et-adelie-sallient-pour-renforcer-le-financement-de-la-tech-europeenne-via-un-nouveau-fonds-de-remploi",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 500000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Amundi Capital Entrepreneurs II",
+   "maisons": [
+    {
+     "slug": "amundi-asset-management",
+     "nom": "Amundi Asset Management"
+    }
+   ],
+   "detail": "Statut de commercialisation non publié",
+   "regime": "non_precise",
+   "source": "https://www.amundi.fr/dl/doc/kid-priips/FR001400TJZ7/FRA/FRA",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Blueberry",
+   "maisons": [
+    {
+     "slug": "clint-capital",
+     "nom": "Clint Capital"
+    }
+   ],
+   "detail": "Ticket 100 000 € (30 000 € pour un investisseur ayant déjà investi sur ses fonds propres dans une société non cotée)",
+   "regime": "non_precise",
+   "source": "https://caption.market/en/invest/150-ob-ter",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Elevation Capital Immo",
+   "maisons": [
+    {
+     "slug": "elevation-capital-partners",
+     "nom": "Elevation Capital Partners"
+    }
+   ],
+   "detail": "Éligibilité présentée comme objectif conditionnel, statut non publié · Activité de marchand de biens et de promotion, exclue pour les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.inter-invest.fr/tools/documentOff/doc/fpci-elevation-capital-immo-reglement.pdf",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Elevation Immo Opportunités",
+   "maisons": [
+    {
+     "slug": "elevation-capital-partners",
+     "nom": "Elevation Capital Partners"
+    }
+   ],
+   "detail": "Période de souscription de 2 ans prorogeable 1 an, ticket 100 000 €, report limité par le gestionnaire aux cessions jusqu’au 20 février 2026",
+   "regime": "ancien_seulement",
+   "source": "https://files.inter-invest.fr/PE/immo-opportunites/FPCI-Elevation-Immo-Opportunites.pdf",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Entrepreneurs & Croissance n°6",
+   "maisons": [
+    {
+     "slug": "entrepreneur-invest",
+     "nom": "Entrepreneur Invest"
+    }
+   ],
+   "detail": "Ouvert jusqu’au 30 juin 2027, ticket 100 000 €",
+   "regime": "non_precise",
+   "source": "https://www.entrepreneurinvest.com/fonds/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": "2027-06-30",
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Entrepreneurs A+ 2025",
+   "maisons": [
+    {
+     "slug": "serena-capital",
+     "nom": "Serena Capital"
+    }
+   ],
+   "detail": "Souscriptions jusqu’au 17 décembre 2026, réservées aux apports-cessions réalisés avant le 21 février 2026",
+   "regime": "ancien_seulement",
+   "source": "Document commercial Serena Capital, T3 2026 (reçu par la rédaction)",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": "2026-12-17",
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Food Invest III",
+   "maisons": [
+    {
+     "slug": "elevation-capital-partners",
+     "nom": "Elevation Capital Partners"
+    }
+   ],
+   "detail": "Agroalimentaire, ouvert, ticket 100 000 €, la note fiscale du gestionnaire décrit encore les règles d’avant 2026",
+   "regime": "non_precise",
+   "source": "https://elvest.fr/capital-investissement/private-equity-thematique/fpci-food-invest-iii",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Founders Future Conviction Entrepreneurs (FFCE)",
+   "maisons": [
+    {
+     "slug": "founders-future-capital-partners",
+     "nom": "Founders Future Capital Partners"
+    }
+   ],
+   "detail": "Ticket 100 000 €, le gestionnaire décrit encore les règles d’avant 2026",
+   "regime": "non_precise",
+   "source": "https://www.foundersfuture.com/en/blog/guide-complet-150-0-b-ter-pour-les-entrepreneurs-en-cession",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Hotels Premium II",
+   "maisons": [
+    {
+     "slug": "extendam",
+     "nom": "Extendam"
+    }
+   ],
+   "detail": "Hôtellerie murs et fonds, ouvert jusqu’au 30 juin 2027, ticket 100 000 €",
+   "regime": "non_precise",
+   "source": "https://extendam.com/fr/investir/fonds/hotels-premium/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": "2027-06-30",
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Isatis Patrimoine Entrepreneurs",
+   "maisons": [
+    {
+     "slug": "isatis-capital",
+     "nom": "Isatis Capital"
+    }
+   ],
+   "detail": "Ouvert à la souscription",
+   "regime": "non_precise",
+   "source": "https://isatis-capital.fr/nos-fonds/isatis-patrimoine-entrepreneurs",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Jerikho Value Added 3",
+   "maisons": [
+    {
+     "slug": "jerikho-im",
+     "nom": "Jerikho IM"
+    },
+    {
+     "slug": "tygrow",
+     "nom": "TYGROW"
+    }
+   ],
+   "detail": "Délai de souscription au 1er octobre 2027 · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026 · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
+   "regime": "non_precise",
+   "source": "https://www.ramify.fr/private-equity/meilleurs-fonds (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-22",
+   "cloture": "2027-10-01",
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI LF Value Add Sélection",
+   "maisons": [
+    {
+     "slug": "la-francaise-real-estate-managers",
+     "nom": "LA FRANCAISE REAL ESTATE MANAGERS"
+    }
+   ],
+   "detail": "Ticket 500 000 €, limité par le gestionnaire aux remplois nés avant le 21 février 2026",
+   "regime": "ancien_seulement",
+   "source": "https://www.cic.fr/telechargements/cicbp/brochure-commerciale-lf-value-add-selection.pdf",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 500000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI NextStage Capital Entrepreneur III",
+   "maisons": [
+    {
+     "slug": "nextstage-am",
+     "nom": "NextStage AM"
+    }
+   ],
+   "detail": "Ticket 100 000 €, période de souscription initiale d’un an à compter de juin 2024 (prolongeable), ouverture actuelle à confirmer auprès du gestionnaire",
+   "regime": "non_precise",
+   "source": "https://nextstage-am.com/fonds/fpci-nextstage-capital-entrepreneur-lll/",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Occidev Impacts",
+   "maisons": [
+    {
+     "slug": "occte",
+     "nom": "Occte"
+    }
+   ],
+   "detail": "Statut actuel non publié",
+   "regime": "non_precise",
+   "source": "https://occte.fr/occidev/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI OneRagtime Paragon",
+   "maisons": [
+    {
+     "slug": "oneragtime-sas",
+     "nom": "OneRagtime SAS"
+    }
+   ],
+   "detail": "Ouvert, ticket 500 000 €, gestionnaire : reste éligible après la loi de finances 2026",
+   "regime": "nouveau_compatible",
+   "source": "https://www.oneragtime.com/fr/stories/apport-cession-article-150-0-b-ter-2026-the-right-time-to-invest-in-our-oneragtime-rhapsody-iii-and-oneragtime-paragon-funds",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 500000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI OneRagtime Rhapsody III",
+   "maisons": [
+    {
+     "slug": "oneragtime-sas",
+     "nom": "OneRagtime SAS"
+    }
+   ],
+   "detail": "Ticket 200 000 €, gestionnaire : reste éligible au dispositif 2026",
+   "regime": "nouveau_compatible",
+   "source": "https://www.oneragtime.com/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 200000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI PERIAL Next Value 1",
+   "maisons": [
+    {
+     "slug": "perial-asset-management",
+     "nom": "PERIAL ASSET MANAGEMENT"
+    }
+   ],
+   "detail": "Fermé à la commercialisation depuis le 20 novembre 2026 · Ticket 30 000 € (investisseurs avertis) ou 100 000 € (professionnels), présenté par PERIAL comme éligible au titre de l’ancien régime",
+   "regime": "ancien_seulement",
+   "source": "https://www.perial.com/groupe-perial/actualites/pnv1-cession-beffroy",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": "2026-11-20",
+   "ticket": 30000,
+   "statut": "ferme",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI PERIAL Suites Value",
+   "maisons": [
+    {
+     "slug": "perial-asset-management",
+     "nom": "PERIAL ASSET MANAGEMENT"
+    }
+   ],
+   "detail": "Suites hôtelières à Paris, lancé le 23 septembre 2026, ticket 30 000 € (investisseurs avertis) ou 100 000 € (professionnels), présenté par PERIAL comme solution de remploi sous réserve du respect des conditions réglementaires",
+   "regime": "non_precise",
+   "source": "https://www.perial.com/groupe-perial/actualites/perial-am-lance-psv",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 30000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "FPCI Wenova Transition",
+   "maisons": [
+    {
+     "slug": "wenova-asset-management",
+     "nom": "WENOVA ASSET MANAGEMENT"
+    }
+   ],
+   "detail": "ELTIF, ouvert, ticket 2 500 € (part A1) · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.wenova-am.com/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 2500,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "Immo Remploi 1",
+   "maisons": [
+    {
+     "slug": "sogenial-immobilier",
+     "nom": "SOGENIAL IMMOBILIER"
+    }
+   ],
+   "detail": "Fonds immobilier value-added, ticket 100 000 €, statut non publié · Activité de marchand de biens, exclue pour les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.sogenial.fr/actualites/cp-sogenial-immobilier-presente-immo-remploi-1-son-fonds-de-capitalisation-innovant-eligible-au-dispositif-150-0-b-ter/",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SAS France Valley Foncière Europe",
+   "maisons": [
+    {
+     "slug": "france-valley",
+     "nom": "France Valley"
+    }
+   ],
+   "detail": "Ticket indicatif 107 090 € (source tierce), présentée par le gestionnaire comme « pouvant être éligible » ; rien de publié sur les cessions depuis le 21/02/2026",
+   "regime": "non_precise",
+   "source": "https://www.france-valley.com/besoin-apport-cession",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 107090,
+   "statut": "non_publie",
+   "type": "societe"
+  },
+  {
+   "fonds": "SCA France Valley Bourgogne Excellence I",
+   "type": "societe",
+   "detail": "Société en commandite par actions qui détient des vignes en Bourgogne. Un distributeur la présente en collecte et mentionne l’apport-cession, avec un minimum de 5 000 € : statut, minimum et régime à confirmer auprès de France Valley. Relevé du distributeur daté du 19 février 2026, avant l’entrée en vigueur des règles 2026.",
+   "regime": "non_precise",
+   "source": "https://cleerly.fr/defiscalisation/france-valley (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-12-18",
+   "maisons": [
+    {
+     "slug": "france-valley",
+     "nom": "France Valley"
+    }
+   ],
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie"
+  },
+  {
+   "fonds": "SCA Vatel Remploi",
+   "maisons": [
+    {
+     "slug": "vatel-capital",
+     "nom": "VATEL CAPITAL"
+    }
+   ],
+   "detail": "Souscription à tout moment, minimum 100 000 €. Vatel Capital écrit dans sa lettre du 31 mars 2026 que la solution reste éligible pour les opérations postérieures à la loi de finances 2026, avec 5 ans de détention",
+   "regime": "les_deux",
+   "source": "https://www.vatelcapital.com/wp-content/uploads/2026/04/26-03-31-Lettre_Vatel-Remploi-T1-2026-.pdf",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "societe"
+  },
+  {
+   "fonds": "SLP Access Hotel 250",
+   "maisons": [
+    {
+     "slug": "balestra",
+     "nom": "BALESTRA"
+    }
+   ],
+   "detail": "Hôtellerie, ouvert, ticket 100 000 €",
+   "regime": "non_precise",
+   "source": "https://www.clubpatrimoine.com/partenaires/balestra",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP Arkanum II",
+   "maisons": [
+    {
+     "slug": "arkanum-partners",
+     "nom": "Arkanum Partners"
+    },
+    {
+     "slug": "tygrow",
+     "nom": "TYGROW"
+    }
+   ],
+   "detail": "Géré par Tygrow avec l’équipe d’Arkanum Partners, décrit comme bientôt entièrement déployé, ouverture aux souscriptions non confirmée ; Arkanum III, lancé en avril 2026, est un fonds distinct géré par FundPartner AM",
+   "regime": "non_precise",
+   "source": "https://arkanum-partners.com/arkanum-ii-optimisez-la-situation-fiscale-de-vos-clients-personnes-morales-150-o-b-ter-mais-aussi-particuliers-ir-pme/",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP Arkanum III",
+   "maisons": [
+    {
+     "slug": "arkanum-partners",
+     "nom": "Arkanum Partners"
+    }
+   ],
+   "detail": "Géré par FundPartner AM sur les conseils d’Arkanum Partners, levée en cours, ticket 100 000 €",
+   "regime": "non_precise",
+   "source": "https://www.arkanum.fr/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP Hô/Territoires",
+   "maisons": [
+    {
+     "slug": "magellim-reim",
+     "nom": "MAGELLIM REIM"
+    }
+   ],
+   "detail": "Hôtellerie, ticket 100 000 €, statut actuel non publié",
+   "regime": "non_precise",
+   "source": "https://pierrepapier.fr/wp-content/uploads/2024/06/2024_06_18_GROUPE_MAGELLIM_SLP_LANCEMENT.pdf",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP June Opportunity",
+   "maisons": [
+    {
+     "slug": "june-real-estate-investment-management",
+     "nom": "JUNE REAL ESTATE INVESTMENT MANAGEMENT"
+    }
+   ],
+   "detail": "ELTIF ouvert, réservé par le gestionnaire aux holdings ayant cédé avant le 21 février 2026",
+   "regime": "ancien_seulement",
+   "source": "https://june-opportunity.fr/",
+   "verdict": "publier",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "ouvert",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP Mirova Impact Life Essentials",
+   "maisons": [
+    {
+     "slug": "jolt-capital",
+     "nom": "Jolt Capital"
+    },
+    {
+     "slug": "mirova",
+     "nom": "Mirova"
+    }
+   ],
+   "detail": "Reprise de l’activité de capital-investissement de Mirova annoncée par Jolt Capital le 2 octobre 2026, ticket 100 000 €, statut de souscription non publié · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
+   "regime": "non_precise",
+   "source": "https://www.goodvest.fr/blog/isr/avis-mirova-life-impact-essential (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP ODDO BHF Opportunités Stratégiques",
+   "maisons": [
+    {
+     "slug": "oddo-bhf",
+     "nom": "Oddo BHF"
+    }
+   ],
+   "detail": "Statut non publié, ticket 100 000 € · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
+   "regime": "non_precise",
+   "source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/oddo-bhf-opportunites-strategiques (distributeur)",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": 100000,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "SLP Smart Infra Remploi",
+   "maisons": [
+    {
+     "slug": "andera-partners",
+     "nom": "Andera Partners"
+    }
+   ],
+   "detail": "Nourricier d’Andera Smart Infra 1 · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
+   "regime": "non_precise",
+   "source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/smart-infra-remploi",
+   "verdict": "publier_avec_reserve",
+   "verifie": "2026-11-22",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "fonds"
+  },
+  {
+   "fonds": "Suites hôtelières Welcome Collections",
+   "maisons": [
+    {
+     "slug": "m-capital-partners",
+     "nom": "M CAPITAL PARTNERS"
+    }
+   ],
+   "detail": "Collection « Welcome » de Buildr, plateforme du groupe M Capital, projets hôteliers en direct ; ticket et ouverture non confirmés par la source",
+   "regime": "non_precise",
+   "source": "https://www.clubpatrimoine.com/contenus/tourisme-haut-gamme-paris (interview Vincent Lachêne, M Capital, 05/05/2025)",
+   "verdict": "publier",
+   "verifie": "2026-11-26",
+   "cloture": null,
+   "ferme_le": null,
+   "ticket": null,
+   "statut": "non_publie",
+   "type": "societe"
+  }
+ ],
+ "secondaire": [
+  {
+   "slug": "caplight",
+   "nom": "Caplight",
+   "note": "Données de prix et infrastructure de marché",
+   "role": "Plateforme"
+  },
+  {
+   "slug": "clifton-partners",
+   "nom": "Clifton Partners",
+   "note": "Investissement pour compte propre · Late stage / pré-IPO",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "clipway",
+   "nom": "Clipway",
+   "note": "Secondaire de fonds · Buyout, growth et infrastructures",
+   "role": "Secondaire de fonds"
+  },
+  {
+   "slug": "coller-capital-ltd",
+   "nom": "Coller Capital LTD",
+   "note": "Secondaire de private equity et de crédit",
+   "role": "Secondaire de fonds"
+  },
+  {
+   "slug": "equityzen",
+   "nom": "EquityZen",
+   "note": "Plateforme d’accès aux titres privés late stage",
+   "role": "Plateforme"
+  },
+  {
+   "slug": "fish",
+   "nom": "Fish",
+   "note": "Pré-IPO tech deal par deal · Secondaire et primaire via véhicules dédiés",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "forge-global",
+   "nom": "Forge Global",
+   "note": "Courtage et marché secondaire de titres privés",
+   "role": "Plateforme"
+  },
+  {
+   "slug": "fundora",
+   "nom": "Fundora",
+   "note": "Accès indirect au non coté sous mandat ; stratégies secondaires et pré-IPO historiques, ouverture actuelle à vérifier",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "g-squared",
+   "nom": "G Squared",
+   "note": "Growth et secondaire direct tech",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "giano-capital",
+   "nom": "Giano Capital",
+   "note": "Fonds de secondaire direct · Tech late stage",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "hiive",
+   "nom": "Hiive",
+   "note": "Marché secondaire de titres privés growth / late stage",
+   "role": "Plateforme"
+  },
+  {
+   "slug": "industry-ventures",
+   "nom": "Industry Ventures",
+   "note": "Secondaire venture · Actions et parts de fonds",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "isomer-capital",
+   "nom": "Isomer Capital",
+   "note": "Secondaire venture · Actions et parts de fonds",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "ltv-long-term-value-partners",
+   "nom": "LTV (Long Term Value Partners)",
+   "note": "Accès aux sociétés tech non cotées · Secondaire OTC via véhicules",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "maresquier-partners",
+   "nom": "Maresquier Partners",
+   "note": "Secondaire direct tech · Structuration via véhicules",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "mvp-manhattan-venture-partners",
+   "nom": "MVP Manhattan Venture Partners",
+   "note": "Mid/late stage tech · Fonds, co-investissements et courtage",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "nasdaq-private-market",
+   "nom": "Nasdaq Private Market",
+   "note": "Marché pré-IPO · Programmes de liquidité et données",
+   "role": "Plateforme"
+  },
+  {
+   "slug": "rift-capital",
+   "nom": "Rift Capital",
+   "note": "Secondaire direct tech · Structuration via véhicules",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "rockby",
+   "nom": "Rockby",
+   "note": "Secondaire de portefeuilles · Sociétés tech en croissance",
+   "role": "Secondaire de fonds"
+  },
+  {
+   "slug": "setter-capital",
+   "nom": "Setter Capital",
+   "note": "Conseil en transactions secondaires · Fonds et participations directes",
+   "role": "Secondaire de fonds"
+  },
+  {
+   "slug": "solvo-capital",
+   "nom": "Solvo Capital",
+   "note": "Secondaire PE · Fonds de continuation et opérations GP-led",
+   "role": "Secondaire de fonds"
+  },
+  {
+   "slug": "stableton",
+   "nom": "Stableton",
+   "note": "",
+   "role": ""
+  },
+  {
+   "slug": "swissquote",
+   "nom": "Swissquote",
+   "note": "",
+   "role": ""
+  },
+  {
+   "slug": "tempocap",
+   "nom": "TempoCap",
+   "note": "Growth · Secondaire d’actions et de portefeuilles tech",
+   "role": "Investisseur"
+  },
+  {
+   "slug": "ubs-asset-management",
+   "nom": "UBS Asset Management",
+   "note": "",
+   "role": ""
+  },
+  {
+   "slug": "upscalers",
+   "nom": "Upscalers",
+   "note": "Communauté de co-investissement · Growth, pré-IPO et secondaire",
+   "role": "Accès par véhicule"
+  },
+  {
+   "slug": "zanbato",
+   "nom": "Zanbato",
+   "note": "ZX · Infrastructure de transactions et données pour banques et courtiers",
+   "role": "Plateforme"
+  }
+ ],
+ "reperes": {
+  "fonds-dette": 67,
+  "fonds-pe": 334
+ }
+}

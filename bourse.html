@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Bourse des opportunités · L’Annuaire de l’Exit</title>
+<meta name="description" content="Ce qui est ouvert en ce moment sur les marchés privés, classe d’actifs par classe d’actifs : remploi 150-0 B ter, secondaire et pré-IPO, trésorerie. Dates de clôture, tickets et taux tels que les maisons les publient, avec la source de chaque ligne.">
+<meta property="og:title" content="La Bourse des opportunités · L’Annuaire de l’Exit">
+<meta property="og:description" content="Offres ouvertes, dates de clôture, tickets et taux publiés, classe d’actifs par classe d’actifs. Rien n’est recommandé, tout est daté.">
+<meta property="og:url" content="https://www.exit.club/bourse">
+<link rel="canonical" href="https://www.exit.club/bourse">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,350;9..144,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f3ea; --ink:#14251e; --muted:#5d6b62; --line:#dcdccd;
+  --board:#183c31; --board-2:#1f4a3c; --rule:rgba(238,240,228,.13);
+  --cream:#eef0e4; --dim:#a3b6aa; --open:#86d695; --soon:#f0bd5a; --shut:#d59a8a; --unknown:#8fa39a;
+  --sans:"DM Sans",system-ui,sans-serif; --serif:Fraunces,Georgia,serif; --mono:"DM Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--soon);outline-offset:3px;border-radius:4px}
+.shell{max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding-block:18px;font-size:14px}
+.top a{text-decoration:none}
+.brand{font-family:var(--serif);font-size:20px;letter-spacing:-.01em}
+.brand span{color:var(--muted)}
+.top nav{display:flex;gap:18px;color:var(--muted)}
+.top nav a:hover{color:var(--ink)}
+
+.hero{padding-block:34px 26px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--serif);font-weight:350;font-size:clamp(38px,7vw,72px);line-height:1.02;letter-spacing:-.025em;margin:12px 0 16px}
+.lede{max-width:620px;font-size:17px;color:#33443b}
+.session{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;font-family:var(--mono);font-size:13px}
+.session b{font-weight:500}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live:before{content:"";width:8px;height:8px;border-radius:50%;background:#2f8a4a;box-shadow:0 0 0 4px rgba(47,138,74,.18)}
+
+/* Bandeau défilant : le seul mouvement de la page */
+.tape{background:var(--board);color:var(--cream);overflow:hidden;font-family:var(--mono);font-size:13px;border-block:1px solid #0f2a22}
+.tape-track{display:flex;gap:44px;width:max-content;padding:11px 0;animation:tape 60s linear infinite}
+.tape:hover .tape-track,.tape:focus-within .tape-track{animation-play-state:paused}
+.tape span{white-space:nowrap}
+.tape i{font-style:normal;margin-right:8px}
+.t-soon i{color:var(--soon)}.t-shut i{color:var(--shut)}.t-rate i{color:var(--open)}
+@keyframes tape{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape{overflow-x:auto}.tape-track{animation:none}html{scroll-behavior:auto}}
+
+.classes{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.classes .shell{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.classes a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fffdf7}
+.classes a small{font-family:var(--mono);font-weight:400;color:var(--muted);margin-left:6px}
+.classes a:hover{border-color:var(--ink)}
+
+section.class{padding:44px 0 6px;scroll-margin-top:60px}
+.class-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 24px;margin-bottom:16px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);letter-spacing:-.015em;line-height:1.1}
+.class-head p{color:var(--muted);font-size:14.5px;max-width:560px;margin-top:6px}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{font:500 13px var(--sans);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filters button span{font-family:var(--mono);font-weight:400;opacity:.7}
+
+.board{background:var(--board);color:var(--cream);border-radius:18px;overflow:hidden}
+.b-head,.row>summary{display:grid;grid-template-columns:116px minmax(0,1fr) 190px 92px 110px 82px 18px;gap:14px;align-items:center;padding:13px 20px}
+.b-head{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);background:var(--board-2)}
+.b-head .r,.num{text-align:right}
+.row{border-top:1px solid var(--rule)}
+.row>summary{list-style:none;cursor:pointer}
+.row>summary::-webkit-details-marker{display:none}
+.row>summary:hover{background:rgba(255,255,255,.035)}
+.row[data-s=ferme]>summary .name b,.row[data-s=passe]>summary .name b{color:var(--dim);text-decoration:line-through;text-decoration-thickness:1px}
+.st{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase}
+.st:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+.st.ouvert{color:var(--open)}.st.ferme,.st.passe{color:var(--shut)}.st.non_publie{color:var(--unknown)}
+.name{min-width:0}
+.name b{display:block;font-weight:500;font-size:15.5px;line-height:1.3}
+.name small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
+.name .ty{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);border:1px solid var(--rule);border-radius:4px;padding:1px 6px;margin-right:8px}
+.reg{font-size:12.5px;color:var(--dim)}
+.reg.ok{color:var(--cream)}
+.num{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
+.num.nc{color:var(--unknown)}
+.jj{font-family:var(--mono);font-size:19px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.jj.soon{color:var(--soon)}.jj.none{color:var(--unknown);font-size:14px;font-weight:400}
+.chev{width:8px;height:8px;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg);justify-self:end;transition:transform .15s}
+.row[open] .chev{transform:rotate(-135deg)}
+.more{padding:2px 20px 18px 150px;font-size:14px;color:#d5dccf;max-width:900px}
+.more p+p{margin-top:8px}
+.more .meta{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.more a{text-underline-offset:3px}
+.reserve{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--soon);border:1px solid rgba(240,189,90,.4);border-radius:4px;padding:1px 6px;margin-right:6px}
+.empty{padding:26px 20px;color:var(--dim);font-size:14.5px}
+.legend{font-size:13px;color:var(--muted);margin-top:12px;max-width:820px}
+
+/* Trésorerie */
+.b-head.tr,.row.tr>summary{grid-template-columns:minmax(0,1fr) 170px 120px 118px 18px}
+.rate{font-family:var(--mono);font-size:19px;font-weight:500;text-align:right;white-space:nowrap}
+.rate small{display:block;font-size:11px;font-weight:400;color:var(--dim);letter-spacing:.02em}
+.rate small.old{color:var(--soon)}
+.rate small.q{font-family:var(--sans);font-size:12px;white-space:normal;max-width:190px;margin-left:auto;color:var(--cream);opacity:.8}
+.row.tr .more{padding-left:20px}
+.marks{display:flex;flex-wrap:wrap;gap:8px 26px;padding:13px 20px;font-family:var(--mono);font-size:13px;color:var(--dim);border-top:1px solid var(--rule)}
+.marks b{color:var(--cream);font-weight:500}
+
+/* Secondaire */
+.b-head.se,.row.se{grid-template-columns:minmax(0,1fr) 170px minmax(0,1.4fr) 60px}
+.row.se{display:grid;gap:14px;align-items:center;padding:12px 20px;text-decoration:none}
+.row.se:hover{background:rgba(255,255,255,.035)}
+.row.se .go{font-family:var(--mono);font-size:12px;color:var(--dim);text-align:right}
+.floor{margin-top:14px;border:1px dashed #9aa894;border-radius:18px;padding:22px 22px 24px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:#fffdf7}
+.lock{width:44px;height:44px;border-radius:50%;background:var(--board);display:grid;place-items:center}
+.lock svg{width:18px;height:18px;stroke:var(--cream);fill:none;stroke-width:1.6}
+.floor h3{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:-.01em}
+.floor p{color:var(--muted);font-size:14.5px;margin-top:4px;max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;background:var(--ink);color:var(--paper);white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+
+.soon-panel{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fffdf7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+.soon-panel p{color:var(--muted);font-size:14.5px;max-width:640px}
+.soon-panel b{color:var(--ink)}
+
+.method{margin:56px 0 0;padding:30px 0 20px;border-top:1px solid var(--line);display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px}
+.method h2{font-size:24px}
+.method ul{list-style:none;display:grid;gap:10px;color:#33443b;font-size:15px;max-width:720px}
+.method li{padding-left:18px;position:relative}
+.method li:before{content:"";position:absolute;left:0;top:.62em;width:7px;height:1.5px;background:var(--ink)}
+.legal{display:flex;flex-wrap:wrap;gap:8px 18px;padding:18px 0 40px;font-size:13px;color:var(--muted)}
+
+@media (max-width:860px){
+  .top nav a:not(.keep){display:none}
+  .b-head{display:none}
+  .row>summary{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:13px 16px}
+  .row>summary .name{order:1;flex:1 1 0;min-width:0}
+  .row>summary .jj,.row>summary .rate{order:2;flex:none}
+  .row>summary .jj{font-size:21px}
+  .row>summary .jj.none{font-size:12px}
+  .row>summary .st{order:3}
+  .row>summary .tk{order:4;font-size:12.5px;color:var(--dim)}
+  .row>summary .tk:before{content:"dès ";font-family:var(--sans)}
+  .row>summary .tk.nc:before{content:"ticket "}
+  .row>summary .reg{order:5;flex:1 1 100%;font-size:12.5px}
+  .row>summary .cl,.row>summary .chev{display:none}
+  .row>summary:after{content:"";order:2;flex-basis:100%;height:0}
+  .more{padding:0 16px 16px}
+  .row.tr>summary .reg{flex:0 1 auto;order:3}.row.tr>summary .dispo{order:4}
+  .row.se{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:14px 16px}
+  .row.se .reg{grid-column:1}.row.se .note{grid-column:1;font-size:13px;color:var(--dim)}
+  .row.se .go{grid-column:2;grid-row:1}
+  .floor{grid-template-columns:1fr;gap:12px}
+  .method{grid-template-columns:1fr;gap:12px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#remploi">Aller au tableau</a>
+<header class="shell top">
+  <a class="brand" href="/annuaire">exit<span>.club</span></a>
+  <nav aria-label="Navigation"><a href="/annuaire" class="keep">L’Annuaire de l’Exit</a><a href="/tresorerie">Trésorerie</a><a href="/methodologie">Méthodologie</a></nav>
+</header>
+
+<main>
+<div class="shell hero">
+  <p class="kicker">Marchés privés · tableau de cotation</p>
+  <h1>La Bourse des opportunités.</h1>
+  <p class="lede">Ce qui est ouvert en ce moment, classe d’actifs par classe d’actifs. Dates de clôture, tickets et taux tels que les maisons les publient. Rien n’est recommandé, tout est daté et sourcé.</p>
+  <p class="session" id="session" aria-live="polite"><span class="live">Chargement des relevés…</span></p>
+</div>
+
+<div class="tape" aria-label="Mouvements récents" tabindex="0"><div class="tape-track" id="tape"></div></div>
+
+<div class="classes"><nav class="shell" aria-label="Classes d’actifs">
+  <a href="#remploi">Remploi 150-0 B ter<small id="n-remploi"></small></a>
+  <a href="#secondaire">Secondaire et pré-IPO<small id="n-secondaire"></small></a>
+  <a href="#tresorerie">Trésorerie<small id="n-treso"></small></a>
+  <a href="#dette-pe">Dette privée et private equity</a>
+</nav></div>
+
+<div class="shell">
+
+<section class="class" id="remploi" aria-labelledby="h-remploi">
+  <div class="class-head">
+    <div><h2 id="h-remploi">Remploi 150-0 B ter</h2>
+    <p>Fonds, club deals et sociétés où l’on entre en direct, présentés comme éligibles au remploi après un apport-cession. Les offres ouvertes d’abord, la clôture la plus proche en premier.</p></div>
+    <div class="filters" role="group" aria-label="Filtrer les offres de remploi">
+      <button type="button" data-f="ouvert" aria-pressed="true">Ouvertes<span id="c-ouvert"></span></button>
+      <button type="button" data-f="hors" aria-pressed="false">Hors fonds<span id="c-hors"></span></button>
+      <button type="button" data-f="2026" aria-pressed="false">Cessions 2026</button>
+      <button type="button" data-f="all" aria-pressed="false">Toutes<span id="c-all"></span></button>
+    </div>
+  </div>
+  <div class="board">
+    <div class="b-head" aria-hidden="true"><span>Statut</span><span>Offre</span><span>Régime visé</span><span class="r">Ticket</span><span class="r">Clôture</span><span class="r">Reste</span><span></span></div>
+    <div id="rows-remploi"><p class="empty">Chargement…</p></div>
+  </div>
+  <p class="legend">n.c. : non communiqué par la source. « Non publié » : la source ne dit pas si l’offre est encore ouverte. « Hors fonds » : club deals et sociétés dont on souscrit directement les actions. « Cessions 2026 » : offres que leur gestionnaire présente comme compatibles avec les cessions réalisées depuis le 21 février 2026. L’éligibilité s’apprécie à la souscription, pour chaque opération : voyez un <a href="/annuaire?metier=avocats">avocat fiscaliste</a>.</p>
+</section>
+
+<section class="class" id="secondaire" aria-labelledby="h-secondaire">
+  <div class="class-head"><div><h2 id="h-secondaire">Secondaire et pré-IPO</h2>
+  <p>Les blocs d’actions de sociétés non cotées ne sont pas publics : ils se négocient de gré à gré. En public, les maisons qui y donnent accès. À l’étage membres, les opérations du moment.</p></div>
+    <div class="filters" role="group" aria-label="Filtrer les maisons du secondaire">
+      <button type="button" data-s2="acces" aria-pressed="true">Accès par véhicule</button>
+      <button type="button" data-s2="all" aria-pressed="false">Toutes<span id="c-sec"></span></button>
+    </div></div>
+  <div class="board">
+    <div class="b-head se" aria-hidden="true"><span>Maison</span><span>Rôle</span><span>Ce qu’elle fait</span><span></span></div>
+    <div id="rows-secondaire"><p class="empty">Chargement…</p></div>
+  </div>
+  <div class="floor">
+    <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+    <div><h3>L’étage membres</h3><p>Blocs de secondaire et véhicules dédiés présentés aux membres de l’Exit Club : le nom de la société et quelques faits, jamais de document commercial. Réservé aux membres connectés.</p></div>
+    <div class="cta"><a class="btn" href="https://app.exit.club">Ouvrir l’app</a><a class="btn ghost" href="https://www.exit.club/adherer">Rejoindre le club</a></div>
+  </div>
+  <p class="legend">Le prix d’un titre non coté se compare sur un même titre, une même classe et une même date : voir le <a href="/comparateur-secondaire">comparateur du secondaire</a>.</p>
+</section>
+
+<section class="class" id="tresorerie" aria-labelledby="h-treso">
+  <div class="class-head">
+    <div><h2 id="h-treso">Trésorerie</h2>
+    <p>Où garer le cash entre la cession et le réinvestissement. Taux tels que chaque maison les publie, avec la date du relevé.</p></div>
+    <div class="filters" role="group" aria-label="Trier les produits de trésorerie">
+      <button type="button" data-t="maison" aria-pressed="true">Par maison</button>
+      <button type="button" data-t="taux" aria-pressed="false">Par taux publié</button>
+    </div>
+  </div>
+  <div class="board">
+    <div class="b-head tr" aria-hidden="true"><span>Maison et produit</span><span>Nature</span><span>Disponibilité</span><span class="r">Taux publié</span><span></span></div>
+    <div id="rows-treso"><p class="empty">Chargement…</p></div>
+    <div class="marks" id="marks"></div>
+  </div>
+  <p class="legend">Dépôt bancaire, fonds monétaire et actifs numériques ne portent pas le même risque : le détail, les frais et les protections sont dans le <a href="/tresorerie">comparateur de trésorerie</a>.</p>
+</section>
+
+<section class="class" id="dette-pe" aria-labelledby="h-dette">
+  <div class="class-head"><div><h2 id="h-dette">Dette privée et private equity</h2></div></div>
+  <div class="soon-panel">
+    <p><b>Relevé en préparation.</b> Les fonds ouverts à la souscription seront cotés ici, avec leur date de clôture et leur ticket, dès que chaque ligne aura sa source. En attendant, l’Annuaire référence <b id="n-dette"></b> fonds de dette et <b id="n-pe"></b> fonds de private equity.</p>
+    <div class="cta"><a class="btn ghost" href="/annuaire?metier=fonds-dette">Fonds de dette</a><a class="btn ghost" href="/annuaire?metier=fonds-pe">Private equity</a></div>
+  </div>
+</section>
+
+<section class="method" aria-labelledby="h-methode">
+  <h2 id="h-methode">Comment lire ce tableau</h2>
+  <ul>
+    <li>Chaque ligne vient d’une source publique, donnée dans le détail de la ligne avec la date du relevé. Un chiffre sans source n’est pas affiché.</li>
+    <li>Le non coté n’a pas de cours. Ce qui bouge ici : l’ouverture et la fermeture des offres, les jours qui restent avant une clôture, les taux publiés.</li>
+    <li>Aucun paiement ne fait entrer une offre ni ne change l’ordre des lignes. L’ordre suit la date de clôture ou l’alphabet.</li>
+    <li>Ce tableau informe, il ne conseille pas. Une offre citée n’est ni recommandée ni vérifiée par l’Exit Club ; lisez la documentation du gestionnaire avant toute décision.</li>
+  </ul>
+</section>
+<nav class="legal" aria-label="Informations légales"><a href="/methodologie">Méthodologie</a><a href="/tarifs">Tarifs</a><a href="/confidentialite">Confidentialité</a><a href="/cgu">CGU et mentions légales</a></nav>
+</div>
+</main>
+
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const parisToday = () => { const p = new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date()); return Date.parse(p+'T00:00:00Z'); };
+const TODAY = parisToday();
+const days = iso => Math.round((Date.parse(iso+'T00:00:00Z') - TODAY) / 86400000);
+const fr = (iso, long) => new Intl.DateTimeFormat('fr-FR', long ? {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'} : {day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'));
+const frShort = iso => new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(iso+'T00:00:00Z'));
+const ticket = n => n == null ? '<span class="num nc tk" title="Non communiqué par la source">n.c.</span>' : '<span class="num tk">'+ (n >= 1000 ? String(Math.round(n/100)/10).replace('.',',') + '\u202fk€' : n + ' €') +'</span>';
+const pct = n => new Intl.NumberFormat('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n)+'\u202f%';
+const REG = {ancien_seulement:['Cessions avant le 21/02/2026',''], nouveau_compatible:['Cessions 2026, selon le gestionnaire','ok'], les_deux:['Avant et après le 21/02/2026','ok'], non_precise:['Régime non précisé','']};
+const STATUS = {ouvert:'Ouvert', ferme:'Fermé', passe:'Clôture passée', non_publie:'Non publié'};
+const link = src => { const m = /^(https?:\/\/\S+)(.*)$/.exec(src || ''); return m ? '<a href="'+esc(m[1])+'" target="_blank" rel="noopener nofollow">'+esc(new URL(m[1]).hostname.replace(/^www\./,''))+' ↗</a>'+esc(m[2]) : esc(src); };
+
+let remploi = [], treso = [], sec = [], filterS = 'acces', filter = 'ouvert', sortT = 'maison';
+
+function state(o) { // statut du jour : une clôture annoncée et dépassée fait sortir l'offre des ouvertes
+  if (o.statut === 'ferme') return 'ferme';
+  if (o.cloture && days(o.cloture) < 0) return 'passe';
+  return o.statut;
+}
+const live = o => state(o) !== 'ferme' && state(o) !== 'passe';
+const TYPE = {fonds:'Fonds', club:'Club deal', societe:'Société en direct'};
+function order(a, b) {
+  const rank = o => { const s = state(o); return s === 'ouvert' ? (o.cloture ? 0 : 1) : s === 'non_publie' ? 2 : 3; };
+  const ra = rank(a), rb = rank(b);
+  if (ra !== rb) return ra - rb;
+  if (ra === 0) return a.cloture.localeCompare(b.cloture) || a.fonds.localeCompare(b.fonds,'fr');
+  if (ra === 3) return (b.ferme_le || b.cloture).localeCompare(a.ferme_le || a.cloture);
+  return a.fonds.localeCompare(b.fonds,'fr');
+}
+function drawRemploi() {
+  const list = remploi.filter(o => filter === 'all' || (filter === 'ouvert' ? state(o) === 'ouvert' : filter === 'hors' ? o.type !== 'fonds' && live(o) : (o.regime === 'nouveau_compatible' || o.regime === 'les_deux') && state(o) !== 'ferme' && state(o) !== 'passe')).sort(order);
+  $('rows-remploi').innerHTML = list.length ? list.map(o => {
+    const s = state(o), d = o.cloture ? days(o.cloture) : null, end = o.ferme_le || o.cloture;
+    const jj = s === 'ouvert' && d != null ? '<span class="jj'+(d <= 30 ? ' soon' : '')+'" title="Jours avant la clôture annoncée">J-'+d+'</span>'
+      : (s === 'ferme' || s === 'passe') ? '<span class="jj none">clos</span>' : '<span class="jj none" title="Pas de date de clôture publiée">sans date</span>';
+    const [rl, rc] = REG[o.regime] || REG.non_precise;
+    return '<details class="row" data-s="'+s+'"><summary><span class="st '+s+'">'+STATUS[s]+'</span>'
+      +'<span class="name"><b>'+esc(o.fonds)+'</b><small>'+(o.type !== 'fonds' ? '<em class="ty">'+TYPE[o.type]+'</em>' : '')+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span>'
+      +'<span class="reg '+rc+'">'+rl+'</span>'+ticket(o.ticket)
+      +'<span class="num cl'+(end ? '' : ' nc')+'">'+(end ? fr(end) : 'n.c.')+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
+      +'<div class="more"><p>'+(o.verdict === 'publier_avec_reserve' ? '<span class="reserve">Avec réserve</span>' : '')+esc(o.detail)+'</p>'
+      +'<p class="meta">Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
+  }).join('') : '<p class="empty">Aucune offre ne correspond à ce filtre aujourd’hui.</p>';
+}
+function drawTreso() {
+  const list = [...treso].sort((a,b) => sortT === 'taux' ? b.taux_num - a.taux_num || a.maison.localeCompare(b.maison,'fr') : a.maison.localeCompare(b.maison,'fr') || a.produit.localeCompare(b.produit,'fr'));
+  $('rows-treso').innerHTML = list.map(p => { const age = -days(p.taux_date);
+    return '<details class="row tr"><summary><span class="name"><b>'+esc(p.maison)+'</b><small>'+esc(p.produit)+'</small></span>'
+      +'<span class="reg">'+esc(p.nature)+'</span><span class="reg dispo">'+(p.dispo_code === 'libre' ? 'Disponible' : 'Bloqué')+'</span>'
+      +'<span class="rate">'+pct(p.taux_num)+(/^\d+(,\d+)? %$/.test(p.taux) ? '' : '<small class="q">'+esc(p.taux)+'</small>')+'<small class="'+(age > 30 ? 'old' : '')+'">relevé le '+frShort(p.taux_date)+'</small></span><span class="chev" aria-hidden="true"></span></summary>'
+      +'<div class="more"><p>'+esc(p.nature_detail)+'. Taux : '+esc(p.taux_type)+'. '+esc(p.dispo)+'.</p><p>'+esc(p.protection)+'</p>'
+      +'<p class="meta">Source : '+link(p.source)+' · relevé le '+fr(p.taux_date)+(age > 30 ? ' · relevé de plus de 30 jours, à vérifier à la source' : '')+' · <a href="/f/'+esc(p.slug)+'">Fiche '+esc(p.maison)+'</a></p></div></details>'; }).join('');
+}
+function drawSec() {
+  $('rows-secondaire').innerHTML = sec.filter(h => filterS === 'all' || h.role === 'Accès par véhicule').map(h => '<a class="row se" href="/f/'+esc(h.slug)+'"><span class="name"><b>'+esc(h.nom)+'</b></span><span class="reg">'+esc(h.role)+'</span><span class="reg note">'+esc(h.note)+'</span><span class="go">Fiche →</span></a>').join('');
+}
+function tape(sec, reperes) {
+  const ev = [];
+  remploi.filter(o => state(o) === 'ouvert' && o.cloture && days(o.cloture) <= 200).sort(order).forEach(o => ev.push('<span class="t-soon"><i>J-'+days(o.cloture)+'</i>'+esc(o.fonds)+' · clôture le '+frShort(o.cloture)+'</span>'));
+  remploi.filter(o => { const s = state(o), e = o.ferme_le || o.cloture; return (s === 'ferme' || s === 'passe') && e && -days(e) <= 45; }).forEach(o => ev.push('<span class="t-shut"><i>CLOS</i>'+esc(o.fonds)+' · '+frShort(o.ferme_le || o.cloture)+'</span>'));
+  treso.filter(p => -days(p.taux_date) <= 3).forEach(p => ev.push('<span class="t-rate"><i>'+esc(p.taux)+'</i>'+esc(p.maison+' · '+p.produit)+'</span>'));
+  (reperes || []).forEach(r => ev.push('<span class="t-rate"><i>'+esc(r.valeur)+'</i>'+esc(r.libelle)+'</span>'));
+  $('tape').innerHTML = ev.concat(ev).join('');
+}
+function session() {
+  const open = remploi.filter(o => state(o) === 'ouvert'), dated = open.filter(o => o.cloture), next = dated.sort(order)[0];
+  $('session').innerHTML = '<span class="live">Séance du '+new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'}).format(new Date())+'</span>'
+    +'<span><b>'+open.length+'</b> offres de remploi ouvertes sur '+remploi.length+'</span>'
+    +(next ? '<span>prochaine clôture dans <b>'+days(next.cloture)+' jours</b></span>' : '')
+    +'<span><b>'+treso.length+'</b> taux de trésorerie suivis</span>';
+}
+document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawRemploi(); }));
+document.querySelectorAll('[data-s2]').forEach(b => b.addEventListener('click', () => { filterS = b.dataset.s2; document.querySelectorAll('[data-s2]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawSec(); }));
+document.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => { sortT = b.dataset.t; document.querySelectorAll('[data-s2]').forEach(b => b.addEventListener('click', () => { filterS = b.dataset.s2; document.querySelectorAll('[data-s2]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawSec(); }));
+document.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTreso(); }));
+
+Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch('/tresorerie.json',{cache:'no-cache'}).then(r => r.json())]).then(([b, t]) => {
+  remploi = b.remploi; treso = t.produits;
+  drawRemploi(); drawTreso();
+  sec = b.secondaire; drawSec();
+  $('c-ouvert').textContent = ' ' + remploi.filter(o => state(o) === 'ouvert').length; $('c-all').textContent = ' ' + remploi.length; $('c-hors').textContent = ' ' + remploi.filter(o => o.type !== 'fonds' && live(o)).length; $('c-sec').textContent = ' ' + sec.length;
+  $('marks').innerHTML = (t.reperes || []).map(r => '<span>'+esc(r.libelle)+' <b>'+esc(r.valeur)+'</b> · '+esc(r.detail)+'</span>').join('');
+  $('n-remploi').textContent = remploi.length; $('n-secondaire').textContent = b.secondaire.length; $('n-treso').textContent = treso.length;
+  $('n-dette').textContent = b.reperes['fonds-dette']; $('n-pe').textContent = b.reperes['fonds-pe'];
+  tape(b.secondaire, t.reperes); session();
+}).catch(() => { $('session').innerHTML = '<span>Relevés indisponibles pour le moment. Rechargez la page.</span>'; document.querySelectorAll('.empty').forEach(e => e.textContent = 'Relevés indisponibles.'); });
+})();
+</script>
+</body>
+</html>
