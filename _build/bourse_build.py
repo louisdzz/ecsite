@@ -83,13 +83,21 @@ def main():
                    "role": roles.get(h.get("secondaryRole"), "Secondaire de fonds" if "secondaire-fonds" in h["categories"] else "")}
                   for h in data["houses"] if {"secondaire", "secondaire-fonds"} & set(h["categories"])]
     secondaire.sort(key=lambda h: h["nom"].lower())
+    # dette privée et private equity : relevé à la main, une source par ligne
+    noms = {h["slug"]: h["name"] for h in data["houses"]}
+    dette_pe = []
+    for f in json.load(open(os.path.join(ROOT, "_build", "bourse_dette_pe.json"), encoding="utf-8"))["fonds"]:
+        assert f["classe"] in ("dette", "pe") and f["source"].startswith("https://") and f["verifie"], f["fonds"]
+        f["maisons"] = [{"slug": s, "nom": noms[s]} for s in f["maisons"]]
+        dette_pe.append(f)
+    dette_pe.sort(key=lambda f: f["fonds"].lower())
     compte = lambda c: sum(1 for h in data["houses"] if c in h["categories"])
     out = {"version": 1,
            "note": "Dérivé de data.json par _build/bourse_build.py. Ne pas modifier à la main.",
-           "remploi": remploi, "secondaire": secondaire,
+           "remploi": remploi, "secondaire": secondaire, "dette_pe": dette_pe,
            "reperes": {"fonds-dette": compte("fonds-dette"), "fonds-pe": compte("fonds-pe")}}
     json.dump(out, open(os.path.join(ROOT, "bourse.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(len(remploi), "offres de remploi,", len(secondaire), "maisons de secondaire")
+    print(len(remploi), "offres de remploi,", len(secondaire), "maisons de secondaire,", len(dette_pe), "fonds dette et PE")
     for o in remploi:
         print(f'{o["statut"]:11}{o["type"]:8}{o["cloture"] or o["ferme_le"] or "-":11}{str(o["ticket"] or "-"):>8}  {o["fonds"]}')
 

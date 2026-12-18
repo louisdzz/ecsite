@@ -89,6 +89,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .num{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
 .num.nc{color:var(--unknown)}
 .jj{font-family:var(--mono);font-size:19px;font-weight:500;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.jj.mo{font-size:14px;font-weight:400}
 .jj.soon{color:var(--soon)}.jj.none{color:var(--unknown);font-size:14px;font-weight:400}
 .chev{width:8px;height:8px;border-right:1.5px solid var(--dim);border-bottom:1.5px solid var(--dim);transform:rotate(45deg);justify-self:end;transition:transform .15s}
 .row[open] .chev{transform:rotate(-135deg)}
@@ -143,6 +144,8 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
   .row>summary .jj,.row>summary .rate{order:2;flex:none}
   .row>summary .jj{font-size:21px}
   .row>summary .jj.none{font-size:12px}
+  .row>summary .jj.mo{font-size:15px}
+  .row>summary .tk.zero:before{content:""}
   .row>summary .st{order:3}
   .row>summary .tk{order:4;font-size:12.5px;color:var(--dim)}
   .row>summary .tk:before{content:"dès ";font-family:var(--sans)}
@@ -181,7 +184,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
   <a href="#remploi">Remploi 150-0 B ter<small id="n-remploi"></small></a>
   <a href="#secondaire">Secondaire et pré-IPO<small id="n-secondaire"></small></a>
   <a href="#tresorerie">Trésorerie<small id="n-treso"></small></a>
-  <a href="#dette-pe">Dette privée et private equity</a>
+  <a href="#dette-pe">Dette privée et private equity<small id="n-dpe"></small></a>
 </nav></div>
 
 <div class="shell">
@@ -241,11 +244,20 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 </section>
 
 <section class="class" id="dette-pe" aria-labelledby="h-dette">
-  <div class="class-head"><div><h2 id="h-dette">Dette privée et private equity</h2></div></div>
-  <div class="soon-panel">
-    <p><b>Relevé en préparation.</b> Les fonds ouverts à la souscription seront cotés ici, avec leur date de clôture et leur ticket, dès que chaque ligne aura sa source. En attendant, l’Annuaire référence <b id="n-dette"></b> fonds de dette et <b id="n-pe"></b> fonds de private equity.</p>
-    <div class="cta"><a class="btn ghost" href="/annuaire?metier=fonds-dette">Fonds de dette</a><a class="btn ghost" href="/annuaire?metier=fonds-pe">Private equity</a></div>
+  <div class="class-head">
+    <div><h2 id="h-dette">Dette privée et private equity</h2>
+    <p>Les fonds ouverts à la souscription pour un investisseur privé, avec leur ticket et la fin de leur levée. La clôture la plus proche en premier, les fonds ouverts en continu ensuite.</p></div>
+    <div class="filters" role="group" aria-label="Filtrer les fonds">
+      <button type="button" data-d="all" aria-pressed="true">Tous<span id="c-dall"></span></button>
+      <button type="button" data-d="dette" aria-pressed="false">Dette privée<span id="c-ddette"></span></button>
+      <button type="button" data-d="pe" aria-pressed="false">Private equity<span id="c-dpe"></span></button>
+    </div>
   </div>
+  <div class="board">
+    <div class="b-head" aria-hidden="true"><span>Statut</span><span>Fonds</span><span>Classe</span><span class="r">Ticket</span><span class="r">Clôture</span><span class="r">Reste</span><span></span></div>
+    <div id="rows-dpe"><p class="empty">Chargement…</p></div>
+  </div>
+  <p class="legend">Premier relevé du 18 décembre 2026 : il ne couvre pas encore tous les fonds du marché. Quand la source ne donne qu’un mois de clôture, le mois est affiché sans décompte de jours. « En continu » : fonds sans date de clôture (evergreen). L’Annuaire référence par ailleurs <a href="/annuaire?metier=fonds-dette"><b id="n-dette"></b> fonds de dette</a> et <a href="/annuaire?metier=fonds-pe"><b id="n-pe"></b> fonds de private equity</a>.</p>
 </section>
 
 <section class="method" aria-labelledby="h-methode">
@@ -277,7 +289,7 @@ const REG = {ancien_seulement:['Cessions avant le 21/02/2026',''], nouveau_compa
 const STATUS = {ouvert:'Ouvert', ferme:'Fermé', passe:'Clôture passée', non_publie:'Non publié'};
 const link = src => { const m = /^(https?:\/\/\S+)(.*)$/.exec(src || ''); return m ? '<a href="'+esc(m[1])+'" target="_blank" rel="noopener nofollow">'+esc(new URL(m[1]).hostname.replace(/^www\./,''))+' ↗</a>'+esc(m[2]) : esc(src); };
 
-let remploi = [], treso = [], sec = [], filterS = 'acces', filter = 'ouvert', sortT = 'maison';
+let remploi = [], treso = [], sec = [], dpe = [], filterS = 'acces', filter = 'ouvert', filterD = 'all', sortT = 'maison';
 
 function state(o) { // statut du jour : une clôture annoncée et dépassée fait sortir l'offre des ouvertes
   if (o.statut === 'ferme') return 'ferme';
@@ -309,6 +321,35 @@ function drawRemploi() {
       +'<p class="meta">Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
   }).join('') : '<p class="empty">Aucune offre ne correspond à ce filtre aujourd’hui.</p>';
 }
+const CLASSE = {dette:'Dette privée', pe:'Private equity'};
+const frMonth = m => new Intl.DateTimeFormat('fr-FR',{month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-01T00:00:00Z'));
+const endD = o => o.cloture || (o.cloture_mois ? new Date(Date.UTC(+o.cloture_mois.slice(0,4), +o.cloture_mois.slice(5,7), 0)).toISOString().slice(0,10) : null);
+const stateD = o => { const e = endD(o); return e && days(e) < 0 ? 'passe' : 'ouvert'; };
+function orderD(a, b) {
+  const sa = stateD(a) === 'passe', sb = stateD(b) === 'passe';
+  if (sa !== sb) return sa - sb;
+  const ea = endD(a), eb = endD(b);
+  if (!!ea !== !!eb) return ea ? -1 : 1;
+  return (ea && ea.localeCompare(eb)) || a.fonds.localeCompare(b.fonds,'fr');
+}
+function drawDpe() {
+  const list = dpe.filter(o => filterD === 'all' || o.classe === filterD).sort(orderD);
+  $('rows-dpe').innerHTML = list.map(o => {
+    const s = stateD(o), d = o.cloture ? days(o.cloture) : null;
+    const jj = s === 'passe' ? '<span class="jj none">clos</span>'
+      : d != null ? '<span class="jj'+(d <= 30 ? ' soon' : '')+'" title="Jours avant la clôture annoncée">J-'+d+'</span>'
+      : o.cloture_mois ? '<span class="jj mo" title="La source donne le mois, pas le jour">'+frMonth(o.cloture_mois)+'</span>'
+      : o.continu ? '<span class="jj none">en continu</span>' : '<span class="jj none" title="Pas de date de clôture publiée">sans date</span>';
+    const cl = o.cloture ? fr(o.cloture) : o.cloture_mois ? frMonth(o.cloture_mois) : o.continu ? 'en continu' : 'n.c.';
+    const tk = o.ticket === 0 ? '<span class="num tk zero">sans min.</span>' : ticket(o.ticket);
+    return '<details class="row" data-s="'+s+'"><summary><span class="st '+s+'">'+STATUS[s]+'</span>'
+      +'<span class="name"><b>'+esc(o.fonds)+'</b><small>'+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span>'
+      +'<span class="reg">'+CLASSE[o.classe]+(o.strategie && o.strategie !== CLASSE[o.classe] ? ' · '+esc(o.strategie) : '')+'</span>'+tk
+      +'<span class="num cl'+(o.cloture || o.cloture_mois ? '' : ' nc')+'">'+cl+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
+      +'<div class="more"><p>'+(o.verdict === 'publier_avec_reserve' ? '<span class="reserve">Avec réserve</span>' : '')+esc(o.detail)+'</p>'
+      +'<p class="meta">Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
+  }).join('') || '<p class="empty">Aucun fonds ne correspond à ce filtre aujourd’hui.</p>';
+}
 function drawTreso() {
   const list = [...treso].sort((a,b) => sortT === 'taux' ? b.taux_num - a.taux_num || a.maison.localeCompare(b.maison,'fr') : a.maison.localeCompare(b.maison,'fr') || a.produit.localeCompare(b.produit,'fr'));
   $('rows-treso').innerHTML = list.map(p => { const age = -days(p.taux_date);
@@ -325,6 +366,7 @@ function tape(sec, reperes) {
   const ev = [];
   remploi.filter(o => state(o) === 'ouvert' && o.cloture && days(o.cloture) <= 200).sort(order).forEach(o => ev.push('<span class="t-soon"><i>J-'+days(o.cloture)+'</i>'+esc(o.fonds)+' · clôture le '+frShort(o.cloture)+'</span>'));
   remploi.filter(o => { const s = state(o), e = o.ferme_le || o.cloture; return (s === 'ferme' || s === 'passe') && e && -days(e) <= 45; }).forEach(o => ev.push('<span class="t-shut"><i>CLOS</i>'+esc(o.fonds)+' · '+frShort(o.ferme_le || o.cloture)+'</span>'));
+  dpe.filter(o => o.cloture && days(o.cloture) >= 0 && days(o.cloture) <= 200).sort(orderD).forEach(o => ev.push('<span class="t-soon"><i>J-'+days(o.cloture)+'</i>'+esc(o.fonds)+' · clôture le '+frShort(o.cloture)+'</span>'));
   treso.filter(p => -days(p.taux_date) <= 3).forEach(p => ev.push('<span class="t-rate"><i>'+esc(p.taux)+'</i>'+esc(p.maison+' · '+p.produit)+'</span>'));
   (reperes || []).forEach(r => ev.push('<span class="t-rate"><i>'+esc(r.valeur)+'</i>'+esc(r.libelle)+'</span>'));
   $('tape').innerHTML = ev.concat(ev).join('');
@@ -334,21 +376,24 @@ function session() {
   $('session').innerHTML = '<span class="live">Séance du '+new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Paris'}).format(new Date())+'</span>'
     +'<span><b>'+open.length+'</b> offres de remploi ouvertes sur '+remploi.length+'</span>'
     +(next ? '<span>prochaine clôture dans <b>'+days(next.cloture)+' jours</b></span>' : '')
+    +'<span><b>'+dpe.filter(o => stateD(o) === 'ouvert').length+'</b> fonds de dette et de private equity ouverts</span>'
     +'<span><b>'+treso.length+'</b> taux de trésorerie suivis</span>';
 }
 document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawRemploi(); }));
 document.querySelectorAll('[data-s2]').forEach(b => b.addEventListener('click', () => { filterS = b.dataset.s2; document.querySelectorAll('[data-s2]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawSec(); }));
-document.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => { sortT = b.dataset.t; document.querySelectorAll('[data-s2]').forEach(b => b.addEventListener('click', () => { filterS = b.dataset.s2; document.querySelectorAll('[data-s2]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawSec(); }));
-document.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTreso(); }));
+document.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => { sortT = b.dataset.t; document.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTreso(); }));
+document.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { filterD = b.dataset.d; document.querySelectorAll('[data-d]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawDpe(); }));
 
 Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch('/tresorerie.json',{cache:'no-cache'}).then(r => r.json())]).then(([b, t]) => {
   remploi = b.remploi; treso = t.produits;
   drawRemploi(); drawTreso();
   sec = b.secondaire; drawSec();
+  dpe = b.dette_pe || []; drawDpe();
+  $('c-dall').textContent = ' ' + dpe.length; $('c-ddette').textContent = ' ' + dpe.filter(o => o.classe === 'dette').length; $('c-dpe').textContent = ' ' + dpe.filter(o => o.classe === 'pe').length;
   $('c-ouvert').textContent = ' ' + remploi.filter(o => state(o) === 'ouvert').length; $('c-all').textContent = ' ' + remploi.length; $('c-hors').textContent = ' ' + remploi.filter(o => o.type !== 'fonds' && live(o)).length; $('c-sec').textContent = ' ' + sec.length;
   $('marks').innerHTML = (t.reperes || []).map(r => '<span>'+esc(r.libelle)+' <b>'+esc(r.valeur)+'</b> · '+esc(r.detail)+'</span>').join('');
   $('n-remploi').textContent = remploi.length; $('n-secondaire').textContent = b.secondaire.length; $('n-treso').textContent = treso.length;
-  $('n-dette').textContent = b.reperes['fonds-dette']; $('n-pe').textContent = b.reperes['fonds-pe'];
+  $('n-dpe').textContent = dpe.length; $('n-dette').textContent = b.reperes['fonds-dette']; $('n-pe').textContent = b.reperes['fonds-pe'];
   tape(b.secondaire, t.reperes); session();
 }).catch(() => { $('session').innerHTML = '<span>Relevés indisponibles pour le moment. Rechargez la page.</span>'; document.querySelectorAll('.empty').forEach(e => e.textContent = 'Relevés indisponibles.'); });
 })();

@@ -996,6 +996,347 @@
    "role": "Plateforme"
   }
  ],
+ "dette_pe": [
+  {
+   "fonds": "Altaroc Odyssey 2026 SLP",
+   "classe": "pe",
+   "strategie": "Fonds de fonds",
+   "maisons": [
+    {
+     "slug": "altaroc",
+     "nom": "Altaroc"
+    }
+   ],
+   "ticket": 100000,
+   "cloture": "2027-03-31",
+   "detail": "Sixième millésime de la gamme Odyssey. Commercialisation du 27/04/2026 au 31/03/2027 selon Altaroc. Durée annoncée : 10 ans.",
+   "source": "https://www.altaroc.pe/millesimes/odyssey-2026",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Blue Owl GP Stakes Strategy",
+   "classe": "pe",
+   "strategie": "GP stakes",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2027-03",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Blue Owl Capital. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Carmignac ELTIF Evergreen",
+   "classe": "pe",
+   "strategie": "Private equity",
+   "maisons": [
+    {
+     "slug": "carmignac-gestion",
+     "nom": "CARMIGNAC GESTION"
+    }
+   ],
+   "ticket": 0,
+   "continu": true,
+   "verdict": "publier_avec_reserve",
+   "detail": "Fonds de private equity semi-liquide et ouvert, annoncé sans minimum de souscription. Relevé dans un article de presse du 23/02/2026, pas sur le site de Carmignac : à confirmer à la source.",
+   "source": "https://www.placedelabourse.fr/2026/02/23/carmignac-lance-eltif-evergreen-private-equity/ (presse, 23/02/2026)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Eiffel Private Credit (ELTIF)",
+   "classe": "dette",
+   "strategie": "Dette privée",
+   "maisons": [
+    {
+     "slug": "eiffel-investment-group",
+     "nom": "Eiffel Investment Group"
+    }
+   ],
+   "ticket": 100000,
+   "continu": true,
+   "detail": "Fonds evergreen, sans date de clôture. Valorisation hebdomadaire. Durée de placement recommandée : 5 ans, selon Eiffel Investment Group.",
+   "source": "https://www.eiffel-ig.com/peproducts/eiffel-private-credit-eltif/",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "European MidMarket Opportunities",
+   "classe": "pe",
+   "strategie": "Buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    }
+   ],
+   "ticket": 20000,
+   "cloture_mois": "2027-12",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : PAI Partners, Keensight Capital, Eurazeo et General Atlantic. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPS Peqan Convictions Secondaires",
+   "classe": "pe",
+   "strategie": "Secondaire",
+   "maisons": [
+    {
+     "slug": "peqan",
+     "nom": "Peqan"
+    }
+   ],
+   "ticket": null,
+   "verdict": "publier_avec_reserve",
+   "detail": "Fonds de fonds secondaires (Adams Street, Blackstone, Hollyport), présenté comme ouvert à la souscription. Les distributeurs ne donnent pas le même minimum (10 000 € ou 100 000 €) et un seul annonce une clôture au 31/12/2026 : ticket et date à confirmer auprès de Peqan.",
+   "source": "https://zoominvest.fr/pe/peqan-convictions-secondaires (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Opale Capital Strategies Direct Lending II",
+   "classe": "dette",
+   "strategie": "Direct lending",
+   "maisons": [
+    {
+     "slug": "opale-capital",
+     "nom": "OPALE CAPITAL"
+    }
+   ],
+   "ticket": null,
+   "cloture_mois": "2027-07",
+   "verdict": "publier_avec_reserve",
+   "detail": "Deuxième millésime de direct lending européen (KKR, CVC, Ares et Ture Invest selon Opale Capital). Commercialisation annoncée jusqu'en juillet 2027, avec un closing tous les deux mois. Relevé dans un entretien, pas sur la page du fonds : ticket et date à confirmer auprès d'Opale Capital.",
+   "source": "https://www.clubpatrimoine.com/contenus/gerants-strategies-direct-lending-ii (entretien avec Opale Capital)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Opale Capital Strategies Tactical Credit II",
+   "classe": "dette",
+   "strategie": "Crédit tactique",
+   "maisons": [
+    {
+     "slug": "opale-capital",
+     "nom": "OPALE CAPITAL"
+    }
+   ],
+   "ticket": 100000,
+   "cloture": "2027-02-28",
+   "detail": "Fonds fermé multigérant (Blackstone, Bridgepoint, Neuberger Berman selon Opale Capital). Fin de commercialisation annoncée au 28/02/2027. Maturité annoncée : 8 ans.",
+   "source": "https://www.opalecapital.com/fonds/opale-capital-strategies-tactical-credit-ii",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "PC Feeder 360 Capital",
+   "classe": "pe",
+   "strategie": "Capital innovation",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "360-capital-partners",
+     "nom": "360 Capital Partners"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2028-03",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : 360 Capital. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "PC Feeder Keensight Nova VII",
+   "classe": "pe",
+   "strategie": "Growth buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "keensight-capital",
+     "nom": "Keensight Capital"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2027-06",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Keensight Capital. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "PC Feeder Mérieux Innovation II",
+   "classe": "pe",
+   "strategie": "Innovation",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "merieux-equity-partners",
+     "nom": "Merieux Equity Partners"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2027-02",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Mérieux Equity Partners. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Private Corner Buyout EQT Strategy",
+   "classe": "pe",
+   "strategie": "Buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "eqt-partners-sas",
+     "nom": "EQT Partners SAS"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2027-06",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : EQT. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Private Corner Credit Yield",
+   "classe": "dette",
+   "strategie": "Dette privée",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2026-12",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : CVC et General Atlantic. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Private Corner Secondary Fund 2026",
+   "classe": "pe",
+   "strategie": "Secondaire",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "committed-advisors",
+     "nom": "Committed Advisors"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2027-06",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Committed Advisors. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Private Corner Wealth Buyout 2026",
+   "classe": "pe",
+   "strategie": "Buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "ardian",
+     "nom": "Ardian"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2028-03",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Ardian. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Private Corner Wealth Co-Investment II",
+   "classe": "pe",
+   "strategie": "Co-investissement",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "ardian",
+     "nom": "Ardian"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2028-11",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Ardian. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Tikehau Decarbonization Fund II – Feeder",
+   "classe": "pe",
+   "strategie": "Growth buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    },
+    {
+     "slug": "tikehau-capital",
+     "nom": "Tikehau Capital"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2026-12",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : Tikehau Capital. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Tikehau European Private Credit",
+   "classe": "dette",
+   "strategie": "Dette privée",
+   "maisons": [
+    {
+     "slug": "tikehau-investment-management",
+     "nom": "Tikehau Investment Management"
+    }
+   ],
+   "ticket": 40000,
+   "continu": true,
+   "verdict": "publier_avec_reserve",
+   "detail": "ELTIF evergreen, sans date de clôture. Minimum de 40 000 € et horizon conseillé de 8 ans, relevés chez un distributeur et non sur le site de Tikehau.",
+   "source": "https://www.ramify.fr/avis/tikehau-european-private-credit (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "US MidCap Buyout Strategies",
+   "classe": "pe",
+   "strategie": "Buyout",
+   "maisons": [
+    {
+     "slug": "private-corner",
+     "nom": "Private Corner"
+    }
+   ],
+   "ticket": 100000,
+   "cloture_mois": "2028-03",
+   "detail": "Fonds en cours de levée chez Private Corner. Gérant sous-jacent : une sélection de gérants par Neuberger. Closing final annoncé : mois indiqué, sans jour précis.",
+   "source": "https://private-corner.eu/fonds (page mise à jour le 10/12/2026 ; dates indicatives selon Private Corner)",
+   "verifie": "2026-12-18"
+  }
+ ],
  "reperes": {
   "fonds-dette": 67,
   "fonds-pe": 334
