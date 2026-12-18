@@ -38,6 +38,10 @@
   {
    "maison": "upscalers",
    "classe": "VC / Late stage"
+  },
+  {
+   "maison": "yaday",
+   "classe": "VC / Late stage"
   }
  ],
  "note_membres": "membres : liste de secours, affichée seulement si l'app ne répond pas. La liste vivante vient de app.exit.club/api/deals/vitrine (colonne « Maison » de la base Notion Deals). Seuls le nom de la maison et le type sortent ; jamais le nom de la société visée, ni montant, ni document."
