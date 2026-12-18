@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Bourse des opportunités · L’Annuaire de l’Exit</title>
-<meta name="description" content="Ce qui est ouvert en ce moment sur les marchés privés, classe d’actifs par classe d’actifs : remploi 150-0 B ter, secondaire et pré-IPO, trésorerie. Dates de clôture, tickets et taux tels que les maisons les publient, avec la source de chaque ligne.">
+<meta name="description" content="Ce qui est ouvert en ce moment sur les marchés privés, classe d’actifs par classe d’actifs : secondaire et pré-IPO, remploi 150-0 B ter, trésorerie, dette privée et private equity. Dates de clôture, tickets et taux tels que les maisons les publient, avec la source de chaque ligne.">
 <meta property="og:title" content="La Bourse des opportunités · L’Annuaire de l’Exit">
 <meta property="og:description" content="Offres ouvertes, dates de clôture, tickets et taux publiés, classe d’actifs par classe d’actifs. Rien n’est recommandé, tout est daté.">
 <meta property="og:url" content="https://www.exit.club/bourse">
@@ -126,16 +126,26 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 
 .soon-panel{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fffdf7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
-.mb-rows{grid-column:1/-1;display:grid;gap:8px}
-.mb-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.3fr) auto;gap:14px;align-items:center;padding:13px 16px;border-radius:12px;background:var(--board);color:var(--cream);text-decoration:none}
-.mb-row b{font-weight:500;font-size:15.5px}
-.mb-row .who{display:flex;flex-direction:column;gap:2px}
-.mb-row .who small{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--open)}
-.mb-row .cls{font-size:12.5px;color:var(--dim)}
-.mb-row .mask{display:flex;gap:6px;align-items:center}
-.mb-row .mask i{height:9px;border-radius:5px;background:rgba(255,255,255,.16)}
-.mb-row .go{font-size:13px;white-space:nowrap}
-@media (max-width:860px){.mb-row{grid-template-columns:1fr auto}.mb-row .cls{grid-column:1}.mb-row .mask{grid-column:1/-1;grid-row:3}.mb-row .go{grid-column:2;grid-row:1}}
+.sub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:26px 0 10px}
+.class-head+.sub{margin-top:4px}
+.sub h3{font-family:var(--sans);font-weight:600;font-size:15px;letter-spacing:-.005em}
+.tag-m{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tag-m svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.8}
+.b-head.dl,.row.dl{grid-template-columns:minmax(0,1.1fr) minmax(0,1.25fr) 112px 112px 112px 132px}
+.row.dl{display:grid;gap:14px;align-items:center;padding:15px 20px;text-decoration:none;color:var(--cream)}
+.row.dl:hover{background:rgba(255,255,255,.035)}
+.row.dl .who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.row.dl .who b{font-weight:500;font-size:16px}
+.row.dl .who small{font-size:12.5px;color:var(--dim)}
+.row.dl .c{font-family:var(--mono);font-size:13.5px;min-width:0;white-space:nowrap;overflow:hidden}
+.row.dl .c.nc,.row.dl .c .nc{color:var(--dim)}
+.bl{display:inline-block;filter:blur(4.5px);opacity:.85;letter-spacing:-.06em;user-select:none;-webkit-user-select:none;pointer-events:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.row.dl .go{font-size:13px;text-align:right;white-space:nowrap;color:var(--open)}
+.dl-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:16px 20px;border-top:1px solid var(--rule);background:var(--board-2)}
+.dl-foot p{color:var(--dim);font-size:13px;max-width:640px}
+.btn.inv{background:var(--cream);color:var(--board)}
+.btn.inv.ghost{background:transparent;color:var(--cream);border:1px solid rgba(255,255,255,.4)}
 .soon-panel p{color:var(--muted);font-size:14.5px;max-width:640px}
 .soon-panel b{color:var(--ink)}
 
@@ -169,12 +179,17 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
   .row.se .reg{grid-column:1}.row.se .note{grid-column:1;font-size:13px;color:var(--dim)}
   .row.se .go{grid-column:2;grid-row:1}
   .floor{grid-template-columns:1fr;gap:12px}
+  .row.dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;padding:15px 16px}
+  .row.dl .who{grid-column:1/3}.row.dl .go{grid-column:3;grid-row:1;align-self:start}
+  .row.dl .c.soc{grid-column:1/-1}
+  .row.dl .c{display:flex;flex-direction:column;gap:3px}
+  .row.dl .c:before{content:attr(data-l);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
   .method{grid-template-columns:1fr;gap:12px}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#remploi">Aller au tableau</a>
+<a class="skip" href="#secondaire">Aller au tableau</a>
 <header class="shell top">
   <a class="brand" href="/annuaire">exit<span>.club</span></a>
   <nav aria-label="Navigation"><a href="/annuaire" class="keep">L’Annuaire de l’Exit</a><a href="/tresorerie">Trésorerie</a><a href="/methodologie">Méthodologie</a></nav>
@@ -191,13 +206,39 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 <div class="tape" aria-label="Mouvements récents" tabindex="0"><div class="tape-track" id="tape"></div></div>
 
 <div class="classes"><nav class="shell" aria-label="Classes d’actifs">
-  <a href="#remploi">Remploi 150-0 B ter<small id="n-remploi"></small></a>
   <a href="#secondaire">Secondaire et pré-IPO<small id="n-secondaire"></small></a>
+  <a href="#remploi">Remploi 150-0 B ter<small id="n-remploi"></small></a>
   <a href="#tresorerie">Trésorerie<small id="n-treso"></small></a>
   <a href="#dette-pe">Dette privée et private equity<small id="n-dpe"></small></a>
 </nav></div>
 
 <div class="shell">
+
+<section class="class" id="secondaire" aria-labelledby="h-secondaire">
+  <div class="class-head"><div><h2 id="h-secondaire">Secondaire et pré-IPO</h2>
+  <p>Les blocs d’actions de sociétés non cotées se négocient de gré à gré, jamais en public. Ici : les opérations du moment, réservées aux membres, puis les maisons qui donnent accès à ce marché.</p></div></div>
+
+  <div class="sub"><h3 id="h-ops">Les opérations du moment</h3><span class="tag-m"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Étage membres</span></div>
+  <div class="board">
+    <div class="b-head dl" aria-hidden="true"><span>Maison</span><span>Société</span><span>Prix</span><span>Ticket</span><span>Clôture</span><span></span></div>
+    <div id="rows-membres"><p class="empty">Chargement…</p></div>
+    <div class="dl-foot">
+      <p>Société, prix, ticket et clôture se lisent dans l’app, par les membres connectés. Une case floutée est remplie dans la fiche ; « n.c. » : la maison ne l’a pas communiquée. Jamais de document commercial.</p>
+      <div class="cta"><a class="btn inv" href="https://app.exit.club/deals">Ouvrir l’app</a><a class="btn inv ghost" href="https://www.exit.club/adherer">Rejoindre le club</a></div>
+    </div>
+  </div>
+
+  <div class="sub"><h3 id="h-maisons">Les maisons qui y donnent accès</h3>
+    <div class="filters" role="group" aria-label="Filtrer les maisons du secondaire">
+      <button type="button" data-s2="acces" aria-pressed="true">Accès par véhicule</button>
+      <button type="button" data-s2="all" aria-pressed="false">Toutes<span id="c-sec"></span></button>
+    </div></div>
+  <div class="board">
+    <div class="b-head se" aria-hidden="true"><span>Maison</span><span>Rôle</span><span>Ce qu’elle fait</span><span></span></div>
+    <div id="rows-secondaire"><p class="empty">Chargement…</p></div>
+  </div>
+  <p class="legend">Le prix d’un titre non coté se compare sur un même titre, une même classe et une même date : voir le <a href="/comparateur-secondaire">comparateur du secondaire</a>.</p>
+</section>
 
 <section class="class" id="remploi" aria-labelledby="h-remploi">
   <div class="class-head">
@@ -215,26 +256,6 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
     <div id="rows-remploi"><p class="empty">Chargement…</p></div>
   </div>
   <p class="legend">n.c. : non communiqué par la source. « Non publié » : la source ne dit pas si l’offre est encore ouverte. « Hors fonds » : club deals et sociétés dont on souscrit directement les actions. « Cessions 2026 » : offres que leur gestionnaire présente comme compatibles avec les cessions réalisées depuis le 21 février 2026. L’éligibilité s’apprécie à la souscription, pour chaque opération : voyez un <a href="/annuaire?metier=avocats">avocat fiscaliste</a>.</p>
-</section>
-
-<section class="class" id="secondaire" aria-labelledby="h-secondaire">
-  <div class="class-head"><div><h2 id="h-secondaire">Secondaire et pré-IPO</h2>
-  <p>Les blocs d’actions de sociétés non cotées ne sont pas publics : ils se négocient de gré à gré. En public, les maisons qui y donnent accès. À l’étage membres, les opérations du moment.</p></div>
-    <div class="filters" role="group" aria-label="Filtrer les maisons du secondaire">
-      <button type="button" data-s2="acces" aria-pressed="true">Accès par véhicule</button>
-      <button type="button" data-s2="all" aria-pressed="false">Toutes<span id="c-sec"></span></button>
-    </div></div>
-  <div class="board">
-    <div class="b-head se" aria-hidden="true"><span>Maison</span><span>Rôle</span><span>Ce qu’elle fait</span><span></span></div>
-    <div id="rows-secondaire"><p class="empty">Chargement…</p></div>
-  </div>
-  <div class="floor">
-    <div class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-    <div><h3>L’étage membres</h3><p>Blocs de secondaire et véhicules dédiés présentés aux membres de l’Exit Club : le nom de la société et quelques faits, jamais de document commercial. Réservé aux membres connectés.</p></div>
-    <div class="cta"><a class="btn" href="https://app.exit.club">Ouvrir l’app</a><a class="btn ghost" href="https://www.exit.club/adherer">Rejoindre le club</a></div>
-    <div class="mb-rows" id="rows-membres" hidden></div>
-  </div>
-  <p class="legend">Le prix d’un titre non coté se compare sur un même titre, une même classe et une même date : voir le <a href="/comparateur-secondaire">comparateur du secondaire</a>.</p>
 </section>
 
 <section class="class" id="tresorerie" aria-labelledby="h-treso">
@@ -402,8 +423,16 @@ Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch
   sec = b.secondaire; drawSec();
   dpe = b.dette_pe || []; drawDpe();
   // Étage membres : la liste vivante vient de l'app (maison et type seulement). bourse.json sert de secours.
-  const drawMembres = list => { const el = $('rows-membres'); el.hidden = !list.length;
-    el.innerHTML = list.map(m => '<a class="mb-row" href="https://app.exit.club/deals?maison='+encodeURIComponent(m.maison)+'" title="Détail réservé aux membres connectés"><span class="who"><small>'+(m.deals > 1 ? m.deals+' deals réservés aux membres' : 'Deal réservé aux membres')+'</small><b>'+esc(m.maison)+'</b></span><span class="cls">'+esc(m.type)+'</span><span class="mask" aria-label="Société, ticket et calendrier masqués"><i style="width:38%"></i><i style="width:16%"></i><i style="width:22%"></i></span><span class="go">Voir dans l’app →</span></a>').join(''); };
+  const flou = g => '<span class="bl" aria-hidden="true">'+g+'</span><span class="vh">réservé aux membres</span>';
+  const caseM = (label, rempli, g, cls) => '<span class="c'+(cls ? ' '+cls : '')+(rempli === false ? ' nc' : '')+'" data-l="'+label+'">'+(rempli === false ? 'n.c.' : rempli === true ? flou(g) : '<span class="nc">dans l’app</span>')+'</span>';
+  const drawMembres = list => {
+    const rows = []; list.forEach(m => { for (let n = 0; n < Math.max(1, m.deals || 1); n++) rows.push(m); });
+    $('rows-membres').innerHTML = rows.length ? rows.map(m => { const a = m.a || {};
+      return '<a class="row dl" href="https://app.exit.club/deals?maison='+encodeURIComponent(m.maison)+'" title="Détail réservé aux membres connectés"><span class="who"><b>'+esc(m.maison)+'</b><small>'+esc(m.type)+'</small></span>'
+        + caseM('Société', true, '██████ ████████', 'soc') + caseM('Prix', a.prix, '███,██') + caseM('Ticket', a.ticket, '███ ███') + caseM('Clôture', a.cloture, '██ ████')
+        + '<span class="go">Voir dans l’app →</span></a>'; }).join('')
+      : '<p class="empty">Aucune opération en cours aujourd’hui. Les prochaines s’affichent ici dès qu’une maison en ouvre une aux membres.</p>';
+  };
   drawMembres((b.membres || []).map(m => ({maison: m.nom, type: m.classe, deals: 1})));
   fetch('https://app.exit.club/api/deals/vitrine').then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.lignes)) drawMembres(j.lignes); }).catch(() => {});
   $('c-dall').textContent = ' ' + dpe.length; $('c-ddette').textContent = ' ' + dpe.filter(o => o.classe === 'dette').length; $('c-dpe').textContent = ' ' + dpe.filter(o => o.classe === 'pe').length;
