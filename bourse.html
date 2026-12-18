@@ -83,7 +83,18 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .name{min-width:0}
 .name b{display:block;font-weight:500;font-size:15.5px;line-height:1.3}
 .name small{display:block;color:var(--dim);font-size:13px;margin-top:2px}
-.name .ty{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);border:1px solid var(--rule);border-radius:4px;padding:1px 6px;margin-right:8px}
+.name .ty{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);border:1px solid var(--rule);border-radius:4px;padding:1px 6px;margin-right:8px;display:inline-block;white-space:nowrap}
+.name.wl{display:flex;align-items:center;gap:13px}
+.name.wl>span{min-width:0}
+.lg{flex:none;width:42px;height:42px;border-radius:11px;background:#fbfaf5;display:grid;place-items:center;overflow:hidden;font:600 13px var(--sans);color:var(--board);letter-spacing:.01em}
+.lg.dk{background:#12261f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--cream)}
+.lg img{max-width:32px;max-height:28px;object-fit:contain}
+.row[data-s=ferme] .lg,.row[data-s=passe] .lg{opacity:.45}
+.chip{display:inline-block;font-style:normal;font-size:12.5px;font-weight:500;line-height:1.2;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.chip.t-hot{background:#f0d9b8;color:#5a3a12}.chip.t-immo{background:#c9dcf0;color:#1b3a5c}.chip.t-nat{background:#cfe6c4;color:#234a1a}
+.chip.t-or{background:#f3e3a1;color:#5b4703}.chip.t-agro{background:#e3ecb4;color:#3d4a0d}.chip.t-tech{background:#dccff3;color:#3b2470}
+.chip.t-pme{background:#f1ded6;color:#5c2f1d}.chip.t-infra{background:#cfe3e6;color:#14444c}.chip.t-imp{background:#f6d3dc;color:#6b1f37}
+.chip.t-gen{background:transparent;color:var(--dim);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
 .reg{font-size:12.5px;color:var(--dim)}
 .reg.ok{color:var(--cream)}
 .num{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
@@ -252,10 +263,10 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
     </div>
   </div>
   <div class="board">
-    <div class="b-head" aria-hidden="true"><span>Statut</span><span>Offre</span><span>Régime visé</span><span class="r">Ticket</span><span class="r">Clôture</span><span class="r">Reste</span><span></span></div>
+    <div class="b-head" aria-hidden="true"><span>Statut</span><span>Offre</span><span>Ce qu’il finance</span><span class="r">Ticket</span><span class="r">Clôture</span><span class="r">Reste</span><span></span></div>
     <div id="rows-remploi"><p class="empty">Chargement…</p></div>
   </div>
-  <p class="legend">n.c. : non communiqué par la source. « Non publié » : la source ne dit pas si l’offre est encore ouverte. « Hors fonds » : club deals et sociétés dont on souscrit directement les actions. « Cessions 2026 » : offres que leur gestionnaire présente comme compatibles avec les cessions réalisées depuis le 21 février 2026. L’éligibilité s’apprécie à la souscription, pour chaque opération : voyez un <a href="/annuaire?metier=avocats">avocat fiscaliste</a>.</p>
+  <p class="legend">Le régime visé (cessions d’avant ou d’après le 21 février 2026) se lit en dépliant la ligne. n.c. : non communiqué par la source. « Non publié » : la source ne dit pas si l’offre est encore ouverte. « Hors fonds » : club deals et sociétés dont on souscrit directement les actions. « Cessions 2026 » : offres que leur gestionnaire présente comme compatibles avec les cessions réalisées depuis le 21 février 2026. L’éligibilité s’apprécie à la souscription, pour chaque opération : voyez un <a href="/annuaire?metier=avocats">avocat fiscaliste</a>.</p>
 </section>
 
 <section class="class" id="tresorerie" aria-labelledby="h-treso">
@@ -330,6 +341,10 @@ function state(o) { // statut du jour : une clôture annoncée et dépassée fai
 }
 const live = o => state(o) !== 'ferme' && state(o) !== 'passe';
 const TYPE = {fonds:'Fonds', club:'Club deal', societe:'Société en direct'};
+const THEME = {'Hôtellerie':'hot','Immobilier':'immo','Vignes et forêts':'nat','Or physique':'or','Agroalimentaire':'agro','Tech et start-up':'tech','PME et ETI':'pme','Infrastructures':'infra','Impact':'imp','Capital-investissement':'gen'};
+const initiales = n => n.replace(/\(.*?\)/g,'').split(/[\s\-’']+/).filter(w => /^[A-Za-zÀ-ÿ0-9]/.test(w) && !/^(de|du|des|la|le|les|et|d|l)$/i.test(w)).slice(0,2).map((w, i, t) => t.length === 1 ? w.slice(0,2).toUpperCase() : w[0].toUpperCase()).join('');
+const logo = m => m.logo ? '<i class="lg'+(m.logo.dark ? ' dk' : '')+'"><img src="'+esc(m.logo.src)+'" alt="" loading="lazy"></i>' : '<i class="lg dk" aria-hidden="true">'+esc(initiales(m.nom))+'</i>';
+const chip = o => o.theme ? '<i class="chip t-'+(THEME[o.theme] || 'gen')+'">'+esc(o.theme)+'</i>' : '<span class="nc" title="Thème non relevé">—</span>';
 function order(a, b) {
   const rank = o => { const s = state(o); return s === 'ouvert' ? (endD(o) ? 0 : 1) : s === 'non_publie' ? 2 : 3; };
   const ra = rank(a), rb = rank(b);
@@ -347,11 +362,11 @@ function drawRemploi() {
       : o.cloture_mois ? '<span class="jj mo" title="La source donne le mois, pas le jour">'+frMonth(o.cloture_mois)+'</span>' : '<span class="jj none" title="Pas de date de clôture publiée">sans date</span>';
     const [rl, rc] = REG[o.regime] || REG.non_precise;
     return '<details class="row" data-s="'+s+'"><summary><span class="st '+s+'">'+STATUS[s]+'</span>'
-      +'<span class="name"><b>'+esc(o.fonds)+'</b><small>'+(o.type !== 'fonds' ? '<em class="ty">'+TYPE[o.type]+'</em>' : '')+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span>'
-      +'<span class="reg '+rc+'">'+rl+'</span>'+ticket(o.ticket)
+      +'<span class="name wl">'+logo(o.maisons[0])+'<span><b>'+esc(o.fonds)+'</b><small>'+(o.type !== 'fonds' ? '<em class="ty">'+TYPE[o.type]+'</em>' : '')+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span></span>'
+      +'<span class="reg">'+chip(o)+'</span>'+ticket(o.ticket)
       +'<span class="num cl'+(end || o.cloture_mois ? '' : ' nc')+'">'+(end ? fr(end) : o.cloture_mois ? frMonth(o.cloture_mois) : 'n.c.')+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
       +'<div class="more"><p>'+(o.verdict === 'publier_avec_reserve' ? '<span class="reserve">Avec réserve</span>' : '')+esc(o.detail)+'</p>'
-      +'<p class="meta">Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
+      +'<p class="meta">Régime : <span class="'+rc+'">'+rl+'</span> · Source : '+link(o.source)+' · relevé le '+fr(o.verifie)+(o.theme_source ? ' · thème : '+(o.theme_source === 'nom du fonds' ? 'd’après le nom du fonds' : link(o.theme_source)) : o.theme === 'Capital-investissement' ? ' · thème non relevé, étiquette tirée de la forme du fonds' : '')+' · '+o.maisons.map(m => '<a href="/f/'+esc(m.slug)+'">Fiche '+esc(m.nom)+'</a>').join(' · ')+'</p></div></details>';
   }).join('') : '<p class="empty">Aucune offre ne correspond à ce filtre aujourd’hui.</p>';
 }
 const CLASSE = {dette:'Dette privée', pe:'Private equity'};
@@ -376,7 +391,7 @@ function drawDpe() {
     const cl = o.cloture ? fr(o.cloture) : o.cloture_mois ? frMonth(o.cloture_mois) : o.continu ? 'en continu' : 'n.c.';
     const tk = o.ticket === 0 ? '<span class="num tk zero">sans min.</span>' : ticket(o.ticket);
     return '<details class="row" data-s="'+s+'"><summary><span class="st '+s+'">'+STATUS[s]+'</span>'
-      +'<span class="name"><b>'+esc(o.fonds)+'</b><small>'+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span>'
+      +'<span class="name wl">'+logo(o.maisons[0])+'<span><b>'+esc(o.fonds)+'</b><small>'+o.maisons.map(m => esc(m.nom)).join(' · ')+'</small></span></span>'
       +'<span class="reg">'+CLASSE[o.classe]+(o.strategie && o.strategie !== CLASSE[o.classe] ? ' · '+esc(o.strategie) : '')+'</span>'+tk
       +'<span class="num cl'+(o.cloture || o.cloture_mois ? '' : ' nc')+'">'+cl+'</span>'+jj+'<span class="chev" aria-hidden="true"></span></summary>'
       +'<div class="more"><p>'+(o.verdict === 'publier_avec_reserve' ? '<span class="reserve">Avec réserve</span>' : '')+esc(o.detail)+'</p>'

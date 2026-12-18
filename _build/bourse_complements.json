@@ -40,5 +40,236 @@
    "classe": "VC / Late stage"
   }
  ],
- "note_membres": "membres : liste de secours, affichée seulement si l'app ne répond pas. La liste vivante vient de app.exit.club/api/deals/vitrine (colonne « Maison » de la base Notion Deals). Seuls le nom de la maison et le type sortent ; jamais le nom de la société visée, ni montant, ni document."
+ "note_membres": "membres : liste de secours, affichée seulement si l'app ne répond pas. La liste vivante vient de app.exit.club/api/deals/vitrine (colonne « Maison » de la base Notion Deals). Seuls le nom de la maison et le type sortent ; jamais le nom de la société visée, ni montant, ni document.",
+ "themes_note": "Thème de chaque offre de remploi (ce que le fonds finance), relevé le 18/12/2026. « fiche de l'offre » : le thème se lit dans la source déjà citée sur la ligne. Sans relevé : pas de thème ; un FPCI ou FCPR reçoit alors l'étiquette générale « Capital-investissement », qui découle de sa forme juridique.",
+ "themes": [
+  {
+   "fonds": "Access Hotel 150",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Actions de Maison Goldstein",
+   "theme": "Or physique",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Club Deal Entrepreneurs Immo Lyon n°2",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Club deals MIMCO Platform",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Club MAGELLIM Paris Boutique Hôtels",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Club MAGELLIM Saint-Michel",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FCPR Eiffel Entrepreneurs",
+   "theme": "PME et ETI",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FCPR Eurazeo Entrepreneurs Club 3",
+   "theme": "Tech et start-up",
+   "source": "https://www.ramify.fr/avis/fcpr-eurazeo-entrepreneurs-club-3 (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FCPR Odyssée Actions n°4",
+   "theme": "PME et ETI",
+   "source": "https://climate-transparency-hub.ademe.fr/wp-content/uploads/2026/07/rapport-article-29-2025.pdf (rapport d’Odyssée Venture)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Foncière Champenoise France Valley I",
+   "theme": "Vignes et forêts",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Adelie Remploi 1",
+   "theme": "Tech et start-up",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Amundi Capital Entrepreneurs II",
+   "theme": "PME et ETI",
+   "source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/amundi-capital-entrepreneurs-ii (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Blueberry",
+   "theme": "Tech et start-up",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Elevation Capital Immo",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Elevation Immo Opportunités",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Entrepreneurs & Croissance n°6",
+   "theme": "PME et ETI",
+   "source": "https://www.clubpatrimoine.com/contenus/fpci-entrepreneurs-croissance",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Food Invest III",
+   "theme": "Agroalimentaire",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Founders Future Conviction Entrepreneurs (FFCE)",
+   "theme": "Tech et start-up",
+   "source": "https://www.hubfinance.com/hubfs/CP%20Founders%20Future%20FFCE%20Wealth%20Management.pdf (communiqué du gestionnaire, 1er juillet 2025)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Hotels Premium II",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Isatis Patrimoine Entrepreneurs",
+   "theme": "PME et ETI",
+   "source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/isatis-patrimoine-entrepreneurs-1 (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Jerikho Value Added 3",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI LF Value Add Sélection",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI NextStage Capital Entrepreneur III",
+   "theme": "PME et ETI",
+   "source": "https://nextstage-am.com/?p=39885",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Occidev Impacts",
+   "theme": "Impact",
+   "source": "nom du fonds",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI PERIAL Next Value 1",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI PERIAL Suites Value",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "FPCI Wenova Transition",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Immo Remploi 1",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SAS France Valley Foncière Europe",
+   "theme": "Vignes et forêts",
+   "source": "https://www.linfodurable.fr/finance-durable/actifs-forestiers-une-opportunite-dinvestissement-51291",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SCA France Valley Bourgogne Excellence I",
+   "theme": "Vignes et forêts",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP Access Hotel 250",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP Arkanum II",
+   "theme": "PME et ETI",
+   "source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/arkanum-ii (distributeur)",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP Hô/Territoires",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP June Opportunity",
+   "theme": "Immobilier",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP Mirova Impact Life Essentials",
+   "theme": "Impact",
+   "source": "nom du fonds",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP ODDO BHF Opportunités Stratégiques",
+   "theme": "PME et ETI",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "SLP Smart Infra Remploi",
+   "theme": "Infrastructures",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  },
+  {
+   "fonds": "Suites hôtelières Welcome Collections",
+   "theme": "Hôtellerie",
+   "source": "fiche de l'offre",
+   "verifie": "2026-12-18"
+  }
+ ]
 }

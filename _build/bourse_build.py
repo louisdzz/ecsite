@@ -63,6 +63,8 @@ def main():
             o["maisons"].append({"slug": h["slug"], "nom": h["name"]})
     noms = {h["slug"]: h["name"] for h in data["houses"]}
     comp = json.load(open(os.path.join(ROOT, "_build/bourse_complements.json"), encoding="utf-8"))
+    themes = {t["fonds"]: t for t in comp.get("themes", [])}
+    logos = {h["slug"]: {"src": h["logo"]["src"], "dark": bool(h["logo"].get("dark"))} for h in data["houses"] if h.get("logo")}
     for c in comp["remploi"]:
         if c["fonds"] not in offres:  # data.json fait foi dès que l'offre y figure
             offres[c["fonds"]] = {**{k: v for k, v in c.items() if k != "maison"}, "maisons": [{"slug": c["maison"], "nom": noms[c["maison"]]}]}
@@ -79,6 +81,16 @@ def main():
                 o.update({k: v for k, v in m.items() if k not in ("maison", "fonds")})
         o["type"] = genre(o)
         o.pop("format", None); o.pop("ferme", None)
+        th = themes.get(o["fonds"])  # ce que le fonds finance : relevé sourcé, sinon l'étiquette générale d'un FPCI ou FCPR
+        if th:
+            o["theme"] = th["theme"]
+            if th["source"].startswith("http") or th["source"] == "nom du fonds":
+                o["theme_source"] = th["source"]
+        elif re.match(r"(FPCI|FCPR)\b", o["fonds"]):
+            o["theme"] = "Capital-investissement"
+        for m in o["maisons"]:
+            if logos.get(m["slug"]):
+                m["logo"] = logos[m["slug"]]
         remploi.append(o)
     remploi.sort(key=lambda o: o["fonds"].lower())
     roles = {"acces": "Accès par véhicule", "plateformes": "Plateforme", "investisseurs": "Investisseur"}
@@ -91,7 +103,7 @@ def main():
     dette_pe = []
     for f in json.load(open(os.path.join(ROOT, "_build", "bourse_dette_pe.json"), encoding="utf-8"))["fonds"]:
         assert f["classe"] in ("dette", "pe") and f["source"].startswith("https://") and f["verifie"], f["fonds"]
-        f["maisons"] = [{"slug": s, "nom": noms[s]} for s in f["maisons"]]
+        f["maisons"] = [{"slug": s, "nom": noms[s], **({"logo": logos[s]} if logos.get(s) else {})} for s in f["maisons"]]
         dette_pe.append(f)
     dette_pe.sort(key=lambda f: f["fonds"].lower())
     compte = lambda c: sum(1 for h in data["houses"] if c in h["categories"])

@@ -19,7 +19,8 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "Actions de Maison Goldstein",
@@ -39,14 +40,19 @@
    "ticket": 100000,
    "statut": "ouvert",
    "cloture_mois": "2027-03",
-   "type": "societe"
+   "type": "societe",
+   "theme": "Or physique"
   },
   {
    "fonds": "Club Deal Entrepreneurs Immo Lyon n°2",
    "maisons": [
     {
      "slug": "entrepreneur-invest",
-     "nom": "Entrepreneur Invest"
+     "nom": "Entrepreneur Invest",
+     "logo": {
+      "src": "/assets/logos/dir/entrepreneur-invest-suite-v3-20260916.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Ouvert, ticket 100 000 € · Activité de marchand de biens, exclue pour les cessions depuis le 21/02/2026 ; le communiqué du gestionnaire n’en dit rien",
@@ -58,7 +64,8 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "ouvert",
-   "type": "club"
+   "type": "club",
+   "theme": "Immobilier"
   },
   {
    "fonds": "Club deals MIMCO Platform",
@@ -77,7 +84,8 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "club"
+   "type": "club",
+   "theme": "Immobilier"
   },
   {
    "fonds": "Club MAGELLIM Paris Boutique Hôtels",
@@ -96,7 +104,8 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "club"
+   "type": "club",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "Club MAGELLIM Saint-Michel",
@@ -115,14 +124,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "club"
+   "type": "club",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "FCPR Eiffel Entrepreneurs",
    "maisons": [
     {
      "slug": "eiffel-investment-group",
-     "nom": "Eiffel Investment Group"
+     "nom": "Eiffel Investment Group",
+     "logo": {
+      "src": "/assets/logos/dir/eiffel-investment-group-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ouvert, clôture annoncée au 31 décembre 2026, ticket 20 000 € (distributeur)",
@@ -134,14 +148,19 @@
    "ferme_le": null,
    "ticket": 20000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI"
   },
   {
    "fonds": "FCPR Eurazeo Entrepreneurs Club 3",
    "maisons": [
     {
      "slug": "eurazeo",
-     "nom": "Eurazeo"
+     "nom": "Eurazeo",
+     "logo": {
+      "src": "/assets/logos/dir/eurazeo.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ouvert jusqu’au 30 avril 2027, ticket 10 000 € (parts A)",
@@ -153,14 +172,20 @@
    "ferme_le": null,
    "ticket": 10000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Tech et start-up",
+   "theme_source": "https://www.ramify.fr/avis/fcpr-eurazeo-entrepreneurs-club-3 (distributeur)"
   },
   {
    "fonds": "FCPR Odyssée Actions n°4",
    "maisons": [
     {
      "slug": "odyssee-venture",
-     "nom": "Odyssée Venture"
+     "nom": "Odyssée Venture",
+     "logo": {
+      "src": "/assets/logos/dir/odyssee-venture.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Ouverture jusqu’au 31 mars 2028 et ticket 10 000 € relevés le 22/11/2026, non relus depuis (site du gestionnaire inaccessible le 26/11/2026)",
@@ -172,7 +197,9 @@
    "ferme_le": null,
    "ticket": 10000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://climate-transparency-hub.ademe.fr/wp-content/uploads/2026/07/rapport-article-29-2025.pdf (rapport d’Odyssée Venture)"
   },
   {
    "fonds": "Foncière Champenoise France Valley I",
@@ -185,20 +212,29 @@
    "maisons": [
     {
      "slug": "france-valley",
-     "nom": "France Valley"
+     "nom": "France Valley",
+     "logo": {
+      "src": "/assets/logos/dir/france-valley-audit-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "cloture": null,
    "ferme_le": null,
    "ticket": null,
-   "statut": "non_publie"
+   "statut": "non_publie",
+   "theme": "Vignes et forêts"
   },
   {
    "fonds": "FPCI Adelie Remploi 1",
    "maisons": [
     {
      "slug": "adelie-advisors",
-     "nom": "Adelie Advisors"
+     "nom": "Adelie Advisors",
+     "logo": {
+      "src": "/assets/logos/dir/adelie-advisors-20260912.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Géré par FundPartner AM sur les conseils d’Adelie Advisors, lancé en juin 2025, ticket 500 000 € selon un distributeur (dérogation possible)",
@@ -210,14 +246,19 @@
    "ferme_le": null,
    "ticket": 500000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Tech et start-up"
   },
   {
    "fonds": "FPCI Amundi Capital Entrepreneurs II",
    "maisons": [
     {
      "slug": "amundi-asset-management",
-     "nom": "Amundi Asset Management"
+     "nom": "Amundi Asset Management",
+     "logo": {
+      "src": "/assets/logos/dir/amundi-asset-management.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Statut de commercialisation non publié",
@@ -229,14 +270,20 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/amundi-capital-entrepreneurs-ii (distributeur)"
   },
   {
    "fonds": "FPCI Blueberry",
    "maisons": [
     {
      "slug": "clint-capital",
-     "nom": "Clint Capital"
+     "nom": "Clint Capital",
+     "logo": {
+      "src": "/assets/logos/dir/clint-capital-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket 100 000 € (30 000 € pour un investisseur ayant déjà investi sur ses fonds propres dans une société non cotée)",
@@ -248,14 +295,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Tech et start-up"
   },
   {
    "fonds": "FPCI Elevation Capital Immo",
    "maisons": [
     {
      "slug": "elevation-capital-partners",
-     "nom": "Elevation Capital Partners"
+     "nom": "Elevation Capital Partners",
+     "logo": {
+      "src": "/assets/logos/dir/elevation-capital-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Éligibilité présentée comme objectif conditionnel, statut non publié · Activité de marchand de biens et de promotion, exclue pour les cessions depuis le 21/02/2026",
@@ -267,14 +319,19 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "FPCI Elevation Immo Opportunités",
    "maisons": [
     {
      "slug": "elevation-capital-partners",
-     "nom": "Elevation Capital Partners"
+     "nom": "Elevation Capital Partners",
+     "logo": {
+      "src": "/assets/logos/dir/elevation-capital-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Période de souscription de 2 ans prorogeable 1 an, ticket 100 000 €, report limité par le gestionnaire aux cessions jusqu’au 20 février 2026",
@@ -286,14 +343,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "FPCI Entrepreneurs & Croissance n°6",
    "maisons": [
     {
      "slug": "entrepreneur-invest",
-     "nom": "Entrepreneur Invest"
+     "nom": "Entrepreneur Invest",
+     "logo": {
+      "src": "/assets/logos/dir/entrepreneur-invest-suite-v3-20260916.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Ouvert jusqu’au 30 juin 2027, ticket 100 000 €",
@@ -305,14 +367,20 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://www.clubpatrimoine.com/contenus/fpci-entrepreneurs-croissance"
   },
   {
    "fonds": "FPCI Entrepreneurs A+ 2025",
    "maisons": [
     {
      "slug": "serena-capital",
-     "nom": "Serena Capital"
+     "nom": "Serena Capital",
+     "logo": {
+      "src": "/assets/logos/dir/serena-capital-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Souscriptions jusqu’au 17 décembre 2026, réservées aux apports-cessions réalisés avant le 21 février 2026",
@@ -324,14 +392,19 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Capital-investissement"
   },
   {
    "fonds": "FPCI Food Invest III",
    "maisons": [
     {
      "slug": "elevation-capital-partners",
-     "nom": "Elevation Capital Partners"
+     "nom": "Elevation Capital Partners",
+     "logo": {
+      "src": "/assets/logos/dir/elevation-capital-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Agroalimentaire, ouvert, ticket 100 000 €, la note fiscale du gestionnaire décrit encore les règles d’avant 2026",
@@ -343,14 +416,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Agroalimentaire"
   },
   {
    "fonds": "FPCI Founders Future Conviction Entrepreneurs (FFCE)",
    "maisons": [
     {
      "slug": "founders-future-capital-partners",
-     "nom": "Founders Future Capital Partners"
+     "nom": "Founders Future Capital Partners",
+     "logo": {
+      "src": "/assets/logos/dir/founders-future-capital-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket 100 000 €, le gestionnaire décrit encore les règles d’avant 2026",
@@ -362,14 +440,20 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Tech et start-up",
+   "theme_source": "https://www.hubfinance.com/hubfs/CP%20Founders%20Future%20FFCE%20Wealth%20Management.pdf (communiqué du gestionnaire, 1er juillet 2025)"
   },
   {
    "fonds": "FPCI Hotels Premium II",
    "maisons": [
     {
      "slug": "extendam",
-     "nom": "Extendam"
+     "nom": "Extendam",
+     "logo": {
+      "src": "/assets/logos/dir/extendam-audit-20260913.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Hôtellerie murs et fonds, ouvert jusqu’au 30 juin 2027, ticket 100 000 €",
@@ -381,14 +465,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "FPCI Isatis Patrimoine Entrepreneurs",
    "maisons": [
     {
      "slug": "isatis-capital",
-     "nom": "Isatis Capital"
+     "nom": "Isatis Capital",
+     "logo": {
+      "src": "/assets/logos/dir/isatis-capital-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ouvert à la souscription",
@@ -400,14 +489,20 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/isatis-patrimoine-entrepreneurs-1 (distributeur)"
   },
   {
    "fonds": "FPCI Jerikho Value Added 3",
    "maisons": [
     {
      "slug": "jerikho-im",
-     "nom": "Jerikho IM"
+     "nom": "Jerikho IM",
+     "logo": {
+      "src": "/assets/logos/dir/jerikho-im.webp",
+      "dark": false
+     }
     },
     {
      "slug": "tygrow",
@@ -423,7 +518,8 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "FPCI LF Value Add Sélection",
@@ -442,14 +538,19 @@
    "ferme_le": null,
    "ticket": 500000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "FPCI NextStage Capital Entrepreneur III",
    "maisons": [
     {
      "slug": "nextstage-am",
-     "nom": "NextStage AM"
+     "nom": "NextStage AM",
+     "logo": {
+      "src": "/assets/logos/dir/nextstage-am.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket 100 000 €, période de souscription initiale d’un an à compter de juin 2024 (prolongeable), ouverture actuelle à confirmer auprès du gestionnaire",
@@ -461,14 +562,20 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://nextstage-am.com/?p=39885"
   },
   {
    "fonds": "FPCI Occidev Impacts",
    "maisons": [
     {
      "slug": "occte",
-     "nom": "Occte"
+     "nom": "Occte",
+     "logo": {
+      "src": "/assets/logos/dir/occte.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Statut actuel non publié",
@@ -480,14 +587,20 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Impact",
+   "theme_source": "nom du fonds"
   },
   {
    "fonds": "FPCI OneRagtime Paragon",
    "maisons": [
     {
      "slug": "oneragtime-sas",
-     "nom": "OneRagtime SAS"
+     "nom": "OneRagtime SAS",
+     "logo": {
+      "src": "/assets/logos/dir/oneragtime-sas-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ouvert, ticket 500 000 €, gestionnaire : reste éligible après la loi de finances 2026",
@@ -499,14 +612,19 @@
    "ferme_le": null,
    "ticket": 500000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Capital-investissement"
   },
   {
    "fonds": "FPCI OneRagtime Rhapsody III",
    "maisons": [
     {
      "slug": "oneragtime-sas",
-     "nom": "OneRagtime SAS"
+     "nom": "OneRagtime SAS",
+     "logo": {
+      "src": "/assets/logos/dir/oneragtime-sas-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket 200 000 €, gestionnaire : reste éligible au dispositif 2026",
@@ -518,7 +636,8 @@
    "ferme_le": null,
    "ticket": 200000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Capital-investissement"
   },
   {
    "fonds": "FPCI PERIAL Next Value 1",
@@ -537,7 +656,8 @@
    "ferme_le": "2026-11-20",
    "ticket": 30000,
    "statut": "ferme",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "FPCI PERIAL Suites Value",
@@ -556,7 +676,8 @@
    "ferme_le": null,
    "ticket": 30000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "FPCI Wenova Transition",
@@ -575,7 +696,8 @@
    "ferme_le": null,
    "ticket": 2500,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "Immo Remploi 1",
@@ -594,14 +716,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "SAS France Valley Foncière Europe",
    "maisons": [
     {
      "slug": "france-valley",
-     "nom": "France Valley"
+     "nom": "France Valley",
+     "logo": {
+      "src": "/assets/logos/dir/france-valley-audit-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket indicatif 107 090 € (source tierce), présentée par le gestionnaire comme « pouvant être éligible » ; rien de publié sur les cessions depuis le 21/02/2026",
@@ -613,7 +740,9 @@
    "ferme_le": null,
    "ticket": 107090,
    "statut": "non_publie",
-   "type": "societe"
+   "type": "societe",
+   "theme": "Vignes et forêts",
+   "theme_source": "https://www.linfodurable.fr/finance-durable/actifs-forestiers-une-opportunite-dinvestissement-51291"
   },
   {
    "fonds": "SCA France Valley Bourgogne Excellence I",
@@ -626,13 +755,18 @@
    "maisons": [
     {
      "slug": "france-valley",
-     "nom": "France Valley"
+     "nom": "France Valley",
+     "logo": {
+      "src": "/assets/logos/dir/france-valley-audit-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "cloture": null,
    "ferme_le": null,
    "ticket": null,
-   "statut": "non_publie"
+   "statut": "non_publie",
+   "theme": "Vignes et forêts"
   },
   {
    "fonds": "SCA Vatel Remploi",
@@ -670,14 +804,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "SLP Arkanum II",
    "maisons": [
     {
      "slug": "arkanum-partners",
-     "nom": "Arkanum Partners"
+     "nom": "Arkanum Partners",
+     "logo": {
+      "src": "/assets/logos/dir/arkanum-partners.webp",
+      "dark": true
+     }
     },
     {
      "slug": "tygrow",
@@ -693,14 +832,20 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI",
+   "theme_source": "https://www.hagnere-patrimoine.fr/placements/apport-cession/fonds/arkanum-ii (distributeur)"
   },
   {
    "fonds": "SLP Arkanum III",
    "maisons": [
     {
      "slug": "arkanum-partners",
-     "nom": "Arkanum Partners"
+     "nom": "Arkanum Partners",
+     "logo": {
+      "src": "/assets/logos/dir/arkanum-partners.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Géré par FundPartner AM sur les conseils d’Arkanum Partners, levée en cours, ticket 100 000 €",
@@ -731,7 +876,8 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Hôtellerie"
   },
   {
    "fonds": "SLP June Opportunity",
@@ -750,18 +896,27 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "ouvert",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Immobilier"
   },
   {
    "fonds": "SLP Mirova Impact Life Essentials",
    "maisons": [
     {
      "slug": "jolt-capital",
-     "nom": "Jolt Capital"
+     "nom": "Jolt Capital",
+     "logo": {
+      "src": "/assets/logos/dir/jolt-capital.webp",
+      "dark": true
+     }
     },
     {
      "slug": "mirova",
-     "nom": "Mirova"
+     "nom": "Mirova",
+     "logo": {
+      "src": "/assets/logos/dir/mirova-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Reprise de l’activité de capital-investissement de Mirova annoncée par Jolt Capital le 2 octobre 2026, ticket 100 000 €, statut de souscription non publié · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
@@ -773,14 +928,20 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Impact",
+   "theme_source": "nom du fonds"
   },
   {
    "fonds": "SLP ODDO BHF Opportunités Stratégiques",
    "maisons": [
     {
      "slug": "oddo-bhf",
-     "nom": "Oddo BHF"
+     "nom": "Oddo BHF",
+     "logo": {
+      "src": "/assets/logos/dir/oddo-bhf-audit-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Statut non publié, ticket 100 000 € · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
@@ -792,14 +953,19 @@
    "ferme_le": null,
    "ticket": 100000,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "PME et ETI"
   },
   {
    "fonds": "SLP Smart Infra Remploi",
    "maisons": [
     {
      "slug": "andera-partners",
-     "nom": "Andera Partners"
+     "nom": "Andera Partners",
+     "logo": {
+      "src": "/assets/logos/dir/andera-partners.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "Nourricier d’Andera Smart Infra 1 · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
@@ -811,7 +977,8 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "fonds"
+   "type": "fonds",
+   "theme": "Infrastructures"
   },
   {
    "fonds": "Suites hôtelières Welcome Collections",
@@ -830,7 +997,8 @@
    "ferme_le": null,
    "ticket": null,
    "statut": "non_publie",
-   "type": "societe"
+   "type": "societe",
+   "theme": "Hôtellerie"
   }
  ],
  "secondaire": [
@@ -1005,7 +1173,11 @@
    "maisons": [
     {
      "slug": "altaroc",
-     "nom": "Altaroc"
+     "nom": "Altaroc",
+     "logo": {
+      "src": "/assets/logos/dir/altaroc-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1021,7 +1193,11 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1054,7 +1230,11 @@
    "maisons": [
     {
      "slug": "eiffel-investment-group",
-     "nom": "Eiffel Investment Group"
+     "nom": "Eiffel Investment Group",
+     "logo": {
+      "src": "/assets/logos/dir/eiffel-investment-group-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1070,7 +1250,11 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 20000,
@@ -1086,7 +1270,11 @@
    "maisons": [
     {
      "slug": "peqan",
-     "nom": "Peqan"
+     "nom": "Peqan",
+     "logo": {
+      "src": "/assets/logos/dir/peqan-20260913.webp",
+      "dark": true
+     }
     }
    ],
    "ticket": null,
@@ -1135,11 +1323,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "360-capital-partners",
-     "nom": "360 Capital Partners"
+     "nom": "360 Capital Partners",
+     "logo": {
+      "src": "/assets/logos/dir/360-capital-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1155,11 +1351,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "keensight-capital",
-     "nom": "Keensight Capital"
+     "nom": "Keensight Capital",
+     "logo": {
+      "src": "/assets/logos/dir/keensight-capital.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1175,11 +1379,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "merieux-equity-partners",
-     "nom": "Merieux Equity Partners"
+     "nom": "Merieux Equity Partners",
+     "logo": {
+      "src": "/assets/logos/dir/merieux-equity-partners-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1195,11 +1407,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "eqt-partners-sas",
-     "nom": "EQT Partners SAS"
+     "nom": "EQT Partners SAS",
+     "logo": {
+      "src": "/assets/logos/dir/eqt-partners-sas-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1215,7 +1435,11 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1231,11 +1455,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "committed-advisors",
-     "nom": "Committed Advisors"
+     "nom": "Committed Advisors",
+     "logo": {
+      "src": "/assets/logos/dir/committed-advisors.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1251,11 +1483,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "ardian",
-     "nom": "Ardian"
+     "nom": "Ardian",
+     "logo": {
+      "src": "/assets/logos/dir/ardian.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1271,11 +1511,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "ardian",
-     "nom": "Ardian"
+     "nom": "Ardian",
+     "logo": {
+      "src": "/assets/logos/dir/ardian.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
@@ -1291,11 +1539,19 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     },
     {
      "slug": "tikehau-capital",
-     "nom": "Tikehau Capital"
+     "nom": "Tikehau Capital",
+     "logo": {
+      "src": "/assets/logos/dir/tikehau-capital.webp",
+      "dark": true
+     }
     }
    ],
    "ticket": 100000,
@@ -1311,7 +1567,11 @@
    "maisons": [
     {
      "slug": "tikehau-investment-management",
-     "nom": "Tikehau Investment Management"
+     "nom": "Tikehau Investment Management",
+     "logo": {
+      "src": "/assets/logos/dir/tikehau-investment-management-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 40000,
@@ -1328,7 +1588,11 @@
    "maisons": [
     {
      "slug": "private-corner",
-     "nom": "Private Corner"
+     "nom": "Private Corner",
+     "logo": {
+      "src": "/assets/logos/dir/private-corner-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,
