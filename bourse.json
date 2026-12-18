@@ -1338,7 +1338,13 @@
    "verifie": "2026-12-18"
   }
  ],
- "membres": [],
+ "membres": [
+  {
+   "slug": "upscalers",
+   "nom": "Upscalers",
+   "classe": "VC / Late stage"
+  }
+ ],
  "reperes": {
   "fonds-dette": 67,
   "fonds-pe": 334

@@ -401,8 +401,11 @@ Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch
   drawRemploi(); drawTreso();
   sec = b.secondaire; drawSec();
   dpe = b.dette_pe || []; drawDpe();
-  const mb = b.membres || [];
-  if (mb.length) { $('rows-membres').hidden = false; $('rows-membres').innerHTML = mb.map(m => '<a class="mb-row" href="https://app.exit.club" title="Détail réservé aux membres connectés"><span class="who"><small>Deal réservé aux membres</small><b>'+esc(m.nom)+'</b></span><span class="cls">'+esc(m.classe)+'</span><span class="mask" aria-label="Société, ticket et calendrier masqués"><i style="width:38%"></i><i style="width:16%"></i><i style="width:22%"></i></span><span class="go">Voir dans l’app →</span></a>').join(''); }
+  // Étage membres : la liste vivante vient de l'app (maison et type seulement). bourse.json sert de secours.
+  const drawMembres = list => { const el = $('rows-membres'); el.hidden = !list.length;
+    el.innerHTML = list.map(m => '<a class="mb-row" href="https://app.exit.club/deals?maison='+encodeURIComponent(m.maison)+'" title="Détail réservé aux membres connectés"><span class="who"><small>'+(m.deals > 1 ? m.deals+' deals réservés aux membres' : 'Deal réservé aux membres')+'</small><b>'+esc(m.maison)+'</b></span><span class="cls">'+esc(m.type)+'</span><span class="mask" aria-label="Société, ticket et calendrier masqués"><i style="width:38%"></i><i style="width:16%"></i><i style="width:22%"></i></span><span class="go">Voir dans l’app →</span></a>').join(''); };
+  drawMembres((b.membres || []).map(m => ({maison: m.nom, type: m.classe, deals: 1})));
+  fetch('https://app.exit.club/api/deals/vitrine').then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.lignes)) drawMembres(j.lignes); }).catch(() => {});
   $('c-dall').textContent = ' ' + dpe.length; $('c-ddette').textContent = ' ' + dpe.filter(o => o.classe === 'dette').length; $('c-dpe').textContent = ' ' + dpe.filter(o => o.classe === 'pe').length;
   $('c-ouvert').textContent = ' ' + remploi.filter(o => state(o) === 'ouvert').length; $('c-all').textContent = ' ' + remploi.length; $('c-hors').textContent = ' ' + remploi.filter(o => o.type !== 'fonds' && live(o)).length; $('c-sec').textContent = ' ' + sec.length;
   $('marks').innerHTML = (t.reperes || []).map(r => '<span>'+esc(r.libelle)+' <b>'+esc(r.valeur)+'</b> · '+esc(r.detail)+'</span>').join('');
