@@ -5,6 +5,16 @@
   const ids = new Set(panels.map(p => p.dataset.panel));
   const journalAnchors = new Set(['classements', 'regards', 'fil-actualites', 'personnes', 'sujets', 'actualites-professionnels', 'cash-out']);
   const status = document.querySelector('#media-status');
+  const remploiTab = document.querySelector('#remploi-nav');
+  function markTab(view) {
+    const remploiActive = remploiTab && view === 'annuaire' && new URLSearchParams(location.search).get('metier') === 'remploi-150-0-b-ter';
+    const current = remploiActive ? remploiTab : nav.find(a => a.dataset.view === view);
+    for (const link of [...nav, remploiTab].filter(Boolean)) {
+      if (link === current) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  document.addEventListener('annuaire:results', () => markTab(document.body.dataset.mediaView));
   function show(view, focus = false) {
     if (!ids.has(view)) view = 'journal';
     const entry = document.querySelector('.directory-entry');
@@ -19,7 +29,7 @@
     if (masthead) masthead.hidden = view !== 'journal';
     panels.forEach(p => p.hidden = p.dataset.panel !== view);
     document.querySelectorAll('[data-directory-part]').forEach(p => p.hidden = view !== 'annuaire');
-    nav.forEach(a => { if (a.dataset.view === view) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
+    markTab(view);
     if (focus) {
       const dest = view === 'annuaire' ? document.querySelector('.directory-entry') : document.querySelector('.mercury-masthead') || document.getElementById(view);
       dest?.scrollIntoView({block:'start',behavior:'auto'});
@@ -42,6 +52,9 @@
     if (a && ids.has(a.hash.slice(1))) {
       event.preventDefault();
       const hash = a.hash;
+      if (a.dataset.view === 'annuaire' && new URLSearchParams(location.search).get('metier') === 'remploi-150-0-b-ter') {
+        document.querySelector('#reset-results')?.click();
+      }
       history.pushState(null,'',location.pathname + location.search + hash);
       show(hash.slice(1),true);
     }
