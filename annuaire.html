@@ -21,8 +21,8 @@
 <script defer src="/assets/annuaire/aviation.js?v=20261106"></script>
 <script defer src="/assets/annuaire/completer-profil.js?v=20261106-clients"></script>
 <script defer="" src="/assets/ecosysteme/maison/app.js?v=20261218-retour"></script>
-<link href="/assets/annuaire-navigation.css?v=20260915" rel="stylesheet"/>
-<link href="/assets/tresorerie-bandeau.css?v=20260925" rel="stylesheet"/>
+<link href="/assets/annuaire-navigation.css?v=20261218-bourse" rel="stylesheet"/>
+<link href="/assets/tresorerie-bandeau.css?v=20261218-bourse" rel="stylesheet"/>
 <meta content="origin" name="referrer"/>
 <script defer="" src="/assets/annuaire-mesure.js?v=20261013"></script>
 <link href="/assets/annuaire/editorial.css?v=20260927" rel="stylesheet"/>
@@ -52,7 +52,7 @@
 <a class="skip" href="#recherche">Aller à la recherche</a>
 <header class="header shell">
 <a aria-label="Exit Club, accueil" class="wordmark" href="/">exit<span>.</span><i>club</i></a>
-<nav aria-label="Navigation principale" class="main-nav"><a data-view="journal" href="#journal">Actualités</a><a data-view="annuaire" href="#annuaire">Annuaire</a><a href="/annuaire#classements">Classements</a><a href="/">Le Club</a></nav>
+<nav aria-label="Navigation principale" class="main-nav"><a data-view="journal" href="#journal">Actualités</a><a data-view="annuaire" href="#annuaire">Annuaire</a><a href="/bourse">Bourse</a><a href="/annuaire#classements">Classements</a><a href="/">Le Club</a></nav>
 </header>
 <main id="ec-main">
 <section class="mercury-masthead" aria-labelledby="mercury-directory-title">
@@ -132,7 +132,12 @@
 <div class="ec-news-invite"><span>Une annonce à partager avec les entrepreneurs ?</span><a href="/proposer-actualite">Proposer une actualité </a></div>
 </section>
 <p aria-live="polite" class="visually-hidden" id="media-status"></p>
-<section aria-label="Comparateur trésorerie" class="shell treso-bandeau" data-directory-part="">
+<section aria-label="Bourse des opportunités et comparateur trésorerie" class="shell treso-bandeau deux" data-directory-part="">
+<a class="treso-lien bourse-lien" href="/bourse">
+<span class="eyebrow">La Bourse des opportunités · nouveau</span>
+<strong>Les offres ouvertes en ce moment : remploi 150-0 B ter, secondaire, trésorerie, dette privée et private equity.<span class="bourse-live" id="bourse-live" aria-live="polite"></span></strong>
+<span aria-hidden="true" class="treso-fleche"></span>
+</a>
 <a class="treso-lien" href="/tresorerie">
 <span class="eyebrow">Trésorerie &amp; monétaire · nouveau</span>
 <strong>Où placer sa trésorerie : neuf sociétés, quatorze produits, les taux tels qu’ils sont publiés, datés et sourcés.</strong>
@@ -200,5 +205,23 @@
 </section>
 </main>
 <footer class="shell footer"><a class="wordmark" href="/">exit<span>.</span><i>club</i></a><p>Avant, pendant et après la cession.</p><a href="https://wa.me/33749094435">Proposer une maison <span aria-hidden="true"></span></a></footer>
-<script defer="" src="/assets/annuaire/taux.js?v=20261104-dates"></script><nav class="ec-legal-nav" aria-label="Informations légales"><a href="/confidentialite">Confidentialité</a><a href="/cgu">CGU et mentions légales</a><button type="button" data-cookie-preferences>Préférences cookies</button></nav></body>
+<script defer="" src="/assets/annuaire/taux.js?v=20261104-dates"></script><script>
+/* Bandeau Bourse : trois chiffres du jour, lus dans /bourse.json. Sans réponse, le bandeau reste tel quel. */
+fetch('/bourse.json').then(r => r.ok ? r.json() : null).then(b => {
+  if (!b) return;
+  const jours = d => Math.round((new Date(d + 'T00:00:00') - new Date(new Date().toDateString())) / 864e5);
+  const fin = o => o.cloture || (o.cloture_mois ? new Date(Date.UTC(+o.cloture_mois.slice(0, 4), +o.cloture_mois.slice(5, 7), 0)).toISOString().slice(0, 10) : null);
+  const ouvert = o => !(fin(o) && jours(fin(o)) < 0);
+  const remploi = (b.remploi || []).filter(o => o.statut === 'ouvert' && ouvert(o));
+  const fonds = (b.dette_pe || []).filter(ouvert);
+  const dates = [...remploi, ...fonds].map(o => o.cloture).filter(Boolean).map(jours).filter(j => j >= 0).sort((x, y) => x - y);
+  const parts = [];
+  if (remploi.length) parts.push(remploi.length + ' offres de remploi ouvertes');
+  if (fonds.length) parts.push(fonds.length + ' fonds de dette et de private equity');
+  if (dates.length) parts.push('prochaine clôture ' + (dates[0] === 0 ? 'aujourd’hui' : dates[0] === 1 ? 'demain' : 'dans ' + dates[0] + ' jours'));
+  const el = document.getElementById('bourse-live');
+  if (el && parts.length) el.textContent = parts.join(' · ');
+}).catch(() => {});
+</script>
+<nav class="ec-legal-nav" aria-label="Informations légales"><a href="/confidentialite">Confidentialité</a><a href="/cgu">CGU et mentions légales</a><button type="button" data-cookie-preferences>Préférences cookies</button></nav></body>
 </html>

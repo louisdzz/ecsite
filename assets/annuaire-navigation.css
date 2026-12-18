@@ -7,3 +7,6 @@
   .header .main-nav{min-width:0;flex:1;flex-wrap:wrap;justify-content:flex-end;gap:4px 12px}
   .header .main-nav a.current{line-height:1.35}
 }
+
+/* Petit écran : avec le lien « Bourse », quatre liens ne tiennent plus sur une ligne. « Classements » reste accessible dans la vue Actualités. */
+@media(max-width:560px){.header .main-nav:has(a[href="/bourse"]) a[href="/annuaire#classements"]{display:none}}

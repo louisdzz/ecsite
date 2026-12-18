@@ -7,3 +7,15 @@
 .treso-fleche{font-size:22px;color:#707b67}
 @media(max-width:800px){.treso-lien{grid-template-columns:minmax(0,1fr) auto;gap:10px 16px}.treso-lien .eyebrow{grid-column:1/-1}.treso-lien strong{font-size:15px}}
 @media(max-width:560px){.treso-bandeau{margin-top:22px}.treso-lien{padding:16px 18px}.treso-lien strong{font-size:14px}}
+
+/* Deux bandeaux côte à côte en tête de l'annuaire : la Bourse, puis la trésorerie. */
+.treso-bandeau.deux{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.treso-bandeau.deux .treso-lien{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-content:start}
+.treso-bandeau.deux .treso-lien .eyebrow{grid-column:1/-1}
+.treso-bandeau.deux a.bourse-lien{background:#183c31;border-color:#183c31;color:#f4f1e6}
+.treso-bandeau.deux a.bourse-lien:hover{background:#1f4a3d}
+.treso-bandeau.deux a.bourse-lien .eyebrow{color:#b5c7ae}
+.treso-bandeau.deux a.bourse-lien strong{color:#f4f1e6}
+.treso-bandeau.deux a.bourse-lien .treso-fleche{color:#b5c7ae}
+.bourse-live{display:block;margin-top:8px;font:500 12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em;color:#b5c7ae;min-height:17px}
+@media(max-width:800px){.treso-bandeau.deux{grid-template-columns:1fr}}
