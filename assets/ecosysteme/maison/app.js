@@ -279,6 +279,17 @@ init();
 
 window.addEventListener('hashchange', () => { const key = location.hash.slice(1); if (categories.some(c => c.id === key) || ['banques-affaires', 'boutiques-ma'].includes(key)) { selectCategory(key); limit = pageSize; render(); document.querySelector('#annuaire').scrollIntoView({block:'start'}); } else if (['ligues','ligue-cgp','actualites','argent','vie'].includes(key)) { location.assign('/ecosysteme-ligues' + location.hash); } });
 
+// Clic sur « Annuaire » dans le menu : retour à l'état de départ (toutes les sociétés, sans recherche ni filtre).
+// setTimeout : media.js change d'abord de vue et d'adresse, puis on remet l'annuaire à zéro et l'adresse au propre.
+document.addEventListener('click', event => {
+  const link = event.target.closest('.main-nav a[data-view="annuaire"]');
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.button) return;
+  setTimeout(() => {
+    input.value = ''; active = ''; maType = ''; secondaryRole = ''; remploiRegime = ''; securiteType = ''; limit = pageSize;
+    closeCategories(); render();
+    window.scrollTo(0, 0);
+  }, 0);
+});
 window.addEventListener('popstate', () => {
   const params = new URLSearchParams(location.search);
   secondaryRole = ['acces', 'investisseurs', 'plateformes'].includes(params.get('role')) ? params.get('role') : '';
