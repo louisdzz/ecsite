@@ -94,7 +94,7 @@ def main():
         remploi.append(o)
     remploi.sort(key=lambda o: o["fonds"].lower())
     roles = {"acces": "Accès par véhicule", "plateformes": "Plateforme", "investisseurs": "Investisseur"}
-    secondaire = [{"slug": h["slug"], "nom": h["name"], "note": h.get("note", ""),
+    secondaire = [{"slug": h["slug"], "nom": h["name"], "note": h.get("note", ""), **({"logo": logos[h["slug"]]} if logos.get(h["slug"]) else {}),
                    "role": roles.get(h.get("secondaryRole"), "Secondaire de fonds" if "secondaire-fonds" in h["categories"] else "")}
                   for h in data["houses"] if {"secondaire", "secondaire-fonds"} & set(h["categories"])]
     secondaire.sort(key=lambda h: h["nom"].lower())

@@ -27,7 +27,11 @@
    "maisons": [
     {
      "slug": "maison-goldstein",
-     "nom": "Maison Goldstein"
+     "nom": "Maison Goldstein",
+     "logo": {
+      "src": "/assets/logos/dir/maison-goldstein-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Négoce d’or physique. Entrée au capital ouverte jusqu’à fin mars 2027, à partir de 100 000 €, selon Maison Goldstein. Rescrit du 22 décembre 2025 sur le caractère commercial de l’activité ; éligibilité au remploi à confirmer pour chaque opération.",
@@ -72,7 +76,11 @@
    "maisons": [
     {
      "slug": "mimco-asset-management",
-     "nom": "MIMCO ASSET MANAGEMENT"
+     "nom": "MIMCO ASSET MANAGEMENT",
+     "logo": {
+      "src": "/assets/logos/dir/mimco-asset-management-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Gamme de club deals, éligibilité appréciée opération par opération · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026",
@@ -92,7 +100,11 @@
    "maisons": [
     {
      "slug": "magellim-reim",
-     "nom": "MAGELLIM REIM"
+     "nom": "MAGELLIM REIM",
+     "logo": {
+      "src": "/assets/logos/dir/magellim-reim-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Club deal hôtelier (deux hôtels 4 étoiles à Paris, murs et fonds), ticket 100 000 €, listé par Magellim parmi ses opportunités éligibles, sans mention propre au véhicule pour les cessions depuis le 21/02/2026",
@@ -112,7 +124,11 @@
    "maisons": [
     {
      "slug": "magellim-reim",
-     "nom": "MAGELLIM REIM"
+     "nom": "MAGELLIM REIM",
+     "logo": {
+      "src": "/assets/logos/dir/magellim-reim-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Hôtellerie murs et fonds, ticket 100 000 €, rien sur les cessions depuis le 21/02/2026",
@@ -506,7 +522,11 @@
     },
     {
      "slug": "tygrow",
-     "nom": "TYGROW"
+     "nom": "TYGROW",
+     "logo": {
+      "src": "/assets/logos/dir/tygrow-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Délai de souscription au 1er octobre 2027 · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026 · Éligibilité indiquée par un distributeur, non confirmée par le gestionnaire",
@@ -526,7 +546,11 @@
    "maisons": [
     {
      "slug": "la-francaise-real-estate-managers",
-     "nom": "LA FRANCAISE REAL ESTATE MANAGERS"
+     "nom": "LA FRANCAISE REAL ESTATE MANAGERS",
+     "logo": {
+      "src": "/assets/logos/dir/la-francaise-real-estate-managers-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Ticket 500 000 €, limité par le gestionnaire aux remplois nés avant le 21 février 2026",
@@ -644,7 +668,11 @@
    "maisons": [
     {
      "slug": "perial-asset-management",
-     "nom": "PERIAL ASSET MANAGEMENT"
+     "nom": "PERIAL ASSET MANAGEMENT",
+     "logo": {
+      "src": "/assets/logos/dir/perial-asset-management-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Fermé à la commercialisation depuis le 20 novembre 2026 · Ticket 30 000 € (investisseurs avertis) ou 100 000 € (professionnels), présenté par PERIAL comme éligible au titre de l’ancien régime",
@@ -664,7 +692,11 @@
    "maisons": [
     {
      "slug": "perial-asset-management",
-     "nom": "PERIAL ASSET MANAGEMENT"
+     "nom": "PERIAL ASSET MANAGEMENT",
+     "logo": {
+      "src": "/assets/logos/dir/perial-asset-management-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Suites hôtelières à Paris, lancé le 23 septembre 2026, ticket 30 000 € (investisseurs avertis) ou 100 000 € (professionnels), présenté par PERIAL comme solution de remploi sous réserve du respect des conditions réglementaires",
@@ -684,7 +716,11 @@
    "maisons": [
     {
      "slug": "wenova-asset-management",
-     "nom": "WENOVA ASSET MANAGEMENT"
+     "nom": "WENOVA ASSET MANAGEMENT",
+     "logo": {
+      "src": "/assets/logos/dir/wenova-am-20260913.webp",
+      "dark": true
+     }
     }
    ],
    "detail": "ELTIF, ouvert, ticket 2 500 € (part A1) · Immobilier : exposé à l’exclusion pour les cessions depuis le 21/02/2026",
@@ -820,7 +856,11 @@
     },
     {
      "slug": "tygrow",
-     "nom": "TYGROW"
+     "nom": "TYGROW",
+     "logo": {
+      "src": "/assets/logos/dir/tygrow-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Géré par Tygrow avec l’équipe d’Arkanum Partners, décrit comme bientôt entièrement déployé, ouverture aux souscriptions non confirmée ; Arkanum III, lancé en avril 2026, est un fonds distinct géré par FundPartner AM",
@@ -864,7 +904,11 @@
    "maisons": [
     {
      "slug": "magellim-reim",
-     "nom": "MAGELLIM REIM"
+     "nom": "MAGELLIM REIM",
+     "logo": {
+      "src": "/assets/logos/dir/magellim-reim-20261218.svg",
+      "dark": false
+     }
     }
    ],
    "detail": "Hôtellerie, ticket 100 000 €, statut actuel non publié",
@@ -985,7 +1029,11 @@
    "maisons": [
     {
      "slug": "m-capital-partners",
-     "nom": "M CAPITAL PARTNERS"
+     "nom": "M CAPITAL PARTNERS",
+     "logo": {
+      "src": "/assets/logos/dir/m-capital-audit-20260913.webp",
+      "dark": false
+     }
     }
    ],
    "detail": "Collection « Welcome » de Buildr, plateforme du groupe M Capital, projets hôteliers en direct ; ticket et ouverture non confirmés par la source",
@@ -1006,162 +1054,270 @@
    "slug": "caplight",
    "nom": "Caplight",
    "note": "Données de prix et infrastructure de marché",
+   "logo": {
+    "src": "/assets/logos/dir/caplight.webp",
+    "dark": false
+   },
    "role": "Plateforme"
   },
   {
    "slug": "clifton-partners",
    "nom": "Clifton Partners",
    "note": "Investissement pour compte propre · Late stage / pré-IPO",
+   "logo": {
+    "src": "/assets/logos/dir/clifton-partners-reprise-20260915.webp",
+    "dark": false
+   },
    "role": "Investisseur"
   },
   {
    "slug": "clipway",
    "nom": "Clipway",
    "note": "Secondaire de fonds · Buyout, growth et infrastructures",
+   "logo": {
+    "src": "/assets/logos/dir/clipway-20260924.svg",
+    "dark": true
+   },
    "role": "Secondaire de fonds"
   },
   {
    "slug": "coller-capital-ltd",
    "nom": "Coller Capital LTD",
    "note": "Secondaire de private equity et de crédit",
+   "logo": {
+    "src": "/assets/logos/dir/coller-capital-ltd-20260913.webp",
+    "dark": false
+   },
    "role": "Secondaire de fonds"
   },
   {
    "slug": "equityzen",
    "nom": "EquityZen",
    "note": "Plateforme d’accès aux titres privés late stage",
+   "logo": {
+    "src": "/assets/logos/dir/equityzen-audit-20260913.webp",
+    "dark": false
+   },
    "role": "Plateforme"
   },
   {
    "slug": "fish",
    "nom": "Fish",
    "note": "Pré-IPO tech deal par deal · Secondaire et primaire via véhicules dédiés",
+   "logo": {
+    "src": "/assets/logos/dir/fish-20261218.webp",
+    "dark": false
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "forge-global",
    "nom": "Forge Global",
    "note": "Courtage et marché secondaire de titres privés",
+   "logo": {
+    "src": "/assets/logos/dir/forge-global-audit-20260913.webp",
+    "dark": false
+   },
    "role": "Plateforme"
   },
   {
    "slug": "fundora",
    "nom": "Fundora",
    "note": "Accès indirect au non coté sous mandat ; stratégies secondaires et pré-IPO historiques, ouverture actuelle à vérifier",
+   "logo": {
+    "src": "/assets/logos/dir/fundora-suite-v3-20260916.webp",
+    "dark": false
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "g-squared",
    "nom": "G Squared",
    "note": "Growth et secondaire direct tech",
+   "logo": {
+    "src": "/assets/logos/dir/g-squared-20260913.webp",
+    "dark": true
+   },
    "role": "Investisseur"
   },
   {
    "slug": "giano-capital",
    "nom": "Giano Capital",
    "note": "Fonds de secondaire direct · Tech late stage",
+   "logo": {
+    "src": "/assets/logos/dir/giano-capital.webp",
+    "dark": false
+   },
    "role": "Investisseur"
   },
   {
    "slug": "hiive",
    "nom": "Hiive",
    "note": "Marché secondaire de titres privés growth / late stage",
+   "logo": {
+    "src": "/assets/logos/dir/hiive-audit-20260913.webp",
+    "dark": false
+   },
    "role": "Plateforme"
   },
   {
    "slug": "industry-ventures",
    "nom": "Industry Ventures",
    "note": "Secondaire venture · Actions et parts de fonds",
+   "logo": {
+    "src": "/assets/logos/dir/industry-ventures-20260913.webp",
+    "dark": false
+   },
    "role": "Investisseur"
   },
   {
    "slug": "isomer-capital",
    "nom": "Isomer Capital",
    "note": "Secondaire venture · Actions et parts de fonds",
+   "logo": {
+    "src": "/assets/logos/dir/isomer-capital.webp",
+    "dark": false
+   },
    "role": "Investisseur"
   },
   {
    "slug": "ltv-long-term-value-partners",
    "nom": "LTV (Long Term Value Partners)",
    "note": "Accès aux sociétés tech non cotées · Secondaire OTC via véhicules",
+   "logo": {
+    "src": "/assets/logos/dir/ltv-long-term-value-partners-20261218.svg",
+    "dark": true
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "maresquier-partners",
    "nom": "Maresquier Partners",
    "note": "Secondaire direct tech · Structuration via véhicules",
+   "logo": {
+    "src": "/assets/logos/dir/maresquier-partners.webp",
+    "dark": true
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "mvp-manhattan-venture-partners",
    "nom": "MVP Manhattan Venture Partners",
    "note": "Mid/late stage tech · Fonds, co-investissements et courtage",
+   "logo": {
+    "src": "/assets/logos/dir/mvp-manhattan-venture-partners-20260913.webp",
+    "dark": true
+   },
    "role": "Investisseur"
   },
   {
    "slug": "nasdaq-private-market",
    "nom": "Nasdaq Private Market",
    "note": "Marché pré-IPO · Programmes de liquidité et données",
+   "logo": {
+    "src": "/assets/logos/dir/nasdaq-private-market-20260913.webp",
+    "dark": false
+   },
    "role": "Plateforme"
   },
   {
    "slug": "rift-capital",
    "nom": "Rift Capital",
    "note": "Secondaire direct tech · Structuration via véhicules",
+   "logo": {
+    "src": "/assets/logos/dir/rift-capital-20261218.svg",
+    "dark": false
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "rockby",
    "nom": "Rockby",
    "note": "Secondaire de portefeuilles · Sociétés tech en croissance",
+   "logo": {
+    "src": "/assets/logos/dir/rockby.webp",
+    "dark": true
+   },
    "role": "Secondaire de fonds"
   },
   {
    "slug": "setter-capital",
    "nom": "Setter Capital",
    "note": "Conseil en transactions secondaires · Fonds et participations directes",
+   "logo": {
+    "src": "/assets/logos/dir/setter-capital.webp",
+    "dark": false
+   },
    "role": "Secondaire de fonds"
   },
   {
    "slug": "solvo-capital",
    "nom": "Solvo Capital",
    "note": "Secondaire PE · Fonds de continuation et opérations GP-led",
+   "logo": {
+    "src": "/assets/logos/dir/solvo-capital-20260913.webp",
+    "dark": false
+   },
    "role": "Secondaire de fonds"
   },
   {
    "slug": "stableton",
    "nom": "Stableton",
    "note": "",
+   "logo": {
+    "src": "/assets/logos/dir/stableton-20261218.webp",
+    "dark": false
+   },
    "role": ""
   },
   {
    "slug": "swissquote",
    "nom": "Swissquote",
    "note": "",
+   "logo": {
+    "src": "/assets/logos/dir/swissquote-20261116.webp",
+    "dark": false
+   },
    "role": ""
   },
   {
    "slug": "tempocap",
    "nom": "TempoCap",
    "note": "Growth · Secondaire d’actions et de portefeuilles tech",
+   "logo": {
+    "src": "/assets/logos/dir/tempocap-20260913.webp",
+    "dark": false
+   },
    "role": "Investisseur"
   },
   {
    "slug": "ubs-asset-management",
    "nom": "UBS Asset Management",
    "note": "",
+   "logo": {
+    "src": "/assets/logos/dir/ubs.webp",
+    "dark": false
+   },
    "role": ""
   },
   {
    "slug": "upscalers",
    "nom": "Upscalers",
    "note": "Communauté de co-investissement · Growth, pré-IPO et secondaire",
+   "logo": {
+    "src": "/assets/logos/dir/upscalers-20261218.webp",
+    "dark": true
+   },
    "role": "Accès par véhicule"
   },
   {
    "slug": "zanbato",
    "nom": "Zanbato",
    "note": "ZX · Infrastructure de transactions et données pour banques et courtiers",
+   "logo": {
+    "src": "/assets/logos/dir/zanbato-20260913.webp",
+    "dark": true
+   },
    "role": "Plateforme"
   }
  ],
@@ -1290,7 +1446,11 @@
    "maisons": [
     {
      "slug": "opale-capital",
-     "nom": "OPALE CAPITAL"
+     "nom": "OPALE CAPITAL",
+     "logo": {
+      "src": "/assets/logos/dir/opale-capital-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": null,
@@ -1307,7 +1467,11 @@
    "maisons": [
     {
      "slug": "opale-capital",
-     "nom": "OPALE CAPITAL"
+     "nom": "OPALE CAPITAL",
+     "logo": {
+      "src": "/assets/logos/dir/opale-capital-20261218.webp",
+      "dark": false
+     }
     }
    ],
    "ticket": 100000,

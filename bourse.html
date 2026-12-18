@@ -86,9 +86,9 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .name .ty{font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);border:1px solid var(--rule);border-radius:4px;padding:1px 6px;margin-right:8px;display:inline-block;white-space:nowrap}
 .name.wl{display:flex;align-items:center;gap:13px}
 .name.wl>span{min-width:0}
-.lg{flex:none;width:42px;height:42px;border-radius:11px;background:#fbfaf5;display:grid;place-items:center;overflow:hidden;font:600 13px var(--sans);color:var(--board);letter-spacing:.01em}
+.lg{flex:none;width:58px;height:42px;border-radius:11px;background:#fbfaf5;display:grid;place-items:center;overflow:hidden;font:600 13px var(--sans);color:var(--board);letter-spacing:.01em}
 .lg.dk{background:#12261f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--cream)}
-.lg img{max-width:32px;max-height:28px;object-fit:contain}
+.lg img{max-width:48px;max-height:30px;object-fit:contain}
 .row[data-s=ferme] .lg,.row[data-s=passe] .lg{opacity:.45}
 .chip{display:inline-block;font-style:normal;font-size:12.5px;font-weight:500;line-height:1.2;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .chip.t-hot{background:#f0d9b8;color:#5a3a12}.chip.t-immo{background:#c9dcf0;color:#1b3a5c}.chip.t-nat{background:#cfe6c4;color:#234a1a}
@@ -145,7 +145,8 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,4vw,36px);lette
 .b-head.dl,.row.dl{grid-template-columns:minmax(0,1.1fr) minmax(0,1.25fr) 112px 112px 112px 132px}
 .row.dl{display:grid;gap:14px;align-items:center;padding:15px 20px;text-decoration:none;color:var(--cream)}
 .row.dl:hover{background:rgba(255,255,255,.035)}
-.row.dl .who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.row.dl .who{display:flex;align-items:center;gap:13px;min-width:0}
+.row.dl .who>span{display:flex;flex-direction:column;gap:2px;min-width:0}
 .row.dl .who b{font-weight:500;font-size:16px}
 .row.dl .who small{font-size:12.5px;color:var(--dim)}
 .row.dl .c{font-family:var(--mono);font-size:13.5px;min-width:0;white-space:nowrap;overflow:hidden}
@@ -401,14 +402,14 @@ function drawDpe() {
 function drawTreso() {
   const list = [...treso].sort((a,b) => sortT === 'taux' ? b.taux_num - a.taux_num || a.maison.localeCompare(b.maison,'fr') : a.maison.localeCompare(b.maison,'fr') || a.produit.localeCompare(b.produit,'fr'));
   $('rows-treso').innerHTML = list.map(p => { const age = -days(p.taux_date);
-    return '<details class="row tr"><summary><span class="name"><b>'+esc(p.maison)+'</b><small>'+esc(p.produit)+'</small></span>'
+    return '<details class="row tr"><summary><span class="name wl">'+logo({nom: p.maison, logo: p.logo ? {src: p.logo} : null})+'<span><b>'+esc(p.maison)+'</b><small>'+esc(p.produit)+'</small></span></span>'
       +'<span class="reg">'+esc(p.nature)+'</span><span class="reg dispo">'+(p.dispo_code === 'libre' ? 'Disponible' : 'Bloqué')+'</span>'
       +'<span class="rate">'+pct(p.taux_num)+(/^\d+(,\d+)? %$/.test(p.taux) ? '' : '<small class="q">'+esc(p.taux)+'</small>')+'<small class="'+(age > 30 ? 'old' : '')+'">relevé le '+frShort(p.taux_date)+'</small></span><span class="chev" aria-hidden="true"></span></summary>'
       +'<div class="more"><p>'+esc(p.nature_detail)+'. Taux : '+esc(p.taux_type)+'. '+esc(p.dispo)+'.</p><p>'+esc(p.protection)+'</p>'
       +'<p class="meta">Source : '+link(p.source)+' · relevé le '+fr(p.taux_date)+(age > 30 ? ' · relevé de plus de 30 jours, à vérifier à la source' : '')+' · <a href="/f/'+esc(p.slug)+'">Fiche '+esc(p.maison)+'</a></p></div></details>'; }).join('');
 }
 function drawSec() {
-  $('rows-secondaire').innerHTML = sec.filter(h => filterS === 'all' || h.role === 'Accès par véhicule').map(h => '<a class="row se" href="/f/'+esc(h.slug)+'"><span class="name"><b>'+esc(h.nom)+'</b></span><span class="reg">'+esc(h.role)+'</span><span class="reg note">'+esc(h.note)+'</span><span class="go">Fiche →</span></a>').join('');
+  $('rows-secondaire').innerHTML = sec.filter(h => filterS === 'all' || h.role === 'Accès par véhicule').map(h => '<a class="row se" href="/f/'+esc(h.slug)+'"><span class="name wl">'+logo(h)+'<span><b>'+esc(h.nom)+'</b></span></span><span class="reg">'+esc(h.role)+'</span><span class="reg note">'+esc(h.note)+'</span><span class="go">Fiche →</span></a>').join('');
 }
 function tape(sec, reperes) {
   const ev = [];
@@ -443,7 +444,7 @@ Promise.all([fetch('/bourse.json',{cache:'no-cache'}).then(r => r.json()), fetch
   const drawMembres = list => {
     const rows = []; list.forEach(m => { for (let n = 0; n < Math.max(1, m.deals || 1); n++) rows.push(m); });
     $('rows-membres').innerHTML = rows.length ? rows.map(m => { const a = m.a || {};
-      return '<a class="row dl" href="https://app.exit.club/deals?maison='+encodeURIComponent(m.maison)+'" title="Détail réservé aux membres connectés"><span class="who"><b>'+esc(m.maison)+'</b><small>'+esc(m.type)+'</small></span>'
+      return '<a class="row dl" href="https://app.exit.club/deals?maison='+encodeURIComponent(m.maison)+'" title="Détail réservé aux membres connectés"><span class="who">'+logo(sec.find(h => h.nom.toLowerCase() === String(m.maison).toLowerCase()) || {nom: m.maison})+'<span><b>'+esc(m.maison)+'</b><small>'+esc(m.type)+'</small></span></span>'
         + caseM('Société', true, '██████ ████████', 'soc') + caseM('Prix', a.prix, '███,██') + caseM('Ticket', a.ticket, '███ ███') + caseM('Clôture', a.cloture, '██ ████')
         + '<span class="go">Voir dans l’app →</span></a>'; }).join('')
       : '<p class="empty">Aucune opération en cours aujourd’hui. Les prochaines s’affichent ici dès qu’une maison en ouvre une aux membres.</p>';
